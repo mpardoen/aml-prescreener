@@ -1,0 +1,103 @@
+categories:
+  - category: Overview
+    fields:
+      - name: summary
+        description: >
+          2-4 sentence overview of the item: what it is, why it matters for AML
+          transaction monitoring/alert triage in the EU/Sweden.
+        detail_level: brief
+
+  - category: Content
+    fields:
+      - name: key_facts
+        description: >
+          Detailed findings with inline source attribution (cite document name/section,
+          e.g. "AMLR Art. 75", "FI decision ref FI Dnr 17-12837", "FATF 2012 typology
+          report p.14"). This is the core substantive content of the item.
+        detail_level: detailed
+
+      - name: regulatory_status_and_dates
+        description: >
+          For regulatory/legal items: in-force vs. pending status, with concrete
+          effective/transition dates (e.g. AMLR applies 10 July 2027; AI Act Annex III
+          2 Dec 2027). For non-regulatory items (workflow, typology, enforcement), note
+          "N/A" or the relevant date the finding/decision/report was published or last
+          updated.
+        detail_level: detailed
+
+      - name: red_flags_indicators
+        description: >
+          For typology and enforcement items: discrete, potentially machine-detectable
+          signals (thresholds, sequences, ratios, timing patterns) that could become
+          candidate rules/features in a triage system. For regulatory/workflow items,
+          note "N/A" if not applicable.
+        detail_level: moderate
+
+      - name: quantitative_benchmarks
+        description: >
+          Numeric anchors relevant to the item: false-positive rates, alert volumes,
+          minutes-per-alert, SAR counts, fine amounts, transaction thresholds, dates,
+          percentages. Include the source and year for each figure.
+        detail_level: moderate
+
+  - category: Prototype Design
+    fields:
+      - name: data_requirements_synthetic_mapping
+        description: >
+          Concrete data fields, entities, and events a synthetic dataset must contain to
+          exemplify this item (e.g. counterparties, timestamps, amounts, MCC codes,
+          geography, account age, customer risk rating). Should be specific enough to
+          inform a synthetic-data generator schema.
+        detail_level: detailed
+
+      - name: implications_for_prototype
+        description: >
+          Short note on how this finding should shape the design of an LLM-assisted AML
+          alert triage prototype (synthetic data, portfolio project) — opportunities,
+          design choices, or features it suggests.
+        detail_level: moderate
+
+      - name: prototype_risk_flags
+        description: >
+          Item-specific compliance, ethical, or technical risks the prototype must
+          respect or account for (e.g. GDPR Art. 22 automated-decision limits, AI Act
+          classification uncertainty, explainability/provenance obligations, de-risking
+          harm, hallucination risk in generated narratives). Distinct from
+          implications_for_prototype: this field captures constraints/failure modes, not
+          opportunities.
+        detail_level: moderate
+
+  - category: Metadata
+    fields:
+      - name: sources
+        description: >
+          List of primary documents/URLs cited in key_facts, with short labels
+          (e.g. "AMLR Regulation (EU) 2024/1624 — Art. 75", "FI decision 2020-11-19
+          Swedbank", "FATF (2012) Money Laundering Through Cash-Intensive Businesses").
+        detail_level: detailed
+
+      - name: source_authority_tier
+        description: >
+          Classification of the main sources used: primary law / regulator guidance /
+          supervisory decision / industry body / vendor or blog / academic. Note which
+          tier the strongest claims in key_facts rest on.
+        detail_level: brief
+
+      - name: cross_references
+        description: >
+          Names of other items in this outline that this item meaningfully connects to
+          or depends on (e.g. "Klarna enforcement" cross-references "Model risk
+          management and TM system tuning/validation").
+        detail_level: brief
+
+      - name: last_verified_date
+        description: >
+          Date (YYYY-MM-DD) this item's research was performed/verified. Use the current
+          research date if not otherwise determinable.
+        detail_level: brief
+
+      - name: uncertain
+        description: >
+          Reserved field, auto-filled during deep research. Array of field names whose
+          values are uncertain, contested, or could not be fully verified.
+        detail_level: brief

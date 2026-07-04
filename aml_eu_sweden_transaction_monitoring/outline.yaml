@@ -1,0 +1,156 @@
+topic: "AML Transaction Monitoring in the EU/Sweden — Regulatory Framework, Analyst Workflows, and Enforcement Lessons"
+
+items:
+  - name: "EU AML legal framework transition (AMLD4/5/6 to AMLR/AMLD6/AMLA)"
+    category: Regulatory
+    description: >
+      Transition from AMLD4/5/6 to the new EU AML package (Regulation 2024/1624 "AMLR",
+      Directive 2024/1640 "AMLD6", and AMLA the new EU AML authority). What is currently
+      in force, what takes effect when (AMLA operational July 2025; AMLR/AMLD6 apply from
+      10 July 2027), AMLA's Level 2/3 rulemaking programme (~23 RTS/ITS/guidelines due by
+      10 July 2026, including the guideline on ongoing monitoring of a business
+      relationship), AMLR Article 75 information-sharing partnerships for collaborative
+      monitoring, and what specifically changes for banks' transaction monitoring and SAR
+      obligations.
+
+  - name: "Swedish AML law and supervision (Penningtvättslagen, FFFS 2017:11, Finanspolisen)"
+    category: Regulatory
+    description: >
+      Penningtvättslagen (2017:630), Finansinspektionen's regulations and guidance
+      (particularly FFFS 2017:11), and the role of Finanspolisen as the Swedish FIU
+      receiving suspicious transaction/activity reports. How Swedish law implements
+      and layers on top of EU directives/regulation.
+
+  - name: "Alert handling and SAR/STR documentation, timelines, and record-keeping requirements"
+    category: Regulatory
+    description: >
+      What must a bank document when closing an alert as non-suspicious; timelines and
+      content requirements for reporting to Finanspolisen; record-keeping/audit
+      obligations; the goAML reporting channel as the operational filing mechanism.
+
+  - name: "EU AI Act intersection with AML transaction monitoring / alert triage"
+    category: Regulatory
+    description: >
+      Whether transaction monitoring or alert triage is classified as high-risk AI under
+      Annex III, the Recital 58 fraud-detection carve-out and its ambiguity for AML use
+      cases, compliance deadlines (Annex III systems by 2 Dec 2027), and the EBA's
+      November 2025 report on AI Act implications for the banking/payments sector.
+
+  - name: "GDPR constraints on AML processing"
+    category: Regulatory
+    description: >
+      Legal basis for processing personal/transaction data for AML purposes, restrictions
+      on automated decision-making (Art. 22 GDPR) as applied to alert handling/disposition,
+      and EDPB or Swedish IMY guidance on the AML/GDPR tension.
+
+  - name: "Rule-based transaction monitoring design and Nordic vendor landscape"
+    category: Industry Practice
+    description: >
+      How rule-based TM systems work in mid-size European banks: common rule categories
+      (thresholds, velocity, structuring detection, dormancy reactivation, geographic
+      risk), scenario calibration practices, typical Nordic-market vendors (Trapets, NICE
+      Actimize, SAS, Napier), and modern graph/network-analytics and entity-resolution
+      techniques used for mule/layering detection.
+
+  - name: "False-positive rates, alert volumes, and analyst time per alert"
+    category: Industry Practice
+    description: >
+      Documented industry false-positive rates and their causes; published estimates of
+      alert volumes and analyst time per alert; the de-risking/financial-inclusion cost of
+      poor triage (FATF 2025 guidance on proportionality and simplified measures).
+
+  - name: "Analyst workflow: intake through SAR/STR filing"
+    category: Industry Practice
+    description: >
+      Step-by-step analyst workflow: alert intake, customer/KYC context gathering,
+      transaction review, disposition documentation, escalation, and SAR/STR filing;
+      distinction between first-line analysts and senior investigators.
+
+  - name: "SAR/narrative quality standards"
+    category: Industry Practice
+    description: >
+      What constitutes a high-quality vs. deficient investigator narrative or SAR, drawing
+      on FinCEN, EBA, or FATF guidance on reporting quality; Wolfsberg Group's 2024
+      Statement on Effective Monitoring and the "Moving Beyond Automated Transaction
+      Monitoring" framing (customer behaviour + attributes + transactions).
+
+  - name: "AI/ML supervisory reception in AML"
+    category: Industry Practice
+    description: >
+      Published supervisory positions (EBA, FATF, national regulators) on machine learning
+      for alert scoring or triage; documented bank deployments in the Nordics/EU; EBA
+      Guidelines on ML/TF risk factors (EBA/GL/2024/01) including flagged RegTech
+      concentration risk and remote-onboarding/deepfake fraud concerns.
+
+  - name: "FI 2020 Swedbank enforcement decision (Baltic operations)"
+    category: Enforcement
+    description: >
+      Finansinspektionen's 2020 enforcement decision against Swedbank (SEK 4bn fine)
+      relating to Baltic operations: specific AML control failures identified, with
+      particular attention to transaction monitoring calibration, alert handling capacity,
+      alert backlog, and investigation quality; what FI said the bank should have done.
+
+  - name: "FI 2020 SEB enforcement decision (Baltic operations)"
+    category: Enforcement
+    description: >
+      Finansinspektionen's 2020 enforcement decision against SEB (SEK 1bn fine) relating
+      to Baltic operations: specific AML control failures identified, with particular
+      attention to transaction monitoring calibration, alert handling capacity, alert
+      backlog, and investigation quality; what FI said the bank should have done.
+
+  - name: "Comparative enforcement cases (Danske Bank Estonia, and the 2023-2026 Swedish enforcement wave)"
+    category: Enforcement
+    description: >
+      Danske Bank Estonia scandal (~$160bn non-resident flows) including the December
+      2022 DOJ guilty plea/$2.06bn forfeiture and SEC settlement; plus recent Swedish
+      FI enforcement actions more representative of current supervisory focus: Klarna Bank
+      (SEK 500m, Dec 2024, citing weak risk assessment and no model-risk-management
+      procedures), Ikano Bank (SEK 140m), Norion Bank (SEK 90m), Avida Finans (SEK 20m),
+      JAK Medlemsbank (SEK 1.6m), and the renewed Swedbank CDD review (2023-2025).
+
+  - name: "FATF typology: money laundering through cash-intensive businesses"
+    category: Typologies
+    description: >
+      FATF's report on money laundering through cash-intensive businesses: main schemes
+      described, red-flag indicators, and which legitimate business patterns most
+      resemble them (false-positive archetypes).
+
+  - name: "Other ML typologies: structuring, layering, money mules, dormant reactivation"
+    category: Typologies
+    description: >
+      Concise summaries of structuring/smurfing below reporting thresholds, layering via
+      rapid movement between accounts, money mule networks, and dormant account
+      reactivation, including typical transaction patterns, amounts, and timeframes cited
+      in FATF or FIU typology reports. Include Finanspolisen's specific outputs: the
+      Professional Money Launderers (PMLs) report, crypto-exchange-provider report,
+      real-estate laundering findings, and the 2025 FIU Annual Report statistics.
+
+  - name: "Model risk management and TM system tuning/validation"
+    category: Industry Practice
+    description: >
+      Threshold setting, above-the-line/below-the-line (ATL/BTL) testing, model
+      validation, tuning/optimization, and governance frameworks for transaction
+      monitoring systems; the supervisory expectation that banks have documented
+      model-risk-management procedures (as FI explicitly faulted Klarna for lacking).
+
+  - name: "GenAI/LLM assurance layer for AML alert triage"
+    category: Industry Practice
+    description: >
+      Emerging practice and literature on evidence-constrained LLM triage, explainability,
+      hallucination control, provenance/audit trails for AI-generated SAR narratives, and
+      the shift from one-time pre-deployment validation to continuous monitoring of
+      LLM-assisted AML systems. Directly relevant since the prototype itself is
+      LLM-assisted.
+
+  - name: "Governance and three-lines-of-defense for AML transaction monitoring"
+    category: Regulatory
+    description: >
+      The governance envelope around alert triage: MLRO/central compliance function
+      responsibilities, board and senior-management accountability, and the interaction of
+      1st-line operations with 2nd-line compliance and 3rd-line audit. A recurring theme
+      cited in enforcement decisions (FI, DOJ) alongside tooling deficiencies.
+
+execution:
+  batch_size: 5
+  items_per_agent: 1
+  output_dir: "./results"
