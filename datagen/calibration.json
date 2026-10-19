@@ -1,0 +1,66 @@
+{
+  "source": "SynthAML, figshare collection 6504421 (CC0); synthetic_alerts.csv and synthetic_transactions.csv",
+  "md5": {
+    "synthetic_alerts.csv": "c2b84f8de684c6dc1cfdb3d2bde17cd5",
+    "synthetic_transactions.csv": "a7769f595209870ea86ce302bf2bf0da"
+  },
+  "alerts": 20000,
+  "alerts_with_history": 20000,
+  "reported_share": 0.1718,
+  "note": "Each SynthAML alert is one alerted client; history is the 365 days up to the alert date. Amounts are standardised log-DKK and are not used. Type 'Wire' covers all non-card, non-cash, domestic transfers.",
+  "transactions_per_alerted_customer_365d": {
+    "mean": 811.6,
+    "p05": 118.0,
+    "p10": 216.0,
+    "p25": 450.0,
+    "p50": 773.5,
+    "p75": 1126.0,
+    "p90": 1445.0,
+    "p95": 1645.05
+  },
+  "channel_mix_pooled": {
+    "Card": 0.5073,
+    "Cash": 0.0679,
+    "International": 0.0046,
+    "Wire": 0.4202
+  },
+  "channel_mix_per_customer": {
+    "Card": {
+      "p05": 0.2103,
+      "p10": 0.2831,
+      "p25": 0.4021,
+      "p50": 0.5123,
+      "p75": 0.5846,
+      "p90": 0.6321,
+      "p95": 0.6624
+    },
+    "Cash": {
+      "p05": 0.0212,
+      "p10": 0.0312,
+      "p25": 0.048,
+      "p50": 0.0667,
+      "p75": 0.0849,
+      "p90": 0.1035,
+      "p95": 0.1242
+    },
+    "International": {
+      "p05": 0.0,
+      "p10": 0.0,
+      "p25": 0.0017,
+      "p50": 0.004,
+      "p75": 0.0064,
+      "p90": 0.0088,
+      "p95": 0.0108
+    },
+    "Wire": {
+      "p05": 0.2721,
+      "p10": 0.298,
+      "p25": 0.3467,
+      "p50": 0.4232,
+      "p75": 0.5207,
+      "p90": 0.6189,
+      "p95": 0.6796
+    }
+  },
+  "credit_share": 0.7583
+}
