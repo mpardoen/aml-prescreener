@@ -9,6 +9,7 @@ citations (read from gold_citations.json, made by citations.py), 8 IDs, export a
 publication.md). Step 1 (calibration.py) is run once by hand; its output calibration.json is read.
 """
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -21,6 +22,7 @@ import time
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
+import citations  # noqa: E402
 import config as C  # noqa: E402
 import export as X  # noqa: E402
 import facts as F  # noqa: E402
@@ -139,6 +141,11 @@ def build(out_dir, log=print):
     facts = S.load_facts(out_dir)
     empty = [a for a, f in facts.items() if f.get("customer.occupation_or_business", ("", ""))[1] == "empty"]
     require("step 9 facts", [] if len(facts) == 50 and empty else [f"facts for {len(facts)} alerts; empty-field alerts {len(empty)}"])
+    with open(os.path.join(out_dir, "showcase.csv"), encoding="utf-8", newline="") as f:
+        show = {r["showcase_id"]: r["alert_id"] for r in csv.DictReader(f) if r["alert_id"]}
+    stale = citations.stale_from_facts(facts, show)
+    require("step 9 stale records", [] if stale == citations.STALE_RECORD else
+            [f"gold STALE_RECORD {sorted(citations.STALE_RECORD)} but facts give {sorted(stale)}"])
     log(f"step 9: {len(rows)} facts for {len(facts)} alerts; baselines: " + "; ".join(
         f"{k}: pooled AUC {v['pooled (within-queue rank)']['auc']}" for k, v in baselines.items()))
     lk = L.run(out_dir)

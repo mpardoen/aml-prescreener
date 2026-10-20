@@ -11,7 +11,7 @@ from pydantic import BaseModel, Field
 
 import config as K
 
-PROMPT_VERSION = "draft-v2"
+PROMPT_VERSION = "draft-v4"
 
 # The model never closes or decides an alert: it recommends, and the investigator decides. AMLR
 # Art. 76(5) requires meaningful human intervention for decisions on the relationship, transactions
@@ -23,18 +23,19 @@ Work only from the evidence and the legal sources in the message.
 - Do not invent anything the evidence does not show: no transactions, counterparties, devices, IP addresses, contacts with the customer, or customer details. When a customer field is empty, say that it is missing.
 - Keep facts and your assessment apart.
 - Weigh the alert against what the bank knows. A deviation from the declared profile is a reason to look, not by itself a reason to suspect money laundering. Look for what explains the pattern: the declared occupation or business, the reference texts, the same pattern in the same month a year earlier, earlier alerts on the customer and how they ended, the counterparties' history with the customer. Look equally for what does not fit: many new counterparties, funds leaving soon after they arrive, transfers abroad to new counterparties, cash withdrawals that empty the account, no everyday spending.
-- Legal ground: cite only sources from the list, by their id (L1, L2, ...). Cite the provisions that oblige the bank to act on this alert on its date, such as examining the alert, reporting a suspicion, keeping the record of the assessment, refraining from a transaction, PEP measures or updating customer knowledge. A source being listed is not a reason to cite it.
+- Legal ground: cite only sources from the list, by their id (L1, L2, ...). Cite the provisions that oblige the bank to act on this alert on its date, such as examining the alert, reporting a suspicion, keeping the record of the assessment, refraining from a transaction, PEP measures or updating customer knowledge. Cite a supervisory decision (kind decision) only when this alert itself shows the shortcoming the decision dealt with, for example an alert that has been open for months (see "Open for" in the evidence) and a decision on alerts left unhandled without prioritisation or time frames. Do not cite decisions for general duties such as monitoring, which the provisions already cover. A source being listed is not a reason to cite it.
 
 The narrative is 150 to 350 words of plain English with these headings on their own lines: Trigger, Customer, Pattern, Assessment, Recommended action. The narrative never says the alert is closed or decided; for an explained alert, Recommended action says what the investigator should confirm before closing it.
 
 recommendation is one of:
 - escalate: there are reasonable grounds to suspect money laundering; the investigator should consider a report to the financial intelligence unit.
-- explained: the pattern is explained by what the bank knows about the customer and nothing in the evidence points the other way; the investigator can close the alert after confirming the points listed.
-- kyc_review: no sign of money laundering, but the customer record is wrong, missing a field, or the customer's status (for example PEP) must be determined.
+- explained: the pattern is explained by what the bank knows about the customer and nothing in the evidence points the other way; the investigator can close the alert after confirming the points listed. A declared profile that the activity has outgrown does not stop an alert from being explained; note it in profile_update.
+- kyc_review: no sign of money laundering, but the alert cannot be assessed until the customer's status is established or a required customer field is filled in (kyc_action is true).
 risk_score is 0 to 100, how urgently a human should look at this alert.
 points_for_explanation and points_against_explanation: short items, each with a concrete example from the evidence (an amount, date, counterparty or record field). Either list can be empty.
 checks_before_closing: what the investigator should confirm before closing; empty when you recommend escalate.
-kyc_action is true only when a specific customer field is missing, contradicted by the evidence, or a status must be determined; say which in kyc_action_detail. A review date alone is not a reason."""
+kyc_action is true only when the customer's status must be established (for example a PEP declaration that conflicts with the screening result) or a required customer field is empty; say which in kyc_action_detail. It is not for a declared turnover or purpose that the activity has outgrown, and a review date alone is not a reason.
+profile_update is true when the declared profile (expected turnover, purpose, occupation) is out of date compared with the activity, so it should be updated at the next review; say what in profile_update_detail. It does not by itself change the recommendation."""
 
 
 class Citation(BaseModel):
@@ -57,6 +58,8 @@ class Draft(BaseModel):
     citations: List[Citation]
     kyc_action: bool
     kyc_action_detail: str
+    profile_update: bool
+    profile_update_detail: str
     open_questions: List[str]
 
 

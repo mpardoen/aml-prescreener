@@ -1,0 +1,1017 @@
+customer_id,valid_from,valid_to,type,name,birth_date,registration_date,occupation_or_business,onboarding_date,last_kyc_review,risk_class,declared_purpose,expected_monthly_turnover_sek,declared_cash_use,declared_pep,declared_pep_role,postal_area,co_address
+CU-26QSKHGUDW,2022-04-20,2025-04-04,private,William Karimi,1991-01-30,,civil servant,2021-10-03,2022-04-20,low,salary and everyday expenses,30000,no,no,,169,no
+CU-26QSKHGUDW,2025-04-04,,private,William Karimi,1991-01-30,,civil servant,2021-10-03,2025-04-04,low,salary and everyday expenses,36000,no,no,,169,no
+CU-27RFZKOFM2,2024-05-31,2027-06-17,private,Ulla Wallin,1979-08-21,,sole trader: nail salon,2020-12-27,2024-05-31,medium,business operations (sole trader) and private expenses,61000,yes,no,,118,no
+CU-27RFZKOFM2,2027-06-17,,private,Ulla Wallin,1979-08-21,,sole trader: nail salon,2020-12-27,2027-06-17,medium,business operations (sole trader) and private expenses,57000,yes,no,,118,no
+CU-2AYMBVPTC3,2024-09-06,2027-08-29,private,Jan Arvidsson,1998-01-03,,sole trader: translator,2019-03-24,2024-09-06,low,business operations (sole trader) and private expenses,22000,no,no,,421,no
+CU-2AYMBVPTC3,2027-08-29,,private,Jan Arvidsson,1998-01-03,,sole trader: translator,2019-03-24,2027-08-29,low,business operations (sole trader) and private expenses,41000,no,no,,421,no
+CU-2EDTHYXOOD,2024-09-28,2027-10-10,private,Tilda Björk,1998-01-09,,cleaner,2024-08-10,2024-09-28,low,salary and everyday expenses,25000,no,no,,191,no
+CU-2EDTHYXOOD,2027-10-10,,private,Tilda Björk,1998-01-09,,cleaner,2024-08-10,2027-10-10,low,salary and everyday expenses,23000,no,no,,191,no
+CU-2FIXLOGDTP,2024-10-07,2027-05-25,private,Rasmus Bergström,1997-10-14,,sales assistant,2023-03-30,2024-10-07,medium,salary and everyday expenses,12000,no,no,,392,no
+CU-2FIXLOGDTP,2027-05-25,,private,Rasmus Bergström,1997-10-14,,sales assistant,2023-03-30,2027-05-25,medium,salary and everyday expenses,12000,no,no,,392,no
+CU-2G7S6JTJBF,2027-06-07,,private,Minh Jönsson,1957-10-11,,pensioner,2027-06-07,2027-06-07,low,pension and everyday expenses,18000,no,no,,145,no
+CU-2GNIUJLDPQ,2025-01-02,2027-12-19,private,Ingrid Tran,2006-08-05,,student,2024-10-04,2025-01-02,low,studies and everyday expenses,14000,no,no,,117,no
+CU-2GNIUJLDPQ,2027-12-19,,private,Ingrid Tran,2006-08-05,,student,2024-10-04,2027-12-19,low,studies and everyday expenses,14000,no,no,,117,no
+CU-2GS7UB5LZQ,2023-11-02,2025-11-10,private,Lucas Arvidsson,1939-01-18,,pensioner,2017-12-24,2023-11-02,medium,pension and everyday expenses,22000,no,no,,352,no
+CU-2GS7UB5LZQ,2025-11-10,2027-11-27,private,Lucas Arvidsson,1939-01-18,,pensioner,2017-12-24,2025-11-10,medium,pension and everyday expenses,27000,no,no,,352,no
+CU-2GS7UB5LZQ,2027-11-27,,private,Lucas Arvidsson,1939-01-18,,pensioner,2017-12-24,2027-11-27,medium,pension and everyday expenses,20000,no,no,,352,no
+CU-2GZQMNYHCX,2024-11-27,2027-12-11,private,Gunilla Nilsson,1987-01-22,,preschool teacher,2013-07-18,2024-11-27,low,salary and everyday expenses,31000,no,no,,114,no
+CU-2GZQMNYHCX,2027-12-11,,private,Gunilla Nilsson,1987-01-22,,preschool teacher,2013-07-18,2027-12-11,low,salary and everyday expenses,31000,no,no,,114,no
+CU-2NSX6JWDMN,2022-08-25,2025-09-05,private,Elias Blomqvist,1991-06-01,,sole trader: carpenter,2016-05-09,2022-08-25,low,business operations (sole trader) and private expenses,39000,no,no,,972,no
+CU-2NSX6JWDMN,2025-09-05,,private,Elias Blomqvist,1991-06-01,,sole trader: carpenter,2016-05-09,2025-09-05,low,business operations (sole trader) and private expenses,45000,no,no,,972,no
+CU-2OOJDFUBA4,2022-09-18,2025-09-06,business,Qyntemo Bygg AB,,2014-06-12,construction,2014-12-04,2022-09-18,low,business operations,400000,no,no,,182,no
+CU-2OOJDFUBA4,2025-09-06,,business,Qyntemo Bygg AB,,2014-06-12,construction,2014-12-04,2025-09-06,low,business operations,389000,no,no,,182,no
+CU-2PVQ6I6YTH,2023-06-03,2027-05-16,private,Emil Larsson,1992-08-03,,mechanic,2018-12-20,2023-06-03,low,salary and everyday expenses,10000,no,no,,582,no
+CU-2PVQ6I6YTH,2027-05-16,,private,Emil Larsson,1992-08-03,,mechanic,2018-12-20,2027-05-16,low,salary and everyday expenses,10000,no,no,,582,no
+CU-2SEECIRYUK,2024-10-17,2027-05-28,business,Wexlumba Båtservice AB,,2018-01-12,boat service,2021-05-28,2024-10-17,medium,business operations,285000,no,no,,163,no
+CU-2SEECIRYUK,2027-05-28,,business,Wexlumba Båtservice AB,,2018-01-12,boat service,2021-05-28,2027-05-28,medium,business operations,259000,no,no,,163,no
+CU-2T6FVDT7CQ,2023-07-31,2027-04-08,private,Yusuf Lindström,1961-11-21,,engineer,2008-06-24,2023-07-31,low,salary and everyday expenses,34000,no,no,,415,no
+CU-2T6FVDT7CQ,2027-04-08,,private,Yusuf Lindström,1961-11-21,,engineer,2008-06-24,2027-04-08,low,salary and everyday expenses,51000,no,no,,415,no
+CU-32NQRRUDB6,2022-04-21,2025-04-05,business,Qyntex Fastigheter AB,,2015-02-04,property management,2021-12-12,2022-04-21,low,business operations,228000,no,no,,145,no
+CU-32NQRRUDB6,2025-04-05,2028-03-25,business,Qyntex Fastigheter AB,,2015-02-04,property management,2021-12-12,2025-04-05,low,business operations,182000,no,no,,145,no
+CU-32NQRRUDB6,2028-03-25,,business,Qyntex Fastigheter AB,,2015-02-04,property management,2021-12-12,2028-03-25,low,business operations,200000,no,no,,145,no
+CU-34FSXGFGAM,2024-01-14,2027-06-11,private,Rasmus Kaya,1984-12-26,,customer service agent,2008-01-04,2024-01-14,low,salary and everyday expenses,24000,no,no,,113,no
+CU-34FSXGFGAM,2027-06-11,,private,Rasmus Kaya,1984-12-26,,customer service agent,2008-01-04,2027-06-11,low,salary and everyday expenses,22000,no,no,,113,no
+CU-3BG5LKGE6Z,2023-08-14,2027-06-27,private,Katarzyna Jakobsson,2001-12-24,,student,2016-05-10,2023-08-14,low,studies and everyday expenses,6000,no,no,,136,no
+CU-3BG5LKGE6Z,2027-06-27,,private,Katarzyna Jakobsson,2001-12-24,,student,2016-05-10,2027-06-27,low,studies and everyday expenses,6000,no,no,,136,no
+CU-3D4CK3SSQU,2025-05-25,,private,Mohammed Hussein,1977-02-01,,warehouse worker,2025-05-25,2025-05-25,low,salary and everyday expenses,19000,no,no,,217,no
+CU-3JCB2B3UEL,2023-07-22,2025-07-24,private,Vera Fransson,1979-03-19,,project manager,2021-07-12,2023-07-22,medium,salary and everyday expenses,29000,no,no,,126,no
+CU-3JCB2B3UEL,2025-07-24,2027-08-08,private,Vera Fransson,1979-03-19,,project manager,2021-07-12,2025-07-24,medium,salary and everyday expenses,29000,no,no,,126,no
+CU-3JCB2B3UEL,2027-08-08,,private,Vera Fransson,1979-03-19,,project manager,2021-07-12,2027-08-08,medium,salary and everyday expenses,27000,no,no,,126,no
+CU-3JNHLASBFD,2022-10-16,2025-10-09,private,Lars Bergström,2003-11-08,,student,2022-03-21,2022-10-16,low,studies and everyday expenses,10000,no,,,126,no
+CU-3JNHLASBFD,2025-10-09,,private,Lars Bergström,2003-11-08,,student,2022-03-21,2025-10-09,low,studies and everyday expenses,10000,no,no,,126,no
+CU-3QTZYKZPV4,2022-11-23,2025-11-19,private,Johan Fransson,1940-07-22,,pensioner,2000-08-04,2022-11-23,low,pension and everyday expenses,28000,no,no,,126,no
+CU-3QTZYKZPV4,2025-11-19,,private,Johan Fransson,1940-07-22,,pensioner,2000-08-04,2025-11-19,low,pension and everyday expenses,30000,no,no,,126,no
+CU-3RIUXOYVCQ,2023-02-03,2026-02-10,private,Stina Sandberg,1973-07-21,,software developer,2000-01-03,2023-02-03,low,salary and everyday expenses,39000,no,no,,116,no
+CU-3RIUXOYVCQ,2026-02-10,,private,Stina Sandberg,1973-07-21,,software developer,2000-01-03,2026-02-10,low,salary and everyday expenses,39000,no,no,,116,no
+CU-3S2ITRZ3RH,2024-05-01,2027-05-12,private,Sven Lindgren,1938-09-07,,pensioner,2014-09-07,2024-05-01,low,pension and everyday expenses,31000,no,no,,129,no
+CU-3S2ITRZ3RH,2027-05-12,,private,Sven Lindgren,1938-09-07,,pensioner,2014-09-07,2027-05-12,low,pension and everyday expenses,24000,no,no,,129,no
+CU-3SRPBFRBDA,2024-08-01,2027-07-27,private,Stina Nowak,1961-12-28,,,2007-12-04,2024-08-01,low,occasional payments,1000,no,no,,217,no
+CU-3SRPBFRBDA,2027-07-27,,private,Stina Nowak,1961-12-28,,,2007-12-04,2027-07-27,medium,occasional payments,1000,no,no,,217,no
+CU-3VHSN7TUFR,2023-12-03,2027-04-19,private,Kenneth Björk,2004-12-05,,student,2022-04-18,2023-12-03,low,studies and everyday expenses,12000,no,no,,211,no
+CU-3VHSN7TUFR,2027-04-19,,private,Kenneth Björk,2004-12-05,,student,2022-04-18,2027-04-19,low,studies and everyday expenses,11000,no,no,,211,no
+CU-3W4BTVVO5O,2022-08-07,2025-08-21,private,Lena Sandberg,1981-05-25,,chef,2008-05-09,2022-08-07,low,salary and everyday expenses,52000,no,no,,126,no
+CU-3W4BTVVO5O,2025-08-21,,private,Lena Sandberg,1981-05-25,,chef,2008-05-09,2025-08-21,low,salary and everyday expenses,52000,no,no,,126,no
+CU-3WND5KX6QH,2023-12-25,2027-05-06,private,Mariam Danielsson,2005-10-03,,student,2021-12-26,2023-12-25,low,studies and everyday expenses,12000,no,no,,461,no
+CU-3WND5KX6QH,2027-05-06,,private,Mariam Danielsson,2005-10-03,,student,2021-12-26,2027-05-06,low,studies and everyday expenses,12000,no,no,,461,no
+CU-3XYSXPYLWT,2023-12-11,2027-05-12,private,Ahmed Rahimi,1941-10-25,,unemployed,2007-05-05,2023-12-11,low,occasional payments,3000,no,no,,117,no
+CU-3XYSXPYLWT,2027-05-12,,private,Ahmed Rahimi,1941-10-25,,unemployed,2007-05-05,2027-05-12,low,occasional payments,2000,no,no,,117,no
+CU-44TFXIW5IB,2022-10-07,2025-10-03,private,Monica Haddad,1991-10-25,,police officer,2011-06-26,2022-10-07,low,salary and everyday expenses,26000,no,yes,Member of the Riksdag,116,no
+CU-44TFXIW5IB,2025-10-03,,private,Monica Haddad,1991-10-25,,police officer,2011-06-26,2025-10-03,low,salary and everyday expenses,26000,no,yes,Member of the Riksdag,116,no
+CU-4644VCH7IZ,2024-04-22,2027-04-16,private,Mehmet Lindström,2001-09-29,,student,2016-09-16,2024-04-22,low,studies and everyday expenses,15000,no,no,,972,no
+CU-4644VCH7IZ,2027-04-16,,private,Mehmet Lindström,2001-09-29,,student,2016-09-16,2027-04-16,low,studies and everyday expenses,13000,no,no,,972,no
+CU-4B6BYVBLSV,2024-05-15,2027-05-12,private,Johanna Petrovic,1936-02-22,,pensioner,2012-12-15,2024-05-15,low,pension and everyday expenses,16000,no,no,,502,no
+CU-4B6BYVBLSV,2027-05-12,,private,Johanna Petrovic,1936-02-22,,pensioner,2012-12-15,2027-05-12,low,pension and everyday expenses,16000,no,no,,502,no
+CU-4C4KG5VUVY,2023-09-27,2027-04-08,private,Roger Samuelsson,1997-08-09,,care assistant,2012-06-12,2023-09-27,low,salary and everyday expenses,34000,no,yes,Ambassador,169,no
+CU-4C4KG5VUVY,2027-04-08,,private,Roger Samuelsson,1997-08-09,,care assistant,2012-06-12,2027-04-08,medium,salary and everyday expenses,38000,no,yes,Ambassador,169,no
+CU-4CE7RX5I7A,2023-07-11,2027-04-14,private,Amina Nilsson,1997-01-09,,carpenter,2020-07-29,2023-07-11,low,salary and everyday expenses,11000,no,no,,582,no
+CU-4CE7RX5I7A,2027-04-14,,private,Amina Nilsson,1997-01-09,,carpenter,2020-07-29,2027-04-14,low,salary and everyday expenses,20000,no,no,,582,no
+CU-4CQEPMIEMO,2025-03-01,2028-02-27,private,Stefan Nilsson,1959-09-27,,pensioner,2012-03-12,2025-03-01,low,pension and everyday expenses,6000,yes,no,,169,no
+CU-4CQEPMIEMO,2028-02-27,,private,Stefan Nilsson,1959-09-27,,pensioner,2012-03-12,2028-02-27,low,pension and everyday expenses,12000,yes,no,,169,no
+CU-4DELONGPF7,2024-09-02,2027-09-21,private,Hugo Lindström,2004-12-15,,student,2021-03-05,2024-09-02,low,studies and everyday expenses,13000,no,no,,791,no
+CU-4DELONGPF7,2027-09-21,,private,Hugo Lindström,2004-12-15,,student,2021-03-05,2027-09-21,low,studies and everyday expenses,13000,no,no,,791,no
+CU-4DP5NGXEOJ,2024-09-06,2027-08-22,private,Isak Karlsson,1985-10-23,,pharmacist,2023-12-28,2024-09-06,low,salary and everyday expenses,16000,no,no,,791,no
+CU-4DP5NGXEOJ,2027-08-22,,private,Isak Karlsson,1985-10-23,,pharmacist,2023-12-28,2027-08-22,low,salary and everyday expenses,16000,no,no,,791,no
+CU-4EVHEZ2OU4,2024-01-25,2027-05-25,private,Astrid Larsson,2006-11-07,,student,2021-04-11,2024-01-25,low,studies and everyday expenses,5000,no,no,,118,no
+CU-4EVHEZ2OU4,2027-05-25,,private,Astrid Larsson,2006-11-07,,student,2021-04-11,2027-05-25,low,studies and everyday expenses,5000,no,no,,118,no
+CU-4FO6IV36D4,2023-02-15,2026-01-29,private,Axel Blomqvist,1993-02-19,,engineer,2018-09-24,2023-02-15,low,salary and everyday expenses,17000,no,no,,129,no
+CU-4FO6IV36D4,2026-01-29,,private,Axel Blomqvist,1993-02-19,,engineer,2018-09-24,2026-01-29,low,salary and everyday expenses,17000,no,no,,129,no
+CU-4GJJ7XYDZ7,2023-08-10,2027-06-30,private,Mehmet Arvidsson,1977-08-29,,project manager,1997-06-01,2023-08-10,low,salary and everyday expenses,24000,no,no,,113,no
+CU-4GJJ7XYDZ7,2027-06-30,,private,Mehmet Arvidsson,1977-08-29,,project manager,1997-06-01,2027-06-30,low,salary and everyday expenses,24000,no,no,,113,no
+CU-4I5U7J3B42,2023-01-12,2026-01-07,private,Susanne Söderberg,2000-02-12,,mechanic,2017-10-25,2023-01-12,low,salary and everyday expenses,30000,yes,no,,112,no
+CU-4I5U7J3B42,2026-01-07,2028-01-18,private,Susanne Söderberg,2000-02-12,,mechanic,2017-10-25,2026-01-07,medium,salary and everyday expenses,24000,yes,no,,112,no
+CU-4I5U7J3B42,2028-01-18,,private,Susanne Söderberg,2000-02-12,,mechanic,2017-10-25,2028-01-18,medium,salary and everyday expenses,29000,yes,no,,112,no
+CU-4J3WDRNGCC,2025-03-13,2028-03-05,private,Lars Blomqvist,2001-01-17,,student,2024-12-07,2025-03-13,low,studies and everyday expenses,12000,no,no,,217,no
+CU-4J3WDRNGCC,2028-03-05,,private,Lars Blomqvist,2001-01-17,,student,2024-12-07,2028-03-05,low,studies and everyday expenses,12000,no,no,,217,no
+CU-4NFWWSLKJR,2025-02-16,2028-01-27,private,Piotr Pettersson,1995-04-21,,mechanic,2024-07-22,2025-02-16,low,salary and everyday expenses,30000,no,no,,117,no
+CU-4NFWWSLKJR,2028-01-27,,private,Piotr Pettersson,1995-04-21,,mechanic,2024-07-22,2028-01-27,low,salary and everyday expenses,30000,no,no,,117,no
+CU-4NWIWM4QWY,2023-07-16,2027-05-20,private,Hassan Korhonen,1966-09-11,,warehouse worker,2011-09-28,2023-07-16,low,salary and everyday expenses,31000,no,no,,972,no
+CU-4NWIWM4QWY,2027-05-20,,private,Hassan Korhonen,1966-09-11,,warehouse worker,2011-09-28,2027-05-20,low,salary and everyday expenses,24000,no,no,,972,no
+CU-4UVAFSLKXY,2023-09-25,2027-04-25,private,Roger Engström,1989-06-17,,economist,2009-10-03,2023-09-25,low,salary and everyday expenses,15000,no,no,,413,no
+CU-4UVAFSLKXY,2027-04-25,,private,Roger Engström,1989-06-17,,economist,2009-10-03,2027-04-25,low,salary and everyday expenses,15000,no,no,,413,no
+CU-4VDGC5PRXO,2024-03-03,2027-04-21,private,Petra Bergström,1968-08-05,,police officer,1996-08-05,2024-03-03,low,salary and everyday expenses,10000,no,no,,415,no
+CU-4VDGC5PRXO,2027-04-21,,private,Petra Bergström,1968-08-05,,police officer,1996-08-05,2027-04-21,low,salary and everyday expenses,25000,no,no,,415,no
+CU-4VZBX5DX5P,2025-03-26,2028-03-30,business,Xeltora Bilverkstad AB,,1998-08-30,boat service,2022-05-25,2025-03-26,low,business operations,89000,no,no,,117,no
+CU-4VZBX5DX5P,2028-03-30,,business,Xeltora Bilverkstad AB,,1998-08-30,boat service,2022-05-25,2028-03-30,low,business operations,232000,no,no,,117,no
+CU-4WLTH7L7HS,2024-01-11,2027-05-19,private,Mariam Kowalski,2003-07-03,,student,2023-08-29,2024-01-11,low,studies and everyday expenses,14000,no,no,,191,no
+CU-4WLTH7L7HS,2027-05-19,,private,Mariam Kowalski,2003-07-03,,student,2023-08-29,2027-05-19,low,studies and everyday expenses,12000,no,no,,191,no
+CU-4X4PPPFINS,2024-03-10,2027-05-24,business,Zompinka Måleri AB,,2012-03-16,garden services,2024-01-05,2024-03-10,low,business operations,139000,no,no,,116,no
+CU-4X4PPPFINS,2027-05-24,,business,Zompinka Måleri AB,,2012-03-16,garden services,2024-01-05,2027-05-24,low,business operations,139000,no,no,,116,no
+CU-4XEJRO4SZD,2023-12-20,2027-06-18,private,Fredrik Wallin,1936-02-05,,pensioner,2015-07-12,2023-12-20,low,pension and everyday expenses,16000,no,no,,191,no
+CU-4XEJRO4SZD,2027-06-18,,private,Fredrik Wallin,1936-02-05,,pensioner,2015-07-12,2027-06-18,low,pension and everyday expenses,12000,no,no,,191,no
+CU-4XH2IQ6K6Q,2024-02-18,2026-02-19,private,Susanne Wallin,2003-10-08,,student,2018-07-26,2024-02-18,medium,studies and everyday expenses,16000,no,no,,126,yes
+CU-4XH2IQ6K6Q,2026-02-19,2028-02-13,private,Susanne Wallin,2003-10-08,,student,2018-07-26,2026-02-19,medium,studies and everyday expenses,16000,no,no,,126,yes
+CU-4XH2IQ6K6Q,2028-02-13,,private,Susanne Wallin,2003-10-08,,student,2018-07-26,2028-02-13,medium,studies and everyday expenses,16000,no,no,,126,yes
+CU-4ZBEQOWRTM,2024-09-07,2027-06-13,private,Gustav Korhonen,1998-07-23,,sole trader: nail salon,2019-02-03,2024-09-07,medium,business operations (sole trader) and private expenses,65000,yes,no,,112,no
+CU-4ZBEQOWRTM,2027-06-13,,private,Gustav Korhonen,1998-07-23,,sole trader: nail salon,2019-02-03,2027-06-13,medium,business operations (sole trader) and private expenses,121000,yes,no,,112,no
+CU-52UA6SODML,2023-08-25,2027-05-17,private,Saga Jönsson,1989-10-27,,electrician,2007-03-26,2023-08-25,low,salary and everyday expenses,55000,no,no,,252,no
+CU-52UA6SODML,2027-05-17,,private,Saga Jönsson,1989-10-27,,electrician,2007-03-26,2027-05-17,low,salary and everyday expenses,55000,no,no,,252,no
+CU-55ANDPOHZL,2023-11-24,2027-05-06,private,Matilda Arvidsson,1961-09-03,,civil servant,1996-10-22,2023-11-24,low,salary and everyday expenses,31000,no,no,,211,no
+CU-55ANDPOHZL,2027-05-06,,private,Matilda Arvidsson,1961-09-03,,civil servant,1996-10-22,2027-05-06,low,salary and everyday expenses,31000,no,no,,211,no
+CU-55H6NGF2K6,2023-09-21,2027-06-18,private,Petra Hussein,1961-07-12,,project manager,1992-06-03,2023-09-21,low,salary and everyday expenses,26000,no,no,,411,no
+CU-55H6NGF2K6,2027-06-18,,private,Petra Hussein,1961-07-12,,project manager,1992-06-03,2027-06-18,low,salary and everyday expenses,24000,no,no,,411,no
+CU-57PIPOTDRZ,2024-06-13,2027-05-28,business,Wobbumba Redovisning AB,,2011-03-11,accounting,2021-08-02,2024-06-13,low,business operations,359000,no,no,,413,no
+CU-57PIPOTDRZ,2027-05-28,,business,Wobbumba Redovisning AB,,2011-03-11,accounting,2021-08-02,2027-05-28,low,business operations,359000,no,no,,413,no
+CU-5GCDTBZYKT,2023-11-07,2027-06-15,private,William Svensson,1968-01-26,,doctor,1992-09-21,2023-11-07,low,salary and everyday expenses,36000,no,no,,136,no
+CU-5GCDTBZYKT,2027-06-15,,private,William Svensson,1968-01-26,,doctor,1992-09-21,2027-06-15,low,salary and everyday expenses,36000,no,no,,136,no
+CU-5LVRGZWNCE,2022-12-23,2025-12-01,private,Filip Håkansson,1987-01-03,,unemployed,2009-02-17,2022-12-23,low,occasional payments,4000,no,no,,214,no
+CU-5LVRGZWNCE,2025-12-01,,private,Filip Håkansson,1987-01-03,,unemployed,2009-02-17,2025-12-01,low,occasional payments,5000,no,no,,214,no
+CU-5MEGPKSIMK,2024-07-25,2027-07-05,business,Zompemo Design AB,,2001-10-25,graphic design,2015-05-21,2024-07-25,low,business operations,213000,no,no,,753,no
+CU-5MEGPKSIMK,2027-07-05,,business,Zompemo Design AB,,2001-10-25,graphic design,2015-05-21,2027-07-05,low,business operations,213000,no,no,,753,no
+CU-5PCFRL54HW,2025-03-04,2028-03-08,private,Amina Popescu,2005-01-18,,student,2024-11-09,2025-03-04,low,studies and everyday expenses,11000,no,no,,972,no
+CU-5PCFRL54HW,2028-03-08,,private,Amina Popescu,2005-01-18,,student,2024-11-09,2028-03-08,low,studies and everyday expenses,14000,no,no,,972,no
+CU-5Q6LTBED7O,2022-07-19,2025-07-24,private,Jan Holmberg,1983-09-30,,pharmacist,1998-02-02,2022-07-19,low,salary and everyday expenses,17000,no,,,553,no
+CU-5Q6LTBED7O,2025-07-24,,private,Jan Holmberg,1983-09-30,,pharmacist,1998-02-02,2025-07-24,low,salary and everyday expenses,31000,no,no,,553,no
+CU-5R7WYHUGT5,2022-10-24,2025-11-05,business,Xorvora Event AB,,2010-11-07,event services,2014-11-06,2022-10-24,low,business operations,173000,no,no,,392,no
+CU-5R7WYHUGT5,2025-11-05,,business,Xorvora Event AB,,2010-11-07,event services,2014-11-06,2025-11-05,low,business operations,191000,no,no,,392,no
+CU-5REW4KGRML,2024-04-16,2027-04-17,private,Oskar Petrovic,1950-04-29,,pensioner,2005-09-22,2024-04-16,low,pension and everyday expenses,19000,yes,no,,117,no
+CU-5REW4KGRML,2027-04-17,,private,Oskar Petrovic,1950-04-29,,pensioner,2005-09-22,2027-04-17,low,pension and everyday expenses,16000,yes,no,,117,no
+CU-5RI3235JTK,2023-08-23,2025-08-12,private,Joel Eklund,1968-04-04,,sole trader: market stall,1995-12-21,2023-08-23,medium,business operations (sole trader) and private expenses,76000,yes,no,,136,no
+CU-5RI3235JTK,2025-08-12,2027-08-18,private,Joel Eklund,1968-04-04,,sole trader: market stall,1995-12-21,2025-08-12,medium,business operations (sole trader) and private expenses,88000,yes,no,,136,no
+CU-5RI3235JTK,2027-08-18,,private,Joel Eklund,1968-04-04,,sole trader: market stall,1995-12-21,2027-08-18,medium,business operations (sole trader) and private expenses,71000,yes,no,,136,no
+CU-5XWPGDUOLE,2023-06-02,2027-05-24,private,Noor Lundgren,1961-05-06,,police officer,2010-05-31,2023-06-02,low,occasional payments,1000,no,no,,582,no
+CU-5XWPGDUOLE,2027-05-24,,private,Noor Lundgren,1961-05-06,,police officer,2010-05-31,2027-05-24,medium,occasional payments,1000,no,no,,582,no
+CU-5YEHRN4TEX,2022-09-23,2025-09-06,private,Jenny Jönsson,1967-07-24,,preschool teacher,2001-07-06,2022-09-23,low,salary and everyday expenses,36000,no,no,,461,no
+CU-5YEHRN4TEX,2025-09-06,,private,Jenny Jönsson,1967-07-24,,preschool teacher,2001-07-06,2025-09-06,low,salary and everyday expenses,36000,no,no,,461,no
+CU-5ZDCM7TOBE,2027-09-08,,private,Kenneth Björk,1975-04-13,,warehouse worker,2027-09-08,2027-09-08,low,salary and everyday expenses,40000,no,no,,211,no
+CU-62FDKF7AJF,2023-12-02,2027-05-12,private,Jonas Magnusson,1989-03-21,,carpenter,2012-12-18,2023-12-02,low,salary and everyday expenses,42000,no,no,,145,no
+CU-62FDKF7AJF,2027-05-12,,private,Jonas Magnusson,1989-03-21,,carpenter,2012-12-18,2027-05-12,low,salary and everyday expenses,33000,no,no,,145,no
+CU-63BDZDX2K5,2022-05-28,2025-06-14,business,Wyrkex Import AB,,2015-12-15,wholesale import,2016-07-05,2022-05-28,low,business operations,409000,no,no,,120,no
+CU-63BDZDX2K5,2025-06-14,2027-06-08,business,Wyrkex Import AB,,2015-12-15,wholesale import,2016-07-05,2025-06-14,medium,business operations,409000,no,no,,120,no
+CU-63BDZDX2K5,2027-06-08,,business,Wyrkex Import AB,,2015-12-15,wholesale import,2016-07-05,2027-06-08,medium,business operations,490000,no,no,,120,no
+CU-63KE5DTN3E,2024-03-30,2027-04-14,private,Camilla Jönsson,1941-10-23,,pensioner,2010-09-03,2024-03-30,low,pension and everyday expenses,23000,yes,no,,141,yes
+CU-63KE5DTN3E,2027-04-14,,private,Camilla Jönsson,1941-10-23,,pensioner,2010-09-03,2027-04-14,medium,pension and everyday expenses,22000,yes,no,,141,yes
+CU-6AYFHCXNZF,2024-06-28,2027-06-24,private,Adam Wikström,2002-03-02,,self-employed abroad,2022-11-30,2024-06-28,low,occasional payments,1000,no,no,,722,no
+CU-6AYFHCXNZF,2027-06-24,,private,Adam Wikström,2002-03-02,,self-employed abroad,2022-11-30,2027-06-24,low,occasional payments,1000,no,no,,722,no
+CU-6BKUQRXWCU,2022-12-20,2025-12-18,private,Roger Jakobsson,2004-04-19,,student,2020-10-10,2022-12-20,low,studies and everyday expenses,7000,no,no,,117,no
+CU-6BKUQRXWCU,2025-12-18,,private,Roger Jakobsson,2004-04-19,,student,2020-10-10,2025-12-18,low,studies and everyday expenses,7000,no,no,,117,no
+CU-6BLFK5MTV2,2023-02-06,2026-02-03,private,Wilma Ahmed,1995-05-01,,sole trader: piano teacher,2010-04-07,2023-02-06,low,business operations (sole trader) and private expenses,69000,no,no,,217,no
+CU-6BLFK5MTV2,2026-02-03,,private,Wilma Ahmed,1995-05-01,,sole trader: piano teacher,2010-04-07,2026-02-03,low,business operations (sole trader) and private expenses,69000,no,no,,217,no
+CU-6BZ4SIZSXH,2022-11-18,2025-11-09,private,Juha Lundqvist,1962-12-10,,consultant,2001-01-10,2022-11-18,low,salary and everyday expenses,29000,no,no,,120,no
+CU-6BZ4SIZSXH,2025-11-09,,private,Juha Lundqvist,1962-12-10,,consultant,2001-01-10,2025-11-09,low,salary and everyday expenses,19000,no,no,,120,no
+CU-6BZGMIFLL3,2024-09-03,2027-04-26,private,Hanna Jansson,1999-07-01,,sole trader: market stall,2024-02-13,2024-09-03,medium,business operations (sole trader) and private expenses,52000,yes,no,,722,no
+CU-6BZGMIFLL3,2027-04-26,,private,Hanna Jansson,1999-07-01,,sole trader: market stall,2024-02-13,2027-04-26,medium,business operations (sole trader) and private expenses,52000,yes,no,,722,no
+CU-6CYTHGT3CA,2022-07-02,2025-07-15,private,Amina Mattsson,1994-10-05,,cleaner,2010-06-22,2022-07-02,low,salary and everyday expenses,20000,no,no,,214,no
+CU-6CYTHGT3CA,2025-07-15,,private,Amina Mattsson,1994-10-05,,pharmacist,2010-06-22,2025-07-15,low,salary and everyday expenses,27000,no,no,,214,no
+CU-6KV7BPSYLC,2023-04-02,2026-03-12,private,Axel Gustafsson,1953-05-07,,pensioner,1994-08-16,2023-04-02,low,pension and everyday expenses,21000,yes,,,421,no
+CU-6KV7BPSYLC,2026-03-12,,private,Axel Gustafsson,1953-05-07,,pensioner,1994-08-16,2026-03-12,low,pension and everyday expenses,15000,yes,no,,421,no
+CU-6PB6VJK2DF,2024-08-21,2027-08-18,private,Julia Persson,1944-06-28,,pensioner,2017-08-18,2024-08-21,low,pension and everyday expenses,26000,no,no,,112,no
+CU-6PB6VJK2DF,2027-08-18,,private,Julia Persson,1944-06-28,,pensioner,2017-08-18,2027-08-18,low,pension and everyday expenses,23000,no,no,,112,no
+CU-6QCD3JYHR5,2024-12-17,2028-01-01,private,Anna Eriksson,1966-03-27,,bus driver,1991-04-18,2024-12-17,low,salary and everyday expenses,19000,no,no,,120,no
+CU-6QCD3JYHR5,2028-01-01,,private,Anna Eriksson,1966-03-27,,bus driver,1991-04-18,2028-01-01,low,salary and everyday expenses,19000,no,no,,120,no
+CU-6RB6KFP4U5,2022-10-13,2025-10-13,private,Thomas Björk,1935-07-11,,pensioner,2012-04-25,2022-10-13,low,pension and everyday expenses,32000,no,no,,972,no
+CU-6RB6KFP4U5,2025-10-13,,private,Thomas Björk,1935-07-11,,pensioner,2012-04-25,2025-10-13,low,pension and everyday expenses,26000,no,no,,972,no
+CU-6SRGIF3MHV,2022-12-04,2025-11-21,private,Filip Kaya,2006-10-19,,student,2022-07-12,2022-12-04,low,studies and everyday expenses,16000,no,no,,112,no
+CU-6SRGIF3MHV,2025-11-21,,private,Filip Kaya,2006-10-19,,student,2022-07-12,2025-11-21,low,studies and everyday expenses,12000,no,no,,112,no
+CU-6UOP7ZDK66,2024-09-13,2027-09-15,private,Olof Hussein,2002-05-23,,student,2020-05-25,2024-09-13,low,studies and everyday expenses,7000,no,no,,114,yes
+CU-6UOP7ZDK66,2027-09-15,,private,Olof Hussein,2002-05-23,,student,2020-05-25,2027-09-15,low,studies and everyday expenses,12000,no,no,,114,yes
+CU-6XKBDOOK2W,2023-03-13,2026-03-19,private,Gunilla Bergström,2007-11-15,,student,2023-03-07,2023-03-13,low,studies and everyday expenses,11000,no,no,,831,no
+CU-6XKBDOOK2W,2026-03-19,,private,Gunilla Bergström,2007-11-15,,student,2023-03-07,2026-03-19,low,studies and everyday expenses,11000,no,no,,831,no
+CU-6XKRD7WWVW,2023-06-19,2027-05-01,private,Ida Holm,1982-03-28,,retired abroad,2001-05-31,2023-06-19,low,savings,1000,no,no,,117,no
+CU-6XKRD7WWVW,2027-05-01,,private,Ida Holm,1982-03-28,,retired abroad,2001-05-31,2027-05-01,low,savings,1000,no,no,,117,no
+CU-73UVHQUZ6I,2025-01-17,2028-01-20,private,Kenneth Jonsson,2006-08-28,,student,2024-06-07,2025-01-17,low,studies and everyday expenses,12000,yes,no,,114,no
+CU-73UVHQUZ6I,2028-01-20,,private,Kenneth Jonsson,2006-08-28,,student,2024-06-07,2028-01-20,low,studies and everyday expenses,12000,yes,no,,114,no
+CU-74CTUIUVDT,2024-11-09,2027-11-27,private,Mattias Sjöberg,1970-06-14,,warehouse worker,2009-04-10,2024-11-09,low,salary and everyday expenses,25000,no,no,,502,no
+CU-74CTUIUVDT,2027-11-27,,private,Mattias Sjöberg,1970-06-14,,warehouse worker,2009-04-10,2027-11-27,low,salary and everyday expenses,25000,no,no,,502,no
+CU-74WPPKDOBZ,2023-10-28,2027-06-21,private,Birgitta Isaksson,1972-06-19,,accountant,2008-01-22,2023-10-28,low,salary and everyday expenses,24000,no,no,,182,no
+CU-74WPPKDOBZ,2027-06-21,,private,Birgitta Isaksson,1972-06-19,,doctor,2008-01-22,2027-06-21,low,salary and everyday expenses,24000,no,no,,182,no
+CU-74YQLZFBE6,2025-03-09,2028-03-16,private,Agneta Gunnarsson,1966-07-31,,project manager,2024-11-18,2025-03-09,low,salary and everyday expenses,19000,no,no,,415,no
+CU-74YQLZFBE6,2028-03-16,,private,Agneta Gunnarsson,1966-07-31,,project manager,2024-11-18,2028-03-16,low,salary and everyday expenses,19000,no,no,,415,no
+CU-76GOWQCYGU,2023-11-21,2027-06-24,private,Sanna Mohamed,1964-02-17,,chef,2014-11-22,2023-11-21,low,salary and everyday expenses,9000,no,no,,126,no
+CU-76GOWQCYGU,2027-06-24,,private,Sanna Mohamed,1964-02-17,,chef,2014-11-22,2027-06-24,low,salary and everyday expenses,25000,no,no,,126,no
+CU-76PUAOPCHT,2022-08-19,2025-07-28,private,Elias Hansson,1972-12-22,,civil servant,2006-12-31,2022-08-19,low,occasional payments,1000,no,no,,163,no
+CU-76PUAOPCHT,2025-07-28,,private,Elias Hansson,1972-12-22,,civil servant,2006-12-31,2025-07-28,low,occasional payments,1000,no,no,,163,no
+CU-7ACWET2PM6,2023-09-19,2027-04-25,private,Juha Mohamed,1965-04-02,,researcher,2022-06-12,2023-09-19,low,salary and everyday expenses,20000,no,no,,413,no
+CU-7ACWET2PM6,2027-04-25,,private,Juha Mohamed,1965-04-02,,researcher,2022-06-12,2027-04-25,low,salary and everyday expenses,19000,no,no,,413,no
+CU-7CS6LAICD6,2026-01-01,2028-01-16,business,Zuntumba Måleri AB,,2019-05-24,painting,2026-01-01,2026-01-01,medium,business operations,469000,no,no,,163,no
+CU-7CS6LAICD6,2028-01-16,,business,Zuntumba Måleri AB,,2019-05-24,painting,2026-01-01,2028-01-16,medium,business operations,469000,no,no,,163,no
+CU-7H2GNGMAYV,2023-02-05,2026-02-14,private,Gunilla Söderberg,1981-04-21,,software developer,2021-09-27,2023-02-05,low,salary and everyday expenses,34000,no,no,,211,no
+CU-7H2GNGMAYV,2026-02-14,,private,Gunilla Söderberg,1981-04-21,,software developer,2021-09-27,2026-02-14,low,salary and everyday expenses,33000,no,no,,211,no
+CU-7IO2GGLMXS,2022-12-09,2025-12-13,private,Hugo Fredriksson,1977-08-22,,accountant,2007-06-14,2022-12-09,low,salary and everyday expenses,29000,no,no,,217,no
+CU-7IO2GGLMXS,2025-12-13,,private,Hugo Fredriksson,1977-08-22,,accountant,2007-06-14,2025-12-13,low,salary and everyday expenses,29000,no,no,,217,no
+CU-7N5KSWG7TM,2023-08-05,2027-06-13,private,Astrid Jakobsson,1964-04-02,,sole trader: piano teacher,2016-09-25,2023-08-05,low,business operations (sole trader) and private expenses,47000,no,no,,191,no
+CU-7N5KSWG7TM,2027-06-13,,private,Astrid Jakobsson,1964-04-02,,sole trader: piano teacher,2016-09-25,2027-06-13,low,business operations (sole trader) and private expenses,42000,no,no,,191,no
+CU-7PYWUZKE33,2023-05-04,2027-06-07,private,Astrid Jönsson,1992-05-04,,unemployed,2015-03-29,2023-05-04,low,savings,2000,no,no,,413,no
+CU-7PYWUZKE33,2027-06-07,,private,Astrid Jönsson,1992-05-04,,unemployed,2015-03-29,2027-06-07,low,savings,2000,no,no,,413,no
+CU-7QRJTXZTR3,2022-08-04,2025-07-18,private,Petra Danielsson,1974-05-01,,sales assistant,1995-12-20,2022-08-04,low,salary and everyday expenses,13000,no,no,,217,no
+CU-7QRJTXZTR3,2025-07-18,,private,Petra Danielsson,1974-05-01,,sales assistant,1995-12-20,2025-07-18,low,salary and everyday expenses,13000,no,no,,217,no
+CU-7UWXJM2D4X,2024-09-21,2027-10-03,private,Fredrik Nilsson,1998-06-03,,sales assistant,2022-11-07,2024-09-21,low,salary and everyday expenses,15000,no,no,,652,no
+CU-7UWXJM2D4X,2027-10-03,,private,Fredrik Nilsson,1998-06-03,,sales assistant,2022-11-07,2027-10-03,low,salary and everyday expenses,40000,no,no,,652,no
+CU-A2QH2YNE3G,2022-10-07,2025-10-22,private,Susanne Karimi,1993-12-11,,lawyer,2018-02-26,2022-10-07,low,salary and everyday expenses,36000,no,no,,145,no
+CU-A2QH2YNE3G,2025-10-22,,private,Susanne Karimi,1993-12-11,,lawyer,2018-02-26,2025-10-22,low,salary and everyday expenses,36000,no,no,,145,no
+CU-A4LF6X2US7,2024-05-31,2027-06-15,business,Wyrkemo Import AB,,2004-09-10,wholesale import,2023-05-23,2024-05-31,low,business operations,107000,no,no,,126,no
+CU-A4LF6X2US7,2027-06-15,,business,Wyrkemo Import AB,,2004-09-10,wholesale import,2023-05-23,2027-06-15,low,business operations,107000,no,no,,126,no
+CU-A4VWAS3M6O,2025-03-27,2028-03-30,business,Wexlemo Bilverkstad AB,,2023-07-20,car repair,2025-03-02,2025-03-27,low,business operations,424000,no,no,,252,no
+CU-A4VWAS3M6O,2028-03-30,,business,Wexlemo Bilverkstad AB,,2023-07-20,car repair,2025-03-02,2028-03-30,medium,business operations,424000,no,no,,252,no
+CU-A7K3TMICN4,2023-03-26,2026-03-26,private,Ingrid Eriksson,1989-06-26,,software developer,2020-09-18,2023-03-26,low,salary and everyday expenses,9000,no,no,,136,no
+CU-A7K3TMICN4,2026-03-26,,private,Ingrid Eriksson,1989-06-26,,software developer,2020-09-18,2026-03-26,low,salary and everyday expenses,22000,no,no,,136,no
+CU-AACAX4KPRX,2025-03-27,2028-04-10,private,Viktor Jonsson,2002-12-12,,student,2021-04-08,2025-03-27,low,studies and everyday expenses,12000,no,no,,802,no
+CU-AACAX4KPRX,2028-04-10,,private,Viktor Jonsson,2002-12-12,,student,2021-04-08,2028-04-10,low,studies and everyday expenses,12000,no,no,,802,no
+CU-ACZKNOZX3J,2025-02-06,2028-01-26,private,Alva Henriksson,1986-05-22,,,2024-12-30,2025-02-06,low,salary and everyday expenses,1000,no,no,,415,no
+CU-ACZKNOZX3J,2028-01-26,,private,Alva Henriksson,1986-05-22,,,2024-12-30,2028-01-26,low,salary and everyday expenses,1000,no,no,,415,no
+CU-AESNCBIYXU,2023-11-26,2027-04-18,private,Frida Virtanen,1953-06-25,,pensioner,2003-12-02,2023-11-26,low,pension and everyday expenses,10000,yes,no,,553,no
+CU-AESNCBIYXU,2027-04-18,,private,Frida Virtanen,1953-06-25,,pensioner,2003-12-02,2027-04-18,low,pension and everyday expenses,10000,yes,no,,553,no
+CU-AGZRFEQ75M,2024-02-12,2027-06-04,private,Birgitta Jovanovic,1986-07-16,,sales assistant,2013-03-01,2024-02-12,low,salary and everyday expenses,33000,no,no,,141,no
+CU-AGZRFEQ75M,2027-06-04,,private,Birgitta Jovanovic,1986-07-16,,sales assistant,2013-03-01,2027-06-04,low,salary and everyday expenses,33000,no,no,,141,no
+CU-AIEBS2DO5F,2022-11-28,2025-11-11,private,Sven Larsson,1983-10-22,,accountant,1999-11-19,2022-11-28,low,salary and everyday expenses,37000,no,,,702,no
+CU-AIEBS2DO5F,2025-11-11,,private,Sven Larsson,1983-10-22,,accountant,1999-11-19,2025-11-11,low,salary and everyday expenses,37000,no,no,,702,no
+CU-AIV42SXZJV,2023-02-13,2026-02-01,private,Jan Haddad,1985-12-13,,lawyer,2003-10-07,2023-02-13,low,salary and everyday expenses,11000,no,no,,113,no
+CU-AIV42SXZJV,2026-02-01,,private,Jan Haddad,1985-12-13,,lawyer,2003-10-07,2026-02-01,low,salary and everyday expenses,11000,no,no,,113,no
+CU-AJWC2GZXOY,2024-05-14,2027-06-27,private,Gustav Eriksson,1978-10-19,,cleaner,2011-05-30,2024-05-14,medium,salary and everyday expenses,27000,no,no,,417,no
+CU-AJWC2GZXOY,2027-06-27,,private,Gustav Eriksson,1978-10-19,,cleaner,2011-05-30,2027-06-27,medium,salary and everyday expenses,24000,no,no,,417,no
+CU-AJY5ULHJDJ,2025-05-31,,private,Alva Popescu,1936-04-01,,pensioner,2025-05-31,2025-05-31,low,pension and everyday expenses,14000,yes,no,,169,no
+CU-ALADA32E3D,2024-06-27,2027-06-29,private,Joel Nyberg,1993-06-03,,sole trader: hairdresser,2008-08-22,2024-06-27,medium,business operations (sole trader) and private expenses,42000,no,no,,126,no
+CU-ALADA32E3D,2027-06-29,,private,Joel Nyberg,1993-06-03,,sole trader: hairdresser,2008-08-22,2027-06-29,medium,business operations (sole trader) and private expenses,42000,no,no,,126,no
+CU-ALHE5TCRTY,2023-06-11,2027-06-03,private,Ella Lundin,1969-09-22,,on parental leave,2005-02-13,2023-06-11,low,occasional payments,1000,no,no,,169,no
+CU-ALHE5TCRTY,2027-06-03,,private,Ella Lundin,1969-09-22,,on parental leave,2005-02-13,2027-06-03,low,occasional payments,1000,no,no,,169,no
+CU-ALIPYCPOTI,2024-03-17,2027-05-19,private,Ulla Jansson,1988-09-18,,economist,2011-10-05,2024-03-17,low,salary and everyday expenses,24000,no,no,,120,no
+CU-ALIPYCPOTI,2027-05-19,,private,Ulla Jansson,1988-09-18,,economist,2011-10-05,2027-05-19,low,salary and everyday expenses,24000,no,no,,120,no
+CU-APVWG2ID4R,2024-05-26,2027-06-10,private,Andreas Kaya,1952-05-27,,pensioner,2014-05-15,2024-05-26,low,pension and everyday expenses,28000,yes,no,,972,no
+CU-APVWG2ID4R,2027-06-10,,private,Andreas Kaya,1952-05-27,,pensioner,2014-05-15,2027-06-10,low,pension and everyday expenses,28000,yes,no,,972,no
+CU-AQO57USTCZ,2023-05-10,2027-06-05,private,Tilda Nilsson,2002-02-13,,student,2022-04-08,2023-05-10,low,studies and everyday expenses,8000,no,no,,117,no
+CU-AQO57USTCZ,2027-06-05,,private,Tilda Nilsson,2002-02-13,,student,2022-04-08,2027-06-05,low,studies and everyday expenses,17000,no,no,,117,no
+CU-AULN7OPFPL,2024-09-27,2027-10-05,private,Vera Engström,1995-07-10,,chef,2024-02-21,2024-09-27,low,salary and everyday expenses,29000,no,no,,417,no
+CU-AULN7OPFPL,2027-10-05,,private,Vera Engström,1995-07-10,,chef,2024-02-21,2027-10-05,low,salary and everyday expenses,29000,no,no,,417,no
+CU-AYAKPU4LGM,2023-04-07,2026-03-19,private,Ebba Berg,1976-04-10,,project manager,1996-01-21,2023-04-07,low,salary and everyday expenses,20000,no,no,,582,no
+CU-AYAKPU4LGM,2026-03-19,2028-03-08,private,Ebba Berg,1976-04-10,,project manager,1996-01-21,2026-03-19,medium,salary and everyday expenses,22000,no,no,,582,no
+CU-AYAKPU4LGM,2028-03-08,,private,Ebba Berg,1976-04-10,,project manager,1996-01-21,2028-03-08,medium,salary and everyday expenses,21000,no,no,,582,no
+CU-AZEW4IH3BM,2025-03-21,2028-03-22,private,Gunilla Korhonen,1937-09-12,,pensioner,2006-05-01,2025-03-21,low,pension and everyday expenses,24000,no,no,,553,no
+CU-AZEW4IH3BM,2028-03-22,,private,Gunilla Korhonen,1937-09-12,,pensioner,2006-05-01,2028-03-22,medium,pension and everyday expenses,18000,no,no,,553,no
+CU-AZNCXFTA2I,2024-06-01,2027-05-13,private,Matilda Lindberg,1999-09-21,,sole trader: restaurant,2021-07-06,2024-06-01,medium,business operations (sole trader) and private expenses,87000,yes,no,,191,no
+CU-AZNCXFTA2I,2027-05-13,,private,Matilda Lindberg,1999-09-21,,sole trader: restaurant,2021-07-06,2027-05-13,medium,business operations (sole trader) and private expenses,67000,yes,no,,191,no
+CU-BDZV2OIVOQ,2025-01-14,2027-05-17,private,Astrid Berglund,2004-08-21,,student,2023-02-03,2025-01-14,medium,studies and everyday expenses,13000,no,no,,129,no
+CU-BDZV2OIVOQ,2027-05-17,,private,Astrid Berglund,2004-08-21,,student,2023-02-03,2027-05-17,medium,studies and everyday expenses,15000,no,no,,129,no
+CU-BEA7JWMGCN,2025-03-13,2028-02-21,private,Thomas Nyström,1948-09-15,,pensioner,1995-11-25,2025-03-13,low,pension and everyday expenses,33000,yes,no,,141,no
+CU-BEA7JWMGCN,2028-02-21,,private,Thomas Nyström,1948-09-15,,pensioner,1995-11-25,2028-02-21,low,pension and everyday expenses,33000,yes,no,,141,no
+CU-BEYXPGYRIP,2023-10-09,2027-06-17,private,Leyla Björk,1988-09-04,,,2021-01-04,2023-10-09,low,salary and everyday expenses,3000,no,,,141,yes
+CU-BEYXPGYRIP,2027-06-17,,private,Leyla Björk,1988-09-04,,,2021-01-04,2027-06-17,low,salary and everyday expenses,2000,no,no,,141,yes
+CU-BK2UPZT2PF,2023-09-29,2027-04-19,private,Kenneth Jovanovic,2004-05-23,,economist,2021-10-24,2023-09-29,low,occasional payments,1000,no,no,,114,no
+CU-BK2UPZT2PF,2027-04-19,,private,Kenneth Jovanovic,2004-05-23,,economist,2021-10-24,2027-04-19,low,occasional payments,1000,no,no,,114,no
+CU-BMJNKI2YZ3,2024-05-07,2027-04-19,private,Sanna Axelsson,1972-10-02,,consultant,2012-10-29,2024-05-07,medium,salary and everyday expenses,25000,no,no,,120,no
+CU-BMJNKI2YZ3,2027-04-19,,private,Sanna Axelsson,1972-10-02,,consultant,2012-10-29,2027-04-19,medium,salary and everyday expenses,46000,no,no,,120,no
+CU-BN4TWQXTO7,2023-02-17,2026-03-02,private,Amanda Björk,1984-07-16,,police officer,2021-01-28,2023-02-17,low,salary and everyday expenses,27000,no,no,,120,no
+CU-BN4TWQXTO7,2026-03-02,,private,Amanda Björk,1984-07-16,,police officer,2021-01-28,2026-03-02,low,salary and everyday expenses,27000,no,no,,120,no
+CU-BPNRSSZIAF,2022-11-27,2025-11-09,business,Wexlitta Redovisning AB,,2018-05-01,accounting,2019-04-21,2022-11-27,low,business operations,215000,no,no,,118,no
+CU-BPNRSSZIAF,2025-11-09,,business,Wexlitta Redovisning AB,,2018-05-01,accounting,2019-04-21,2025-11-09,low,business operations,211000,no,no,,118,no
+CU-BRQNYJOZIG,2022-11-05,2025-10-22,private,Noor Söderberg,1960-06-11,,pensioner,2019-08-09,2022-11-05,low,pension and everyday expenses,16000,no,no,,182,no
+CU-BRQNYJOZIG,2025-10-22,,private,Noor Söderberg,1960-06-11,,pensioner,2019-08-09,2025-10-22,low,pension and everyday expenses,15000,no,no,,182,no
+CU-BSAJRGOZWO,2022-12-14,2025-12-18,private,Mikael Jovanovic,2004-03-30,,student,2020-12-16,2022-12-14,low,studies and everyday expenses,5000,yes,no,,217,no
+CU-BSAJRGOZWO,2025-12-18,,private,Mikael Jovanovic,2004-03-30,,student,2020-12-16,2025-12-18,low,studies and everyday expenses,13000,yes,no,,217,no
+CU-BSKP674IMZ,2023-11-03,2027-05-18,private,Roger Larsson,2005-08-02,,student,2020-12-09,2023-11-03,low,studies and everyday expenses,16000,no,no,,652,no
+CU-BSKP674IMZ,2027-05-18,,private,Roger Larsson,2005-08-02,,student,2020-12-09,2027-05-18,low,studies and everyday expenses,16000,no,no,,652,no
+CU-BTWJ3YPUFX,2024-03-26,2027-06-05,private,Lucas Sjöberg,2007-10-01,,student,2022-01-16,2024-03-26,low,studies and everyday expenses,14000,no,no,,113,no
+CU-BTWJ3YPUFX,2027-06-05,,private,Lucas Sjöberg,2007-10-01,,student,2022-01-16,2027-06-05,low,studies and everyday expenses,14000,no,no,,113,no
+CU-BV2D2J7PS6,2024-04-05,2027-04-21,private,Hugo Arvidsson,2000-04-28,,self-employed abroad,2018-01-12,2024-04-05,low,savings,2000,no,no,,411,no
+CU-BV2D2J7PS6,2027-04-21,,private,Hugo Arvidsson,2000-04-28,,self-employed abroad,2018-01-12,2027-04-21,low,savings,2000,no,no,,411,no
+CU-BWB2E6LOR7,2022-09-12,2025-09-18,business,Xeltinka Design AB,,2015-02-26,graphic design,2018-12-05,2022-09-12,low,business operations,136000,no,no,,191,no
+CU-BWB2E6LOR7,2025-09-18,,business,Xeltinka Design AB,,2015-02-26,graphic design,2018-12-05,2025-09-18,low,business operations,116000,no,no,,191,no
+CU-BXDP3YCSR6,2023-07-02,2027-04-17,private,Wilma Wikström,1940-06-23,,pensioner,2010-05-10,2023-07-02,low,pension and everyday expenses,28000,yes,no,,175,no
+CU-BXDP3YCSR6,2027-04-17,,private,Wilma Wikström,1940-06-23,,pensioner,2010-05-10,2027-04-17,low,pension and everyday expenses,24000,yes,no,,175,no
+CU-BY7P35VL6Y,2025-02-01,2028-01-13,private,Leo Jovanovic,1991-12-09,,warehouse worker,2007-01-04,2025-02-01,low,salary and everyday expenses,19000,no,no,,852,no
+CU-BY7P35VL6Y,2028-01-13,,private,Leo Jovanovic,1991-12-09,,warehouse worker,2007-01-04,2028-01-13,low,salary and everyday expenses,19000,no,no,,852,no
+CU-BYJEESPLQP,2024-06-03,2027-05-29,private,Mariam Sjöberg,1986-03-04,,consultant,2006-06-01,2024-06-03,low,salary and everyday expenses,22000,no,no,,392,no
+CU-BYJEESPLQP,2027-05-29,,private,Mariam Sjöberg,1986-03-04,,consultant,2006-06-01,2027-05-29,low,salary and everyday expenses,16000,no,no,,392,no
+CU-BYJFUPIHFC,2024-06-05,2027-06-21,private,Emma Eriksson,1938-02-11,,pensioner,2001-04-21,2024-06-05,low,pension and everyday expenses,12000,no,no,,652,no
+CU-BYJFUPIHFC,2027-06-21,,private,Emma Eriksson,1938-02-11,,pensioner,2001-04-21,2027-06-21,low,pension and everyday expenses,10000,no,no,,652,no
+CU-BYYXX55FSF,2025-01-05,2028-01-03,private,Malin Wallin,1998-11-14,,pharmacist,2020-04-24,2025-01-05,low,salary and everyday expenses,41000,no,no,,217,no
+CU-BYYXX55FSF,2028-01-03,,private,Malin Wallin,1998-11-14,,mechanic,2020-04-24,2028-01-03,medium,salary and everyday expenses,31000,no,no,,217,no
+CU-C2WAN3TXCV,2025-01-08,2028-01-09,private,Therese Bergman,2003-02-12,,student,2022-02-19,2025-01-08,low,studies and everyday expenses,18000,no,no,,415,no
+CU-C2WAN3TXCV,2028-01-09,,private,Therese Bergman,2003-02-12,,student,2022-02-19,2028-01-09,low,studies and everyday expenses,18000,no,no,,415,no
+CU-C4WUIRTGJU,2022-09-12,2025-09-04,private,Roger Mohamed,1961-12-28,,unemployed,2004-06-20,2022-09-12,low,salary and everyday expenses,4000,no,no,,191,no
+CU-C4WUIRTGJU,2025-09-04,,private,Roger Mohamed,1961-12-28,,unemployed,2004-06-20,2025-09-04,low,salary and everyday expenses,4000,no,no,,191,no
+CU-C52ZRGCR54,2022-07-05,2025-06-23,private,Emma Sandberg,1994-01-04,,nurse,2015-06-21,2022-07-05,low,salary and everyday expenses,30000,no,no,,117,no
+CU-C52ZRGCR54,2025-06-23,,private,Emma Sandberg,1994-01-04,,nurse,2015-06-21,2025-06-23,low,salary and everyday expenses,30000,no,no,,117,no
+CU-C5CLNPJSHI,2024-08-28,2027-08-17,private,Olof Wallin,1986-05-24,,customer service agent,2016-05-23,2024-08-28,low,salary and everyday expenses,29000,no,no,,120,no
+CU-C5CLNPJSHI,2027-08-17,,private,Olof Wallin,1986-05-24,,customer service agent,2016-05-23,2027-08-17,low,salary and everyday expenses,32000,no,no,,120,no
+CU-CCCKZ5Z5SH,2025-03-31,2028-04-06,private,Margareta Jansson,1984-10-21,,electrician,2025-01-01,2025-03-31,low,salary and everyday expenses,25000,no,no,,431,no
+CU-CCCKZ5Z5SH,2028-04-06,,private,Margareta Jansson,1984-10-21,,customer service agent,2025-01-01,2028-04-06,medium,salary and everyday expenses,26000,no,no,,431,no
+CU-CKTIG4M6Z2,2022-06-29,2025-06-11,private,Therese Bengtsson,1961-07-15,,sole trader: web developer,1996-10-23,2022-06-29,low,business operations (sole trader) and private expenses,47000,no,no,,163,no
+CU-CKTIG4M6Z2,2025-06-11,,private,Therese Bengtsson,1961-07-15,,sole trader: web developer,1996-10-23,2025-06-11,low,business operations (sole trader) and private expenses,47000,no,no,,163,no
+CU-CKYD7ZCKTF,2023-02-20,2026-02-13,business,Xorvulix Båtservice AB,,2018-12-21,boat service,2022-05-12,2023-02-20,low,business operations,457000,no,no,,116,no
+CU-CKYD7ZCKTF,2026-02-13,,business,Xorvulix Båtservice AB,,2018-12-21,boat service,2022-05-12,2026-02-13,low,business operations,329000,no,no,,116,no
+CU-CM46JWNPWZ,2023-03-19,2026-03-23,private,Ahmed Lundberg,1988-05-22,,bus driver,2012-01-29,2023-03-19,low,salary and everyday expenses,1000,no,no,,112,no
+CU-CM46JWNPWZ,2026-03-23,,private,Ahmed Lundberg,1988-05-22,,bus driver,2012-01-29,2026-03-23,low,salary and everyday expenses,1000,no,no,,112,no
+CU-CP5DQOJW53,2023-07-25,2027-06-09,private,Klara Berglund,1976-02-28,,preschool teacher,1991-01-23,2023-07-25,low,salary and everyday expenses,33000,no,no,,753,no
+CU-CP5DQOJW53,2027-06-09,,private,Klara Berglund,1976-02-28,,preschool teacher,1991-01-23,2027-06-09,low,salary and everyday expenses,56000,no,no,,753,no
+CU-CQO2FV42R5,2023-07-30,2027-06-30,private,Annika Korhonen,1971-05-14,,sales assistant,2010-01-30,2023-07-30,low,salary and everyday expenses,14000,no,no,,123,no
+CU-CQO2FV42R5,2027-06-30,,private,Annika Korhonen,1971-05-14,,sales assistant,2010-01-30,2027-06-30,medium,salary and everyday expenses,29000,no,no,,123,no
+CU-CRONLBA7MV,2024-12-30,2028-01-05,private,Emma Lundberg,1956-09-26,,pensioner,1999-03-29,2024-12-30,low,pension and everyday expenses,29000,no,no,,136,no
+CU-CRONLBA7MV,2028-01-05,,private,Emma Lundberg,1956-09-26,,pensioner,1999-03-29,2028-01-05,low,pension and everyday expenses,25000,no,no,,136,no
+CU-CS33VUSSSW,2022-06-05,2025-06-01,private,Ingrid Hussein,1992-09-05,,consultant,2018-04-24,2022-06-05,low,salary and everyday expenses,49000,no,no,,123,no
+CU-CS33VUSSSW,2025-06-01,,private,Ingrid Hussein,1992-09-05,,consultant,2018-04-24,2025-06-01,low,salary and everyday expenses,53000,no,no,,123,no
+CU-CSLEDT6UR3,2023-09-25,2027-05-08,private,Katarzyna Håkansson,1948-12-20,,on parental leave,1995-01-31,2023-09-25,low,savings,10000,no,,,211,no
+CU-CSLEDT6UR3,2027-05-08,,private,Katarzyna Håkansson,1948-12-20,,on parental leave,1995-01-31,2027-05-08,low,savings,10000,no,no,,211,no
+CU-CTRCZNDN4W,2023-11-21,2027-04-26,private,Isak Hussein,1948-12-02,,pensioner,2006-08-09,2023-11-21,low,pension and everyday expenses,17000,no,no,,553,no
+CU-CTRCZNDN4W,2027-04-26,,private,Isak Hussein,1948-12-02,,pensioner,2006-08-09,2027-04-26,low,pension and everyday expenses,23000,no,no,,553,no
+CU-CUQ74QJIRY,2023-08-28,2027-05-07,private,William Mohamed,1965-06-01,,economist,2018-12-09,2023-08-28,low,salary and everyday expenses,35000,no,no,,112,yes
+CU-CUQ74QJIRY,2027-05-07,,private,William Mohamed,1965-06-01,,economist,2018-12-09,2027-05-07,low,salary and everyday expenses,35000,no,no,,112,yes
+CU-CXSX5MT5WG,2023-08-09,2027-04-15,private,Susanne Andersson,1994-08-19,,unemployed,2015-06-15,2023-08-09,low,occasional payments,1000,no,no,,431,no
+CU-CXSX5MT5WG,2027-04-15,,private,Susanne Andersson,1994-08-19,,unemployed,2015-06-15,2027-04-15,low,occasional payments,2000,no,no,,431,no
+CU-D4KZM224CH,2023-05-13,2027-06-14,private,Eva Lindgren,1963-09-02,,sole trader: physiotherapist,2020-05-23,2023-05-13,low,business operations (sole trader) and private expenses,51000,no,,,903,no
+CU-D4KZM224CH,2027-06-14,,private,Eva Lindgren,1963-09-02,,sole trader: physiotherapist,2020-05-23,2027-06-14,low,business operations (sole trader) and private expenses,51000,no,no,,903,no
+CU-D6BTGPSVUO,2025-01-20,2028-02-06,business,Xuntinka Fastigheter AB,,2014-03-15,property management,2018-10-31,2025-01-20,low,business operations,193000,no,no,,116,no
+CU-D6BTGPSVUO,2028-02-06,,business,Xuntinka Fastigheter AB,,2014-03-15,property management,2018-10-31,2028-02-06,low,business operations,193000,no,no,,116,no
+CU-D7KUTTD74S,2023-02-03,2026-01-21,business,Qvarzulix Fastigheter AB,,2013-06-19,property management,2017-01-25,2023-02-03,low,business operations,87000,no,no,,802,no
+CU-D7KUTTD74S,2026-01-21,,business,Qvarzulix Fastigheter AB,,2013-06-19,property management,2017-01-25,2026-01-21,low,business operations,294000,no,no,,802,no
+CU-DCHWGDEVFK,2022-12-01,2025-12-15,private,Camilla Wikström,1993-11-09,,police officer,2009-07-10,2022-12-01,low,salary and everyday expenses,21000,no,no,,175,no
+CU-DCHWGDEVFK,2025-12-15,,private,Camilla Wikström,1993-11-09,,police officer,2009-07-10,2025-12-15,low,salary and everyday expenses,16000,no,no,,175,no
+CU-DCWPARE7EX,2023-12-13,2025-12-28,private,Juha Yilmaz,1935-12-08,,pensioner,2018-01-04,2023-12-13,medium,pension and everyday expenses,21000,no,no,,191,no
+CU-DCWPARE7EX,2025-12-28,2028-01-04,private,Juha Yilmaz,1935-12-08,,pensioner,2018-01-04,2025-12-28,medium,pension and everyday expenses,21000,no,no,,191,no
+CU-DCWPARE7EX,2028-01-04,,private,Juha Yilmaz,1935-12-08,,pensioner,2018-01-04,2028-01-04,medium,pension and everyday expenses,33000,no,no,,191,no
+CU-DGYAOQFXX3,2024-11-15,2027-10-29,private,Aino Eriksson,1970-10-29,,researcher,2024-07-08,2024-11-15,low,salary and everyday expenses,21000,no,no,,411,no
+CU-DGYAOQFXX3,2027-10-29,,private,Aino Eriksson,1970-10-29,,researcher,2024-07-08,2027-10-29,low,salary and everyday expenses,19000,no,no,,411,no
+CU-DIDSJM2YRK,2027-08-16,,private,Thomas Lindberg,1987-03-07,,electrician,2027-08-16,2027-08-16,low,salary and everyday expenses,35000,no,no,,112,no
+CU-DJZ6HQPNR5,2022-04-18,2028-03-23,private,Andreas Jakobsson,2001-07-15,,student,2020-12-09,2022-04-18,low,studies and everyday expenses,13000,no,no,,722,yes
+CU-DJZ6HQPNR5,2028-03-23,,private,Andreas Jakobsson,2001-07-15,,student,2020-12-09,2028-03-23,medium,studies and everyday expenses,13000,no,no,,722,yes
+CU-DMVJDQP4HY,2022-06-09,2025-06-17,private,Piotr Holm,1976-06-04,,cleaner,1996-09-02,2022-06-09,low,salary and everyday expenses,37000,no,no,,163,no
+CU-DMVJDQP4HY,2025-06-17,,private,Piotr Holm,1976-06-04,,carpenter,1996-09-02,2025-06-17,low,salary and everyday expenses,37000,no,no,,163,no
+CU-DOJ2ZJNUIG,2024-06-03,2027-06-12,private,Saga Magnusson,2003-11-03,,student,2023-04-26,2024-06-03,low,studies and everyday expenses,17000,yes,no,,417,no
+CU-DOJ2ZJNUIG,2027-06-12,,private,Saga Magnusson,2003-11-03,,student,2023-04-26,2027-06-12,low,studies and everyday expenses,17000,yes,no,,417,no
+CU-DOR6L4HLXD,2025-02-28,2028-03-03,private,William Engström,1999-01-30,,pharmacist,2024-11-20,2025-02-28,low,salary and everyday expenses,19000,no,no,,502,no
+CU-DOR6L4HLXD,2028-03-03,,private,William Engström,1999-01-30,,electrician,2024-11-20,2028-03-03,low,salary and everyday expenses,19000,no,no,,502,no
+CU-DV25P5AUQF,2024-11-09,2027-11-25,business,Qyntulix El AB,,2013-11-30,electrical installation,2019-04-20,2024-11-09,low,business operations,68000,no,no,,191,no
+CU-DV25P5AUQF,2027-11-25,,business,Qyntulix El AB,,2013-11-30,electrical installation,2019-04-20,2027-11-25,low,business operations,68000,no,no,,191,no
+CU-DZCVWSIRW7,2022-06-05,2025-05-24,private,Stefan Jovanovic,1981-10-29,,economist,1999-11-15,2022-06-05,low,salary and everyday expenses,32000,no,no,,652,no
+CU-DZCVWSIRW7,2025-05-24,2027-06-01,private,Stefan Jovanovic,1981-10-29,,economist,1999-11-15,2025-05-24,medium,salary and everyday expenses,31000,no,no,,652,no
+CU-DZCVWSIRW7,2027-06-01,,private,Stefan Jovanovic,1981-10-29,,economist,1999-11-15,2027-06-01,medium,salary and everyday expenses,27000,no,no,,652,no
+CU-E3X2UTWI2C,2024-05-31,2027-05-16,private,Rasmus Lindberg,1979-03-29,,accountant,2019-08-23,2024-05-31,low,salary and everyday expenses,26000,no,no,,123,no
+CU-E3X2UTWI2C,2027-05-16,,private,Rasmus Lindberg,1979-03-29,,accountant,2019-08-23,2027-05-16,low,salary and everyday expenses,21000,no,no,,123,no
+CU-EEC4KP2GO3,2024-04-02,2026-03-13,private,Hassan Lundberg,1986-03-26,,teacher,2006-02-12,2024-04-02,medium,salary and everyday expenses,15000,no,no,,413,no
+CU-EEC4KP2GO3,2026-03-13,2028-02-23,private,Hassan Lundberg,1986-03-26,,teacher,2006-02-12,2026-03-13,medium,salary and everyday expenses,15000,no,no,,413,no
+CU-EEC4KP2GO3,2028-02-23,,private,Hassan Lundberg,1986-03-26,,teacher,2006-02-12,2028-02-23,medium,salary and everyday expenses,23000,no,no,,413,no
+CU-EES2LAZYOQ,2025-01-11,2028-01-04,business,Zelkinka El AB,,2002-09-16,electrical installation,2021-01-11,2025-01-11,low,business operations,106000,no,no,,136,no
+CU-EES2LAZYOQ,2028-01-04,,business,Zelkinka El AB,,2002-09-16,electrical installation,2021-01-11,2028-01-04,low,business operations,230000,no,no,,136,no
+CU-EEZKBPDVAW,2025-01-03,2028-01-19,private,Lena Fredriksson,2002-12-01,,student,2023-09-06,2025-01-03,low,studies and everyday expenses,16000,no,no,,352,no
+CU-EEZKBPDVAW,2028-01-19,,private,Lena Fredriksson,2002-12-01,,student,2023-09-06,2028-01-19,low,studies and everyday expenses,16000,no,no,,352,no
+CU-EFF6SWBABA,2025-03-22,2028-04-10,private,Ella Eklund,1954-01-16,,retired abroad,2006-05-17,2025-03-22,low,savings,1000,no,no,,753,no
+CU-EFF6SWBABA,2028-04-10,,private,Ella Eklund,1954-01-16,,retired abroad,2006-05-17,2028-04-10,low,savings,1000,no,no,,753,no
+CU-EGAOWHKIP5,2023-06-15,2025-06-01,private,Tilda Kowalski,1954-09-27,,pensioner,2016-09-25,2023-06-15,medium,pension and everyday expenses,19000,no,no,,831,no
+CU-EGAOWHKIP5,2025-06-01,2027-06-11,private,Tilda Kowalski,1954-09-27,,pensioner,2016-09-25,2025-06-01,medium,pension and everyday expenses,19000,no,no,,831,no
+CU-EGAOWHKIP5,2027-06-11,,private,Tilda Kowalski,1954-09-27,,pensioner,2016-09-25,2027-06-11,medium,pension and everyday expenses,20000,no,no,,831,no
+CU-EHEA4EZWS2,2023-10-31,2027-06-07,private,Zeynep Nyberg,1972-10-02,,sole trader: physiotherapist,2018-09-01,2023-10-31,low,business operations (sole trader) and private expenses,16000,no,no,,421,no
+CU-EHEA4EZWS2,2027-06-07,,private,Zeynep Nyberg,1972-10-02,,sole trader: physiotherapist,2018-09-01,2027-06-07,low,business operations (sole trader) and private expenses,14000,no,no,,421,no
+CU-EKMVBZOCZ5,2024-07-12,2027-07-26,private,Göran Hussein,2006-07-19,,student,2023-06-30,2024-07-12,low,studies and everyday expenses,13000,no,no,,217,yes
+CU-EKMVBZOCZ5,2027-07-26,,private,Göran Hussein,2006-07-19,,student,2023-06-30,2027-07-26,low,studies and everyday expenses,13000,no,no,,217,yes
+CU-EKTRM7YWPA,2023-05-27,2027-05-19,business,Wexlulix Bilverkstad AB,,2007-09-11,car repair,2016-06-20,2023-05-27,low,business operations,210000,no,no,,413,no
+CU-EKTRM7YWPA,2027-05-19,,business,Wexlulix Bilverkstad AB,,2007-09-11,car repair,2016-06-20,2027-05-19,low,business operations,173000,no,no,,413,no
+CU-ELAM4W4CJY,2025-01-21,2028-01-17,business,Zorfitta Design AB,,1998-02-20,graphic design,2003-07-08,2025-01-21,low,business operations,424000,no,no,,211,no
+CU-ELAM4W4CJY,2028-01-17,,business,Zorfitta Design AB,,1998-02-20,graphic design,2003-07-08,2028-01-17,low,business operations,324000,no,no,,211,no
+CU-EMCIVXY35B,2025-01-11,2027-12-28,private,Frida Danielsson,1971-07-31,,warehouse worker,2017-09-22,2025-01-11,low,salary and everyday expenses,24000,no,,,117,no
+CU-EMCIVXY35B,2027-12-28,,private,Frida Danielsson,1971-07-31,,warehouse worker,2017-09-22,2027-12-28,low,salary and everyday expenses,27000,no,no,,117,no
+CU-EMLWAUB7LU,2027-08-06,,business,Xuntinka Städ AB,,2018-09-25,cleaning services,2027-08-06,2027-08-06,low,business operations,142000,no,no,,113,no
+CU-EPJK6RXCQQ,2024-01-02,2027-06-17,private,Agnieszka Popescu,1943-06-25,,pensioner,2014-09-25,2024-01-02,low,pension and everyday expenses,23000,no,no,,191,no
+CU-EPJK6RXCQQ,2027-06-17,,private,Agnieszka Popescu,1943-06-25,,pensioner,2014-09-25,2027-06-17,low,pension and everyday expenses,23000,no,no,,191,no
+CU-EWKONYZNAT,2025-02-27,2028-03-12,private,Amina Engström,1970-11-22,,nurse,2016-03-09,2025-02-27,low,salary and everyday expenses,14000,no,no,,112,no
+CU-EWKONYZNAT,2028-03-12,,private,Amina Engström,1970-11-22,,nurse,2016-03-09,2028-03-12,medium,salary and everyday expenses,53000,no,no,,112,no
+CU-EYW6PBJXPQ,2024-12-08,2027-04-08,private,Katarzyna Hassan,1954-12-09,,pensioner,2024-09-13,2024-12-08,medium,pension and everyday expenses,24000,no,no,,117,no
+CU-EYW6PBJXPQ,2027-04-08,,private,Katarzyna Hassan,1954-12-09,,pensioner,2024-09-13,2027-04-08,medium,pension and everyday expenses,24000,no,no,,117,no
+CU-F3ZHBUUE6V,2022-06-22,2025-06-01,private,Agneta Lundqvist,1963-12-01,,unemployed,2017-08-08,2022-06-22,low,salary and everyday expenses,1000,no,no,,163,no
+CU-F3ZHBUUE6V,2025-06-01,,private,Agneta Lundqvist,1963-12-01,,unemployed,2017-08-08,2025-06-01,low,salary and everyday expenses,1000,no,no,,163,no
+CU-F6XCBWQWBF,2023-02-20,2026-02-20,private,Rasmus Eklund,1950-01-23,,on parental leave,1994-08-22,2023-02-20,low,salary and everyday expenses,2000,no,no,,117,no
+CU-F6XCBWQWBF,2026-02-20,,private,Rasmus Eklund,1950-01-23,,on parental leave,1994-08-22,2026-02-20,low,salary and everyday expenses,2000,no,no,,117,no
+CU-FKI6JSAHW2,2022-10-18,2025-10-18,private,Tobias Sandberg,2003-02-04,,student,2020-09-16,2022-10-18,low,studies and everyday expenses,12000,no,no,,411,no
+CU-FKI6JSAHW2,2025-10-18,,private,Tobias Sandberg,2003-02-04,,student,2020-09-16,2025-10-18,low,studies and everyday expenses,12000,no,no,,411,no
+CU-FL7W4ER2XP,2022-11-04,2025-11-10,private,Sven Bergqvist,1941-02-19,,pensioner,2004-05-09,2022-11-04,low,pension and everyday expenses,34000,no,no,,141,no
+CU-FL7W4ER2XP,2025-11-10,2027-11-26,private,Sven Bergqvist,1941-02-19,,pensioner,2004-05-09,2025-11-10,medium,pension and everyday expenses,36000,no,no,,141,no
+CU-FL7W4ER2XP,2027-11-26,,private,Sven Bergqvist,1941-02-19,,pensioner,2004-05-09,2027-11-26,medium,pension and everyday expenses,28000,no,no,,141,no
+CU-FMCF7TGXOJ,2024-12-25,2028-01-11,private,Klara Hassan,1996-12-12,,on parental leave,2017-01-01,2024-12-25,low,savings,1000,no,no,,182,no
+CU-FMCF7TGXOJ,2028-01-11,,private,Klara Hassan,1996-12-12,,on parental leave,2017-01-01,2028-01-11,low,savings,1000,no,no,,182,no
+CU-FRCIR3ECYA,2022-10-06,2025-09-28,private,Birgitta Claesson,1977-12-10,,sales assistant,2019-10-12,2022-10-06,low,salary and everyday expenses,20000,no,no,,182,no
+CU-FRCIR3ECYA,2025-09-28,,private,Birgitta Claesson,1977-12-10,,pharmacist,2019-10-12,2025-09-28,low,salary and everyday expenses,18000,no,no,,182,no
+CU-FTH7SUVUUM,2022-08-26,2025-08-17,private,Elisabeth Berg,1960-09-22,,pensioner,2012-11-14,2022-08-26,low,pension and everyday expenses,21000,no,no,,602,no
+CU-FTH7SUVUUM,2025-08-17,,private,Elisabeth Berg,1960-09-22,,pensioner,2012-11-14,2025-08-17,low,pension and everyday expenses,28000,no,no,,602,no
+CU-FXOEWBSZYD,2025-09-05,,private,Anders Korhonen,1992-05-27,,civil servant,2025-09-05,2025-09-05,low,savings,1000,no,,,582,no
+CU-FZ5UHWR5NZ,2023-05-21,2025-05-04,private,Mattias Magnusson,1996-12-02,,carpenter,2017-07-13,2023-05-21,medium,salary and everyday expenses,39000,no,no,,753,no
+CU-FZ5UHWR5NZ,2025-05-04,2027-05-10,private,Mattias Magnusson,1996-12-02,,carpenter,2017-07-13,2025-05-04,medium,salary and everyday expenses,42000,no,no,,753,no
+CU-FZ5UHWR5NZ,2027-05-10,,private,Mattias Magnusson,1996-12-02,,carpenter,2017-07-13,2027-05-10,medium,salary and everyday expenses,42000,no,no,,753,no
+CU-G3DQNSYNXM,2024-10-11,2027-10-19,private,Agneta Claesson,1976-08-17,,warehouse worker,2004-09-26,2024-10-11,low,salary and everyday expenses,42000,no,no,,113,no
+CU-G3DQNSYNXM,2027-10-19,,private,Agneta Claesson,1976-08-17,,warehouse worker,2004-09-26,2027-10-19,low,salary and everyday expenses,39000,no,no,,113,no
+CU-G5ZTVC23BT,2024-07-27,2027-08-06,business,Xambex VVS AB,,2004-03-26,plumbing,2013-04-16,2024-07-27,low,business operations,507000,no,no,,141,no
+CU-G5ZTVC23BT,2027-08-06,,business,Xambex VVS AB,,2004-03-26,plumbing,2013-04-16,2027-08-06,low,business operations,507000,no,no,,141,no
+CU-G6CR5EXPMQ,2023-04-30,2027-05-22,private,Amanda Bengtsson,1956-03-30,,pensioner,2017-11-25,2023-04-30,low,pension and everyday expenses,17000,yes,no,,120,no
+CU-G6CR5EXPMQ,2027-05-22,,private,Amanda Bengtsson,1956-03-30,,pensioner,2017-11-25,2027-05-22,low,pension and everyday expenses,13000,yes,no,,120,no
+CU-GA4EXN3V7X,2024-02-02,2027-06-21,private,Elisabeth Axelsson,1969-07-16,,pharmacist,1993-05-21,2024-02-02,low,salary and everyday expenses,43000,no,no,,175,no
+CU-GA4EXN3V7X,2027-06-21,,private,Elisabeth Axelsson,1969-07-16,,pharmacist,1993-05-21,2027-06-21,low,salary and everyday expenses,43000,no,no,,175,no
+CU-GG65UIYSHI,2024-12-27,2027-12-28,business,Wobbilo Bilverkstad AB,,2018-03-04,car repair,2024-04-12,2024-12-27,low,business operations,137000,no,no,,116,no
+CU-GG65UIYSHI,2027-12-28,,business,Wobbilo Bilverkstad AB,,2018-03-04,car repair,2024-04-12,2027-12-28,medium,business operations,285000,no,no,,116,no
+CU-GOWQAFO5XB,2025-01-16,2028-02-04,private,Maja Jansson,1938-08-08,,pensioner,1998-03-16,2025-01-16,low,pension and everyday expenses,17000,no,no,,120,no
+CU-GOWQAFO5XB,2028-02-04,,private,Maja Jansson,1938-08-08,,pensioner,1998-03-16,2028-02-04,medium,pension and everyday expenses,22000,no,no,,120,no
+CU-GPGBIQWPGR,2022-07-04,2025-07-09,private,Omar Isaksson,1995-09-10,,electrician,2020-04-17,2022-07-04,low,salary and everyday expenses,16000,no,no,,114,no
+CU-GPGBIQWPGR,2025-07-09,2026-04-09,private,Omar Isaksson,1995-09-10,,electrician,2020-04-17,2025-07-09,low,salary and everyday expenses,20000,no,no,,114,no
+CU-GPGBIQWPGR,2026-04-09,,private,Omar Isaksson,1995-09-10,,electrician,2020-04-17,2026-04-09,low,salary and everyday expenses,20000,no,no,,114,no
+CU-GS7V6QELOQ,2024-08-19,2027-08-08,private,Lucas Andersson,1982-03-19,,engineer,1998-08-22,2024-08-19,low,salary and everyday expenses,67000,no,,,417,no
+CU-GS7V6QELOQ,2027-08-08,,private,Lucas Andersson,1982-03-19,,engineer,1998-08-22,2027-08-08,low,salary and everyday expenses,67000,no,no,,417,no
+CU-GUR5S6CRTO,2024-10-17,2027-06-05,private,Mattias Nguyen,1969-11-01,,doctor,1996-08-01,2024-10-17,medium,salary and everyday expenses,28000,no,no,,113,no
+CU-GUR5S6CRTO,2027-06-05,,private,Mattias Nguyen,1969-11-01,,doctor,1996-08-01,2027-06-05,medium,salary and everyday expenses,28000,no,no,,113,no
+CU-GVXLRQ5AEO,2023-10-22,2025-10-13,private,Erik Pettersson,1994-07-19,,sole trader: taxi,2019-08-07,2023-10-22,medium,business operations (sole trader) and private expenses,42000,yes,no,,123,no
+CU-GVXLRQ5AEO,2025-10-13,2027-10-10,private,Erik Pettersson,1994-07-19,,sole trader: taxi,2019-08-07,2025-10-13,medium,business operations (sole trader) and private expenses,46000,yes,no,,123,no
+CU-GVXLRQ5AEO,2027-10-10,,private,Erik Pettersson,1994-07-19,,sole trader: taxi,2019-08-07,2027-10-10,medium,business operations (sole trader) and private expenses,46000,yes,no,,123,no
+CU-H3EPXHVIGT,2023-06-04,2027-06-06,private,Albin Löfgren,1999-05-27,,researcher,2016-12-05,2023-06-04,low,salary and everyday expenses,28000,no,no,,113,no
+CU-H3EPXHVIGT,2027-06-06,,private,Albin Löfgren,1999-05-27,,researcher,2016-12-05,2027-06-06,low,salary and everyday expenses,21000,no,no,,113,no
+CU-H5I3KD7KRQ,2025-06-05,2027-05-20,private,Anna Engström,1946-11-15,,pensioner,2025-06-05,2025-06-05,medium,pension and everyday expenses,28000,no,no,,145,no
+CU-H5I3KD7KRQ,2027-05-20,,private,Anna Engström,1946-11-15,,pensioner,2025-06-05,2027-05-20,medium,pension and everyday expenses,28000,no,no,,145,no
+CU-H6D6UR3GKN,2025-01-06,2027-12-26,private,Mirja Lindqvist,1950-01-10,,pensioner,2006-04-30,2025-01-06,low,pension and everyday expenses,24000,yes,no,,753,no
+CU-H6D6UR3GKN,2027-12-26,,private,Mirja Lindqvist,1950-01-10,,pensioner,2006-04-30,2027-12-26,low,pension and everyday expenses,24000,yes,no,,753,no
+CU-H7I2XVMQCL,2022-06-26,2025-06-18,private,Albin Larsson,1951-05-26,,pensioner,2005-03-09,2022-06-26,low,pension and everyday expenses,4000,no,no,,112,no
+CU-H7I2XVMQCL,2025-06-18,,private,Albin Larsson,1951-05-26,,pensioner,2005-03-09,2025-06-18,low,pension and everyday expenses,11000,no,no,,112,no
+CU-HBQPWJFFVI,2023-12-15,2025-12-26,private,Johanna Svensson,1990-07-09,,sole trader: taxi,2020-10-12,2023-12-15,medium,business operations (sole trader) and private expenses,109000,yes,no,,461,no
+CU-HBQPWJFFVI,2025-12-26,2028-01-04,private,Johanna Svensson,1990-07-09,,sole trader: taxi,2020-10-12,2025-12-26,medium,business operations (sole trader) and private expenses,109000,yes,no,,461,no
+CU-HBQPWJFFVI,2028-01-04,,private,Johanna Svensson,1990-07-09,,sole trader: taxi,2020-10-12,2028-01-04,medium,business operations (sole trader) and private expenses,81000,yes,no,,461,no
+CU-HBZWA53QOJ,2024-04-14,2027-04-03,private,Ella Petrovic,1962-06-27,,nurse,2000-10-20,2024-04-14,low,salary and everyday expenses,23000,no,no,,392,no
+CU-HBZWA53QOJ,2027-04-03,,private,Ella Petrovic,1962-06-27,,nurse,2000-10-20,2027-04-03,medium,salary and everyday expenses,32000,no,no,,392,no
+CU-HF2LC2LIVP,2024-11-26,2027-11-22,private,Hassan Hussein,1999-11-22,,,2014-07-05,2024-11-26,low,salary and everyday expenses,1000,no,no,,117,no
+CU-HF2LC2LIVP,2027-11-22,,private,Hassan Hussein,1999-11-22,,,2014-07-05,2027-11-22,low,salary and everyday expenses,1000,no,no,,117,no
+CU-HIA7YNQJ72,2022-07-02,2025-07-14,business,Xibbobo Bilverkstad AB,,1998-06-06,car repair,2017-11-16,2022-07-02,low,business operations,143000,no,no,,112,no
+CU-HIA7YNQJ72,2025-07-14,,business,Xibbobo Bilverkstad AB,,1998-06-06,car repair,2017-11-16,2025-07-14,low,business operations,244000,no,no,,112,no
+CU-HJ24WKAMC2,2023-05-17,2027-04-24,private,Maja Fransson,2005-01-22,,student,2022-04-04,2023-05-17,low,studies and everyday expenses,15000,no,no,,163,no
+CU-HJ24WKAMC2,2027-04-24,,private,Maja Fransson,2005-01-22,,student,2022-04-04,2027-04-24,low,studies and everyday expenses,15000,no,no,,163,no
+CU-HJPV27WPTT,2023-01-19,2026-01-10,private,Fatima Persson,2001-03-21,,student,2020-01-10,2023-01-19,low,studies and everyday expenses,17000,no,no,,415,no
+CU-HJPV27WPTT,2026-01-10,,private,Fatima Persson,2001-03-21,,student,2020-01-10,2026-01-10,low,studies and everyday expenses,14000,no,no,,415,no
+CU-HK46XRPQQQ,2024-05-25,2027-05-17,private,Stefan Larsson,2004-08-27,,student,2020-02-15,2024-05-25,low,studies and everyday expenses,13000,no,no,,602,no
+CU-HK46XRPQQQ,2027-05-17,,private,Stefan Larsson,2004-08-27,,student,2020-02-15,2027-05-17,low,studies and everyday expenses,15000,no,no,,602,no
+CU-HLUHY7LPWX,2025-01-20,2028-01-25,private,Juha Lundin,1980-09-28,,care assistant,2012-09-30,2025-01-20,low,salary and everyday expenses,11000,no,no,,120,no
+CU-HLUHY7LPWX,2028-01-25,,private,Juha Lundin,1980-09-28,,care assistant,2012-09-30,2028-01-25,low,salary and everyday expenses,25000,no,no,,120,no
+CU-HMPWBEYMAW,2023-09-06,2027-04-13,business,Wexxora Bygg AB,,2022-11-11,construction,2023-06-11,2023-09-06,low,business operations,405000,no,no,,117,no
+CU-HMPWBEYMAW,2027-04-13,,business,Wexxora Bygg AB,,2022-11-11,construction,2023-06-11,2027-04-13,low,business operations,288000,no,no,,117,no
+CU-HNLFDBKQMX,2024-09-10,2027-09-20,private,Sven Svensson,1994-03-11,,carpenter,2021-12-08,2024-09-10,low,salary and everyday expenses,39000,no,no,,602,no
+CU-HNLFDBKQMX,2027-09-20,,private,Sven Svensson,1994-03-11,,carpenter,2021-12-08,2027-09-20,low,salary and everyday expenses,39000,no,no,,602,no
+CU-HQIAIGQTIG,2024-12-18,2027-11-27,private,Lars Ali,1962-05-16,,cleaner,1992-09-20,2024-12-18,low,salary and everyday expenses,20000,no,no,,421,no
+CU-HQIAIGQTIG,2027-11-27,,private,Lars Ali,1962-05-16,,cleaner,1992-09-20,2027-11-27,low,salary and everyday expenses,17000,no,no,,421,no
+CU-HRMAR7JXWS,2023-09-20,2027-06-06,private,Jan Tran,1988-02-13,,sole trader: market stall,2020-11-29,2023-09-20,low,business operations (sole trader) and private expenses,40000,yes,no,,120,no
+CU-HRMAR7JXWS,2027-06-06,,private,Jan Tran,1988-02-13,,sole trader: market stall,2020-11-29,2027-06-06,low,business operations (sole trader) and private expenses,40000,yes,no,,120,no
+CU-HSOQ3I3A52,2023-12-25,2027-04-19,private,Jan Nilsson,1949-07-29,,self-employed abroad,2004-08-13,2023-12-25,low,savings,4000,no,no,,163,no
+CU-HSOQ3I3A52,2027-04-19,,private,Jan Nilsson,1949-07-29,,self-employed abroad,2004-08-13,2027-04-19,low,savings,9000,no,no,,163,no
+CU-HTBWWEDFXJ,2024-09-02,2027-08-17,private,Björn Kaya,1991-07-25,,engineer,2019-06-14,2024-09-02,low,salary and everyday expenses,49000,no,no,,722,yes
+CU-HTBWWEDFXJ,2027-08-17,,private,Björn Kaya,1991-07-25,,engineer,2019-06-14,2027-08-17,low,salary and everyday expenses,59000,no,no,,722,yes
+CU-HVLICFPX6L,2022-07-06,2025-07-12,private,Gustav Söderberg,1984-05-16,,doctor,2015-12-25,2022-07-06,low,salary and everyday expenses,32000,no,no,,461,no
+CU-HVLICFPX6L,2025-07-12,,private,Gustav Söderberg,1984-05-16,,doctor,2015-12-25,2025-07-12,low,salary and everyday expenses,37000,no,no,,461,no
+CU-HW47XGORDX,2023-09-08,2027-06-03,private,Elin Mohamed,1986-06-24,,customer service agent,2010-12-10,2023-09-08,low,salary and everyday expenses,22000,no,no,,182,no
+CU-HW47XGORDX,2027-06-03,,private,Elin Mohamed,1986-06-24,,customer service agent,2010-12-10,2027-06-03,low,salary and everyday expenses,22000,no,no,,182,no
+CU-HYJUQIEXSD,2022-07-14,2025-07-24,private,Mikael Arvidsson,1942-12-15,,,2010-10-21,2022-07-14,low,salary and everyday expenses,4000,no,no,,182,no
+CU-HYJUQIEXSD,2025-07-24,,private,Mikael Arvidsson,1942-12-15,,,2010-10-21,2025-07-24,low,salary and everyday expenses,6000,no,no,,182,no
+CU-I4TJLM4DX4,2024-04-09,2027-04-19,private,Wilma Korhonen,1961-11-10,,mechanic,2003-05-17,2024-04-09,low,salary and everyday expenses,26000,no,no,,116,no
+CU-I4TJLM4DX4,2027-04-19,,private,Wilma Korhonen,1961-11-10,,mechanic,2003-05-17,2027-04-19,low,salary and everyday expenses,26000,no,no,,116,no
+CU-I6NNT55R5Y,2024-08-11,2027-07-23,private,Fredrik Rahimi,1995-05-15,,economist,2017-01-24,2024-08-11,low,salary and everyday expenses,21000,no,no,,175,no
+CU-I6NNT55R5Y,2027-07-23,,private,Fredrik Rahimi,1995-05-15,,economist,2017-01-24,2027-07-23,low,salary and everyday expenses,19000,no,no,,175,no
+CU-IAKZBEXHZ5,2023-07-12,2027-05-31,private,Noah Svensson,1976-09-18,,self-employed abroad,1993-05-01,2023-07-12,low,occasional payments,2000,no,,,411,no
+CU-IAKZBEXHZ5,2027-05-31,,private,Noah Svensson,1976-09-18,,self-employed abroad,1993-05-01,2027-05-31,low,occasional payments,2000,no,no,,411,no
+CU-IDAU4XEEC4,2024-08-11,2027-04-08,private,Ahmed Persson,1950-02-25,,pensioner,2019-07-07,2024-08-11,medium,pension and everyday expenses,15000,no,no,,421,no
+CU-IDAU4XEEC4,2027-04-08,,private,Ahmed Persson,1950-02-25,,pensioner,2019-07-07,2027-04-08,medium,pension and everyday expenses,15000,no,no,,421,no
+CU-IEBAC3RQVG,2023-04-16,2026-03-26,private,Fatima Berg,1969-08-16,,sole trader: kiosk,2022-09-08,2023-04-16,low,business operations (sole trader) and private expenses,51000,yes,no,,120,no
+CU-IEBAC3RQVG,2026-03-26,,private,Fatima Berg,1969-08-16,,sole trader: kiosk,2022-09-08,2026-03-26,low,business operations (sole trader) and private expenses,41000,yes,no,,120,no
+CU-IFAQRAJFME,2023-12-10,2027-05-31,private,Julia Isaksson,1982-08-10,,cleaner,2008-09-13,2023-12-10,low,salary and everyday expenses,37000,no,no,,417,no
+CU-IFAQRAJFME,2027-05-31,,private,Julia Isaksson,1982-08-10,,cleaner,2008-09-13,2027-05-31,low,salary and everyday expenses,35000,no,no,,417,no
+CU-IK5CA5H4UO,2025-02-15,2027-05-03,private,Vera Lundgren,1964-07-05,,teacher,2024-05-01,2025-02-15,medium,salary and everyday expenses,16000,no,no,,214,no
+CU-IK5CA5H4UO,2027-05-03,,private,Vera Lundgren,1964-07-05,,teacher,2024-05-01,2027-05-03,medium,salary and everyday expenses,16000,no,no,,214,no
+CU-IKJBVBRTIH,2023-01-25,2026-01-21,private,Albin Blomqvist,1943-08-24,,pensioner,2012-02-21,2023-01-25,low,pension and everyday expenses,26000,yes,no,,831,no
+CU-IKJBVBRTIH,2026-01-21,,private,Albin Blomqvist,1943-08-24,,pensioner,2012-02-21,2026-01-21,low,pension and everyday expenses,26000,yes,no,,831,no
+CU-IL5FOUSXPD,2023-12-05,2027-05-31,private,Gustav Haddad,2003-07-02,,student,2023-01-25,2023-12-05,low,studies and everyday expenses,16000,no,no,,413,no
+CU-IL5FOUSXPD,2027-05-31,,private,Gustav Haddad,2003-07-02,,student,2023-01-25,2027-05-31,low,studies and everyday expenses,13000,no,no,,413,no
+CU-INY6O3ELCV,2024-05-17,2027-06-08,private,Helena Hansson,1965-06-10,,preschool teacher,2008-01-18,2024-05-17,medium,salary and everyday expenses,41000,no,no,,411,no
+CU-INY6O3ELCV,2027-06-08,,private,Helena Hansson,1965-06-10,,preschool teacher,2008-01-18,2027-06-08,medium,salary and everyday expenses,34000,no,no,,411,no
+CU-ISGLFZKAQZ,2023-03-22,2026-03-14,private,Sanna Gunnarsson,1975-03-03,,project manager,2015-06-05,2023-03-22,low,salary and everyday expenses,64000,no,no,,411,no
+CU-ISGLFZKAQZ,2026-03-14,,private,Sanna Gunnarsson,1975-03-03,,project manager,2015-06-05,2026-03-14,low,salary and everyday expenses,41000,no,no,,411,no
+CU-ISXHSXSDJC,2025-02-03,2028-01-27,private,Juha Lindqvist,1957-09-18,,pensioner,2022-08-31,2025-02-03,low,pension and everyday expenses,23000,no,no,,553,no
+CU-ISXHSXSDJC,2028-01-27,,private,Juha Lindqvist,1957-09-18,,pensioner,2022-08-31,2028-01-27,low,pension and everyday expenses,23000,no,no,,553,no
+CU-IT4S54G4LB,2025-01-24,2028-01-28,private,Amanda Lindqvist,1988-03-13,,engineer,2022-11-10,2025-01-24,low,salary and everyday expenses,27000,no,no,,182,no
+CU-IT4S54G4LB,2028-01-28,,private,Amanda Lindqvist,1988-03-13,,engineer,2022-11-10,2028-01-28,low,salary and everyday expenses,24000,no,no,,182,no
+CU-ITIT6DGB2D,2024-08-04,2027-08-06,private,Gunilla Abdi,1989-10-02,,doctor,2021-12-18,2024-08-04,low,salary and everyday expenses,10000,no,no,,252,no
+CU-ITIT6DGB2D,2027-08-06,,private,Gunilla Abdi,1989-10-02,,doctor,2021-12-18,2027-08-06,low,salary and everyday expenses,27000,no,no,,252,no
+CU-IWJDQIIWOF,2024-07-26,2027-07-26,private,Emil Yilmaz,2005-12-17,,retired abroad,2021-07-09,2024-07-26,low,salary and everyday expenses,1000,no,no,,802,no
+CU-IWJDQIIWOF,2027-07-26,,private,Emil Yilmaz,2005-12-17,,retired abroad,2021-07-09,2027-07-26,low,salary and everyday expenses,1000,no,no,,802,no
+CU-IXDD7GOYF2,2024-10-21,2027-10-31,private,Johan Sjöberg,2005-12-11,,student,2020-09-09,2024-10-21,low,studies and everyday expenses,13000,no,no,,352,no
+CU-IXDD7GOYF2,2027-10-31,,private,Johan Sjöberg,2005-12-11,,student,2020-09-09,2027-10-31,low,studies and everyday expenses,13000,no,no,,352,no
+CU-J4WIHCVIDW,2023-10-14,2027-06-16,private,Oskar Svensson,1935-03-14,,pensioner,2012-02-05,2023-10-14,low,pension and everyday expenses,24000,no,no,,141,no
+CU-J4WIHCVIDW,2027-06-16,,private,Oskar Svensson,1935-03-14,,pensioner,2012-02-05,2027-06-16,low,pension and everyday expenses,24000,no,no,,141,no
+CU-J6JK6S45VF,2025-01-26,2027-05-26,private,Mikael Popescu,1933-07-30,,pensioner,2007-05-27,2025-01-26,medium,pension and everyday expenses,21000,no,no,,722,no
+CU-J6JK6S45VF,2027-05-26,,private,Mikael Popescu,1933-07-30,,pensioner,2007-05-27,2027-05-26,medium,pension and everyday expenses,20000,no,no,,722,no
+CU-JH3QLGKJPP,2023-04-15,2025-04-22,private,Astrid Axelsson,1965-05-16,,sole trader: kiosk,1993-04-10,2023-04-15,medium,business operations (sole trader) and private expenses,54000,yes,,,163,no
+CU-JH3QLGKJPP,2025-04-22,2027-04-22,private,Astrid Axelsson,1965-05-16,,sole trader: kiosk,1993-04-10,2025-04-22,medium,business operations (sole trader) and private expenses,56000,yes,,,163,no
+CU-JH3QLGKJPP,2027-04-22,,private,Astrid Axelsson,1965-05-16,,sole trader: kiosk,1993-04-10,2027-04-22,medium,business operations (sole trader) and private expenses,74000,yes,no,,163,no
+CU-JHKPN7OM5R,2024-11-26,2027-06-06,private,Noor Sandberg,1977-02-15,,bus driver,2010-12-17,2024-11-26,medium,salary and everyday expenses,53000,no,no,,652,no
+CU-JHKPN7OM5R,2027-06-06,,private,Noor Sandberg,1977-02-15,,bus driver,2010-12-17,2027-06-06,medium,salary and everyday expenses,50000,no,no,,652,no
+CU-JKP6SYO2AH,2023-06-01,2027-04-12,private,Emma Nowak,1952-06-22,,pensioner,1992-10-03,2023-06-01,low,pension and everyday expenses,26000,no,no,,211,no
+CU-JKP6SYO2AH,2027-04-12,,private,Emma Nowak,1952-06-22,,pensioner,1992-10-03,2027-04-12,low,pension and everyday expenses,26000,no,no,,211,no
+CU-JNTZ4KLB36,2023-03-18,2026-04-04,private,Susanne Wikström,1958-01-19,,pensioner,2010-07-27,2023-03-18,low,pension and everyday expenses,7000,no,no,,214,no
+CU-JNTZ4KLB36,2026-04-04,,private,Susanne Wikström,1958-01-19,,pensioner,2010-07-27,2026-04-04,low,pension and everyday expenses,7000,no,no,,214,no
+CU-JPWPNGHO2Z,2024-06-15,2027-06-03,private,Camilla Berglund,1972-06-13,,sole trader: restaurant,1996-09-14,2024-06-15,medium,business operations (sole trader) and private expenses,26000,yes,no,,553,no
+CU-JPWPNGHO2Z,2027-06-03,,private,Camilla Berglund,1972-06-13,,sole trader: restaurant,1996-09-14,2027-06-03,medium,business operations (sole trader) and private expenses,26000,yes,no,,553,no
+CU-JQ3XNRNVLS,2023-11-27,2027-05-07,private,Gunilla Olofsson,1998-07-04,,sole trader: translator,2020-02-02,2023-11-27,low,business operations (sole trader) and private expenses,79000,no,no,,417,no
+CU-JQ3XNRNVLS,2027-05-07,,private,Gunilla Olofsson,1998-07-04,,sole trader: translator,2020-02-02,2027-05-07,medium,business operations (sole trader) and private expenses,82000,no,no,,417,no
+CU-JV5AH3VTH5,2022-06-28,2025-07-11,private,Frida Larsson,1992-12-01,,carpenter,2011-01-14,2022-06-28,low,salary and everyday expenses,26000,no,no,,211,no
+CU-JV5AH3VTH5,2025-07-11,,private,Frida Larsson,1992-12-01,,carpenter,2011-01-14,2025-07-11,low,salary and everyday expenses,33000,no,no,,211,no
+CU-JXUV54PWNN,2022-06-03,2025-05-12,private,Julia Gunnarsson,1933-03-16,,pensioner,1996-07-03,2022-06-03,low,pension and everyday expenses,23000,no,no,,903,no
+CU-JXUV54PWNN,2025-05-12,,private,Julia Gunnarsson,1933-03-16,,pensioner,1996-07-03,2025-05-12,low,pension and everyday expenses,23000,no,no,,903,no
+CU-JYGWCK7PVC,2027-10-23,,private,Saga Jansson,1953-04-17,,pensioner,2027-10-23,2027-10-23,medium,pension and everyday expenses,6000,no,no,,252,no
+CU-K4LGUPMMZ3,2024-04-30,2027-05-03,private,Lovisa Haddad,1987-09-06,,sole trader: hairdresser,2010-11-20,2024-04-30,low,business operations (sole trader) and private expenses,83000,no,no,,413,no
+CU-K4LGUPMMZ3,2027-05-03,,private,Lovisa Haddad,1987-09-06,,sole trader: hairdresser,2010-11-20,2027-05-03,low,business operations (sole trader) and private expenses,83000,no,no,,413,no
+CU-K55K4QVIEW,2024-08-21,2027-08-24,private,Tobias Bergman,1961-05-30,,researcher,2021-08-21,2024-08-21,low,salary and everyday expenses,31000,no,no,,211,no
+CU-K55K4QVIEW,2027-08-24,,private,Tobias Bergman,1961-05-30,,researcher,2021-08-21,2027-08-24,medium,salary and everyday expenses,23000,no,no,,211,no
+CU-KAPZG6G3ZZ,2024-12-12,2027-12-11,private,Kenneth Hassan,1934-03-17,,pensioner,2024-05-17,2024-12-12,low,pension and everyday expenses,23000,yes,no,,113,no
+CU-KAPZG6G3ZZ,2027-12-11,,private,Kenneth Hassan,1934-03-17,,pensioner,2024-05-17,2027-12-11,low,pension and everyday expenses,23000,yes,no,,113,no
+CU-KD7DW2KWSA,2023-09-03,2027-04-11,private,Saga Fransson,1986-12-16,,sales assistant,2023-02-19,2023-09-03,low,salary and everyday expenses,33000,no,no,,211,no
+CU-KD7DW2KWSA,2027-04-11,,private,Saga Fransson,1986-12-16,,sales assistant,2023-02-19,2027-04-11,low,salary and everyday expenses,33000,no,no,,211,no
+CU-KI4QNMBSU7,2023-06-12,2025-05-22,private,Katarzyna Sandberg,1967-06-03,,care assistant,2018-08-04,2023-06-12,medium,salary and everyday expenses,21000,no,no,,461,no
+CU-KI4QNMBSU7,2025-05-22,,private,Katarzyna Sandberg,1967-06-03,,care assistant,2018-08-04,2025-05-22,low,salary and everyday expenses,20000,no,no,,461,no
+CU-KJWDDKIIY6,2025-01-10,2027-04-21,private,Petra Gunnarsson,1973-08-21,,care assistant,2010-12-17,2025-01-10,medium,salary and everyday expenses,21000,no,yes,Justice of the Supreme Court or Supreme Administrative Court,972,no
+CU-KJWDDKIIY6,2027-04-21,,private,Petra Gunnarsson,1973-08-21,,care assistant,2010-12-17,2027-04-21,medium,salary and everyday expenses,19000,no,yes,Justice of the Supreme Court or Supreme Administrative Court,972,no
+CU-KK2JPFSTVV,2023-01-07,2026-01-18,private,Linnea Abdi,1997-05-10,,lawyer,2021-01-12,2023-01-07,low,salary and everyday expenses,26000,no,no,,129,no
+CU-KK2JPFSTVV,2026-01-18,,private,Linnea Abdi,1997-05-10,,lawyer,2021-01-12,2026-01-18,low,salary and everyday expenses,20000,no,no,,129,no
+CU-KN45CX4WZ6,2024-07-10,2027-06-26,business,Zaxxobo El AB,,2010-05-07,event services,2017-12-31,2024-07-10,low,business operations,57000,no,no,,214,no
+CU-KN45CX4WZ6,2027-06-26,,business,Zaxxobo El AB,,2010-05-07,event services,2017-12-31,2027-06-26,low,business operations,134000,no,no,,214,no
+CU-KTE6SWJPQW,2024-07-01,2027-04-09,private,Margareta Johansson,1990-04-18,,sole trader: market stall,2013-07-18,2024-07-01,medium,business operations (sole trader) and private expenses,28000,yes,no,,415,no
+CU-KTE6SWJPQW,2027-04-09,,private,Margareta Johansson,1990-04-18,,sole trader: market stall,2013-07-18,2027-04-09,medium,business operations (sole trader) and private expenses,28000,yes,no,,415,no
+CU-KUPLVFXFVS,2023-11-12,2027-06-25,private,Frida Ali,1991-01-19,,carpenter,2016-09-04,2023-11-12,low,salary and everyday expenses,28000,no,no,,118,no
+CU-KUPLVFXFVS,2027-06-25,,private,Frida Ali,1991-01-19,,carpenter,2016-09-04,2027-06-25,low,salary and everyday expenses,28000,no,no,,118,no
+CU-L4UZUDDUMB,2024-01-03,2027-05-09,private,Elin Karlsson,1990-06-10,,sole trader: carpenter,2021-11-03,2024-01-03,low,business operations (sole trader) and private expenses,10000,no,no,,141,no
+CU-L4UZUDDUMB,2027-05-09,,private,Elin Karlsson,1990-06-10,,sole trader: carpenter,2021-11-03,2027-05-09,low,business operations (sole trader) and private expenses,10000,no,no,,141,no
+CU-LELAKLAK7I,2024-09-20,2027-09-30,private,Tilda Jönsson,1985-03-07,,chef,2021-02-22,2024-09-20,low,salary and everyday expenses,14000,no,no,,136,no
+CU-LELAKLAK7I,2027-09-30,,private,Tilda Jönsson,1985-03-07,,chef,2021-02-22,2027-09-30,low,salary and everyday expenses,14000,no,no,,136,no
+CU-LISN7MOTYR,2022-07-02,2025-06-27,private,Maja Jansson,1978-08-19,,on parental leave,2002-04-29,2022-07-02,low,occasional payments,3000,no,no,,141,no
+CU-LISN7MOTYR,2025-06-27,,private,Maja Jansson,1978-08-19,,on parental leave,2002-04-29,2025-06-27,low,occasional payments,6000,no,no,,141,no
+CU-LKI3OSSG4P,2024-07-13,2027-07-25,private,Margareta Yilmaz,1987-02-14,,engineer,2022-11-11,2024-07-13,low,salary and everyday expenses,28000,no,no,,214,no
+CU-LKI3OSSG4P,2027-07-25,,private,Margareta Yilmaz,1987-02-14,,engineer,2022-11-11,2027-07-25,low,salary and everyday expenses,22000,no,no,,214,no
+CU-LKME2AHHKF,2023-05-20,2027-04-07,private,Sven Nyström,1940-03-10,,pensioner,2007-08-20,2023-05-20,low,pension and everyday expenses,8000,no,no,,413,no
+CU-LKME2AHHKF,2027-04-07,,private,Sven Nyström,1940-03-10,,pensioner,2007-08-20,2027-04-07,low,pension and everyday expenses,19000,no,no,,413,no
+CU-LKSGJJDTYI,2022-10-31,2025-10-29,private,Noah Rahimi,1975-09-29,,cleaner,2008-11-13,2022-10-31,low,salary and everyday expenses,26000,no,no,,169,no
+CU-LKSGJJDTYI,2025-10-29,2027-10-27,private,Noah Rahimi,1975-09-29,,cleaner,2008-11-13,2025-10-29,medium,salary and everyday expenses,24000,no,no,,169,no
+CU-LKSGJJDTYI,2027-10-27,,private,Noah Rahimi,1975-09-29,,cleaner,2008-11-13,2027-10-27,medium,salary and everyday expenses,24000,no,no,,169,no
+CU-LLMFVSIJVR,2023-12-16,2027-06-05,private,Oskar Samuelsson,1974-09-30,,consultant,1993-07-24,2023-12-16,low,occasional payments,4000,no,no,,113,no
+CU-LLMFVSIJVR,2027-06-05,,private,Oskar Samuelsson,1974-09-30,,consultant,1993-07-24,2027-06-05,low,occasional payments,4000,no,no,,113,no
+CU-LNBG53WEGY,2024-08-02,2027-08-18,private,Saga Jovanovic,1991-10-26,,software developer,2011-12-06,2024-08-02,low,salary and everyday expenses,31000,no,no,,126,no
+CU-LNBG53WEGY,2027-08-18,,private,Saga Jovanovic,1991-10-26,,software developer,2011-12-06,2027-08-18,low,salary and everyday expenses,27000,no,no,,126,no
+CU-LO3MEDCKZ4,2023-07-09,2027-05-02,private,Alva Holmberg,1964-02-28,,electrician,2021-02-15,2023-07-09,low,salary and everyday expenses,40000,no,no,,415,no
+CU-LO3MEDCKZ4,2027-05-02,,private,Alva Holmberg,1964-02-28,,electrician,2021-02-15,2027-05-02,low,salary and everyday expenses,50000,no,no,,415,no
+CU-LPDZNJKPAY,2023-01-09,2026-01-12,private,Bengt Claesson,1953-12-21,,doctor,2008-06-24,2023-01-09,low,salary and everyday expenses,1000,no,no,,123,no
+CU-LPDZNJKPAY,2026-01-12,,private,Bengt Claesson,1953-12-21,,doctor,2008-06-24,2026-01-12,low,salary and everyday expenses,1000,no,no,,123,no
+CU-LVDGB2XHQG,2024-02-02,2026-02-04,private,Fredrik Mohamed,2003-01-08,,student,2018-08-04,2024-02-02,medium,studies and everyday expenses,17000,no,no,,417,no
+CU-LVDGB2XHQG,2026-02-04,2028-01-30,private,Fredrik Mohamed,2003-01-08,,student,2018-08-04,2026-02-04,medium,studies and everyday expenses,17000,no,no,,417,no
+CU-LVDGB2XHQG,2028-01-30,,private,Fredrik Mohamed,2003-01-08,,student,2018-08-04,2028-01-30,medium,studies and everyday expenses,13000,no,no,,417,no
+CU-LW3QE4QOII,2023-10-03,2027-06-12,private,Ingrid Löfgren,1993-01-04,,care assistant,2016-08-04,2023-10-03,low,salary and everyday expenses,33000,no,no,,417,no
+CU-LW3QE4QOII,2027-06-12,,private,Ingrid Löfgren,1993-01-04,,care assistant,2016-08-04,2027-06-12,low,salary and everyday expenses,28000,no,no,,417,no
+CU-LWQ6SKKKNO,2024-06-16,2027-06-10,private,Thomas Holmberg,1950-09-01,,chef,2022-05-22,2024-06-16,low,savings,5000,no,no,,117,no
+CU-LWQ6SKKKNO,2027-06-10,,private,Thomas Holmberg,1950-09-01,,chef,2022-05-22,2027-06-10,low,savings,5000,no,no,,117,no
+CU-LYGNLJNY7G,2023-06-07,2027-04-12,business,Qolmafo El AB,,2009-03-09,electrical installation,2019-12-02,2023-06-07,low,business operations,203000,no,no,,802,no
+CU-LYGNLJNY7G,2027-04-12,,business,Qolmafo El AB,,2009-03-09,electrical installation,2019-12-02,2027-04-12,low,business operations,175000,no,no,,802,no
+CU-LYJW6YH3KN,2023-12-05,2027-06-13,private,Lovisa Isaksson,1937-12-09,,pensioner,2017-10-12,2023-12-05,low,pension and everyday expenses,11000,yes,no,,120,no
+CU-LYJW6YH3KN,2027-06-13,,private,Lovisa Isaksson,1937-12-09,,pensioner,2017-10-12,2027-06-13,low,pension and everyday expenses,20000,yes,no,,120,no
+CU-LZNFVD6K3U,2025-02-07,2028-01-22,private,Piotr Jonsson,1994-03-17,,software developer,2021-02-16,2025-02-07,low,salary and everyday expenses,19000,no,no,,903,no
+CU-LZNFVD6K3U,2028-01-22,,private,Piotr Jonsson,1994-03-17,,software developer,2021-02-16,2028-01-22,low,salary and everyday expenses,19000,no,no,,903,no
+CU-M2BX5WAECD,2023-12-23,2027-04-30,private,Tobias Johansson,1973-02-05,,unemployed,2009-07-15,2023-12-23,low,occasional payments,7000,no,no,,217,no
+CU-M2BX5WAECD,2027-04-30,,private,Tobias Johansson,1973-02-05,,unemployed,2009-07-15,2027-04-30,low,occasional payments,7000,no,no,,217,no
+CU-M57ARSPNMO,2022-04-22,2025-04-02,private,Susanne Tran,1961-09-11,,sole trader: photographer,2000-12-28,2022-04-22,low,business operations (sole trader) and private expenses,38000,no,no,,163,no
+CU-M57ARSPNMO,2025-04-02,2027-05-08,private,Susanne Tran,1961-09-11,,sole trader: photographer,2000-12-28,2025-04-02,medium,business operations (sole trader) and private expenses,38000,no,no,,163,no
+CU-M57ARSPNMO,2027-05-08,,private,Susanne Tran,1961-09-11,,sole trader: photographer,2000-12-28,2027-05-08,medium,business operations (sole trader) and private expenses,38000,no,no,,163,no
+CU-M5SQW3IXVJ,2024-10-25,2027-05-19,private,Alexander Isaksson,1995-02-24,,sole trader: hairdresser,2021-07-25,2024-10-25,medium,business operations (sole trader) and private expenses,21000,no,no,,136,no
+CU-M5SQW3IXVJ,2027-05-19,,private,Alexander Isaksson,1995-02-24,,sole trader: hairdresser,2021-07-25,2027-05-19,medium,business operations (sole trader) and private expenses,21000,no,no,,136,no
+CU-M7DEXOBJ6Q,2023-04-07,2026-03-28,private,Gunilla Petrovic,1961-04-11,,sole trader: photographer,2003-10-18,2023-04-07,low,business operations (sole trader) and private expenses,37000,no,no,,417,no
+CU-M7DEXOBJ6Q,2026-03-28,,private,Gunilla Petrovic,1961-04-11,,sole trader: photographer,2003-10-18,2026-03-28,low,business operations (sole trader) and private expenses,30000,no,no,,417,no
+CU-MBB5UY7BGL,2023-05-01,2027-04-19,private,Leyla Bergqvist,1992-11-14,,engineer,2017-08-09,2023-05-01,low,salary and everyday expenses,56000,no,no,,182,no
+CU-MBB5UY7BGL,2027-04-19,,private,Leyla Bergqvist,1992-11-14,,engineer,2017-08-09,2027-04-19,low,salary and everyday expenses,53000,no,no,,182,no
+CU-MC2XCDJXVO,2023-11-24,2027-05-03,private,Mikael Jonsson,1992-05-30,,civil servant,2018-02-16,2023-11-24,low,salary and everyday expenses,33000,no,no,,502,no
+CU-MC2XCDJXVO,2027-05-03,,private,Mikael Jonsson,1992-05-30,,civil servant,2018-02-16,2027-05-03,low,salary and everyday expenses,33000,no,no,,502,no
+CU-MCBR6UPI6L,2024-02-12,2027-04-09,private,Mika Lindgren,1980-04-10,,engineer,2019-11-12,2024-02-12,low,salary and everyday expenses,36000,no,no,,802,no
+CU-MCBR6UPI6L,2027-04-09,2028-04-07,private,Mika Lindgren,1980-04-10,,engineer,2019-11-12,2027-04-09,low,salary and everyday expenses,38000,no,no,,802,no
+CU-MCBR6UPI6L,2028-04-07,,private,Mika Lindgren,1980-04-10,,engineer,2019-11-12,2028-04-07,low,salary and everyday expenses,38000,no,no,,802,no
+CU-MDXCIPVU4R,2024-11-26,2027-12-02,business,Xorvulix Måleri AB,,2006-01-14,painting,2023-02-15,2024-11-26,low,business operations,343000,no,no,,903,no
+CU-MDXCIPVU4R,2027-12-02,,business,Xorvulix Måleri AB,,2006-01-14,painting,2023-02-15,2027-12-02,low,business operations,299000,no,no,,903,no
+CU-MFGILJ2S3M,2023-04-11,2026-03-28,private,Sanna Lind,1985-12-08,,engineer,2005-01-13,2023-04-11,low,salary and everyday expenses,10000,no,no,,112,no
+CU-MFGILJ2S3M,2026-03-28,,private,Sanna Lind,1985-12-08,,engineer,2005-01-13,2026-03-28,low,salary and everyday expenses,10000,no,no,,112,no
+CU-MFT4WU4WBR,2023-06-30,2027-04-15,private,Fredrik Sandberg,1967-05-06,,doctor,2012-07-04,2023-06-30,low,salary and everyday expenses,44000,no,no,,413,no
+CU-MFT4WU4WBR,2027-04-15,,private,Fredrik Sandberg,1967-05-06,,doctor,2012-07-04,2027-04-15,medium,salary and everyday expenses,47000,no,no,,413,no
+CU-MHI45C6YYL,2022-05-11,2025-04-23,private,Noah Wallin,1954-09-17,,pensioner,2001-11-22,2022-05-11,low,pension and everyday expenses,17000,no,no,,123,no
+CU-MHI45C6YYL,2025-04-23,,private,Noah Wallin,1954-09-17,,pensioner,2001-11-22,2025-04-23,low,pension and everyday expenses,20000,no,no,,123,no
+CU-MIT3PVPYZB,2022-07-09,2025-07-10,business,Qartulix Design AB,,2005-10-15,graphic design,2022-03-04,2022-07-09,low,business operations,448000,no,no,,302,no
+CU-MIT3PVPYZB,2025-07-10,,business,Qartulix Design AB,,2005-10-15,graphic design,2022-03-04,2025-07-10,low,business operations,448000,no,no,,302,no
+CU-MJRSUIMEF7,2022-10-07,2025-09-18,private,Hugo Korhonen,1997-09-13,,bus driver,2019-10-12,2022-10-07,low,salary and everyday expenses,34000,no,no,,120,no
+CU-MJRSUIMEF7,2025-09-18,,private,Hugo Korhonen,1997-09-13,,bus driver,2019-10-12,2025-09-18,low,salary and everyday expenses,34000,no,no,,120,no
+CU-MLLSIBLYTH,2022-10-30,2025-11-02,private,Aino Lundin,1952-02-17,,unemployed,2022-10-26,2022-10-30,low,salary and everyday expenses,6000,no,,,852,no
+CU-MLLSIBLYTH,2025-11-02,,private,Aino Lundin,1952-02-17,,unemployed,2022-10-26,2025-11-02,low,salary and everyday expenses,6000,no,no,,852,no
+CU-MNEXHFHXMP,2025-06-25,,private,Andreas Eriksson,1934-11-21,,pensioner,2025-06-25,2025-06-25,low,pension and everyday expenses,27000,no,no,,120,no
+CU-MNV3DLQ6FM,2022-12-24,2026-01-07,private,Kenneth Forsberg,1950-03-04,,pensioner,2002-04-04,2022-12-24,low,pension and everyday expenses,19000,yes,no,,211,no
+CU-MNV3DLQ6FM,2026-01-07,,private,Kenneth Forsberg,1950-03-04,,pensioner,2002-04-04,2026-01-07,low,pension and everyday expenses,19000,yes,no,,211,no
+CU-MUBQBNXUEV,2023-05-12,2027-05-01,private,Eva Engström,1989-09-04,,sales assistant,2018-07-13,2023-05-12,low,salary and everyday expenses,22000,no,no,,753,no
+CU-MUBQBNXUEV,2027-05-01,,private,Eva Engström,1989-09-04,,sales assistant,2018-07-13,2027-05-01,low,salary and everyday expenses,22000,no,no,,753,no
+CU-MURF3NXCAH,2024-02-20,2027-06-10,business,Qyntumba Bilverkstad AB,,2019-09-22,car repair,2021-01-06,2024-02-20,low,business operations,271000,no,no,,175,no
+CU-MURF3NXCAH,2027-06-10,,business,Qyntumba Bilverkstad AB,,2019-09-22,car repair,2021-01-06,2027-06-10,low,business operations,222000,no,no,,175,no
+CU-MWUVFB5OY2,2024-11-17,2027-11-12,private,Daniel Lundqvist,1949-10-20,,on parental leave,1994-10-22,2024-11-17,low,salary and everyday expenses,1000,no,no,,413,no
+CU-MWUVFB5OY2,2027-11-12,,private,Daniel Lundqvist,1949-10-20,,on parental leave,1994-10-22,2027-11-12,low,salary and everyday expenses,1000,no,no,,413,no
+CU-N3P5PULFCJ,2025-04-18,,private,Isak Lind,1975-03-21,,teacher,2025-04-18,2025-04-18,low,salary and everyday expenses,32000,no,no,,113,no
+CU-NERS6POBV7,2023-10-25,2025-10-25,private,Mika Engström,1975-09-25,,sole trader: translator,2017-04-23,2023-10-25,medium,business operations (sole trader) and private expenses,68000,no,no,,214,no
+CU-NERS6POBV7,2025-10-25,2027-11-12,private,Mika Engström,1975-09-25,,sole trader: translator,2017-04-23,2025-10-25,medium,business operations (sole trader) and private expenses,68000,no,no,,214,no
+CU-NERS6POBV7,2027-11-12,,private,Mika Engström,1975-09-25,,sole trader: translator,2017-04-23,2027-11-12,medium,business operations (sole trader) and private expenses,62000,no,no,,214,no
+CU-NEY7VEPQTZ,2025-03-03,2027-05-28,private,Katarzyna Johansson,1993-11-12,,sole trader: taxi,2018-09-06,2025-03-03,medium,business operations (sole trader) and private expenses,110000,yes,no,,169,no
+CU-NEY7VEPQTZ,2027-05-28,,private,Katarzyna Johansson,1993-11-12,,sole trader: taxi,2018-09-06,2027-05-28,medium,business operations (sole trader) and private expenses,95000,yes,no,,169,no
+CU-NICC2PSAYA,2024-02-20,2027-06-18,private,Elisabeth Wikström,1995-12-13,,economist,2017-08-07,2024-02-20,low,salary and everyday expenses,38000,no,no,,602,no
+CU-NICC2PSAYA,2027-06-18,,private,Elisabeth Wikström,1995-12-13,,economist,2017-08-07,2027-06-18,medium,salary and everyday expenses,46000,no,no,,602,no
+CU-NMMPUTUTLK,2023-11-01,2027-04-21,business,Quibumba El AB,,2009-01-22,electrical installation,2013-12-20,2023-11-01,low,business operations,279000,no,no,,113,no
+CU-NMMPUTUTLK,2027-04-21,,business,Quibumba El AB,,2009-01-22,electrical installation,2013-12-20,2027-04-21,low,business operations,279000,no,no,,113,no
+CU-NN4YNW3NWG,2023-01-14,2026-01-31,private,William Forsberg,1999-05-02,,teacher,2016-08-12,2023-01-14,low,salary and everyday expenses,31000,no,yes,Member of a national party board,652,no
+CU-NN4YNW3NWG,2026-01-31,,private,William Forsberg,1999-05-02,,teacher,2016-08-12,2026-01-31,low,salary and everyday expenses,31000,no,yes,Member of a national party board,652,no
+CU-NSJZB2PQZC,2022-11-03,2025-11-09,private,Lena Sandberg,1956-02-18,,pensioner,2002-01-31,2022-11-03,low,pension and everyday expenses,21000,yes,no,,169,no
+CU-NSJZB2PQZC,2025-11-09,,private,Lena Sandberg,1956-02-18,,pensioner,2002-01-31,2025-11-09,low,pension and everyday expenses,22000,yes,no,,169,no
+CU-NYNTLUHG3Y,2022-10-25,2025-10-11,private,Eva Sjöberg,1984-03-26,,economist,2016-10-06,2022-10-25,low,salary and everyday expenses,42000,no,no,,113,no
+CU-NYNTLUHG3Y,2025-10-11,,private,Eva Sjöberg,1984-03-26,,economist,2016-10-06,2025-10-11,low,salary and everyday expenses,42000,no,no,,113,no
+CU-O2FOWGM63U,2024-09-10,2027-09-15,private,Hans Lindström,1985-03-12,,on parental leave,2008-05-09,2024-09-10,low,savings,5000,no,no,,831,yes
+CU-O2FOWGM63U,2027-09-15,,private,Hans Lindström,1985-03-12,,on parental leave,2008-05-09,2027-09-15,low,savings,5000,no,no,,831,yes
+CU-O55OXZLZMT,2025-02-04,2028-01-29,private,Mohammed Bergman,1964-08-25,,preschool teacher,2008-01-12,2025-02-04,low,salary and everyday expenses,22000,no,no,,120,no
+CU-O55OXZLZMT,2028-01-29,,private,Mohammed Bergman,1964-08-25,,preschool teacher,2008-01-12,2028-01-29,low,salary and everyday expenses,22000,no,no,,120,no
+CU-O5ARHD4EO7,2024-06-25,2027-06-26,business,Zuntumba Bilverkstad AB,,2005-12-15,car repair,2015-08-21,2024-06-25,low,business operations,273000,no,no,,214,no
+CU-O5ARHD4EO7,2027-06-26,,business,Zuntumba Bilverkstad AB,,2005-12-15,car repair,2015-08-21,2027-06-26,low,business operations,565000,no,no,,214,no
+CU-O6QB673HHL,2024-08-14,2027-08-09,business,Zaxxitta Båtservice AB,,2023-01-05,boat service,2023-07-31,2024-08-14,low,business operations,156000,no,no,,214,no
+CU-O6QB673HHL,2027-08-09,,business,Zaxxitta Båtservice AB,,2023-01-05,boat service,2023-07-31,2027-08-09,low,business operations,157000,no,no,,214,no
+CU-OB53D2Y5NQ,2023-06-28,2025-06-27,private,Tomasz Haddad,1987-11-03,,sole trader: nail salon,2009-08-22,2023-06-28,medium,business operations (sole trader) and private expenses,54000,yes,,,753,no
+CU-OB53D2Y5NQ,2025-06-27,2027-07-01,private,Tomasz Haddad,1987-11-03,,sole trader: nail salon,2009-08-22,2025-06-27,medium,business operations (sole trader) and private expenses,35000,yes,no,,753,no
+CU-OB53D2Y5NQ,2027-07-01,,private,Tomasz Haddad,1987-11-03,,sole trader: nail salon,2009-08-22,2027-07-01,medium,business operations (sole trader) and private expenses,54000,yes,no,,753,no
+CU-OBRADYEXDG,2025-01-29,2028-01-19,private,Omar Gustafsson,1954-04-09,,pensioner,1992-05-05,2025-01-29,low,pension and everyday expenses,19000,no,no,,411,no
+CU-OBRADYEXDG,2028-01-19,,private,Omar Gustafsson,1954-04-09,,pensioner,1992-05-05,2028-01-19,low,pension and everyday expenses,19000,no,no,,411,no
+CU-OEZ4JTZSOR,2023-11-24,2027-04-22,business,Zuntex Bygg AB,,2016-09-11,construction,2020-07-10,2023-11-24,low,business operations,147000,no,no,,175,no
+CU-OEZ4JTZSOR,2027-04-22,,business,Zuntex Bygg AB,,2016-09-11,construction,2020-07-10,2027-04-22,low,business operations,147000,no,no,,175,no
+CU-OFJVYKOKW6,2022-09-28,2025-09-14,private,Linh Lundgren,1995-12-13,,on parental leave,2016-06-13,2022-09-28,low,salary and everyday expenses,1000,no,no,,112,no
+CU-OFJVYKOKW6,2025-09-14,,private,Linh Lundgren,1995-12-13,,on parental leave,2016-06-13,2025-09-14,low,salary and everyday expenses,1000,no,no,,112,no
+CU-OG7IVPIBEQ,2023-05-24,2027-04-11,private,Ahmed Lindström,1956-08-29,,pensioner,2022-12-05,2023-05-24,low,pension and everyday expenses,20000,no,no,,421,no
+CU-OG7IVPIBEQ,2027-04-11,,private,Ahmed Lindström,1956-08-29,,pensioner,2022-12-05,2027-04-11,medium,pension and everyday expenses,20000,no,no,,421,no
+CU-OINQ5IUNBK,2022-08-11,2025-08-04,private,Elin Larsson,1992-05-27,,sales assistant,2009-01-11,2022-08-11,low,salary and everyday expenses,44000,no,no,,217,no
+CU-OINQ5IUNBK,2025-08-04,,private,Elin Larsson,1992-05-27,,sales assistant,2009-01-11,2025-08-04,low,salary and everyday expenses,44000,no,no,,217,no
+CU-OJRN566MDH,2023-04-21,2027-05-13,private,Axel Lundin,1998-12-24,,police officer,2018-05-16,2023-04-21,low,salary and everyday expenses,23000,no,no,,116,no
+CU-OJRN566MDH,2027-05-13,,private,Axel Lundin,1998-12-24,,police officer,2018-05-16,2027-05-13,low,salary and everyday expenses,24000,no,no,,116,no
+CU-OL5NTYHB7B,2024-10-09,2027-09-30,business,Zorfemo Catering AB,,1998-01-14,catering,2000-04-08,2024-10-09,low,business operations,134000,no,no,,702,no
+CU-OL5NTYHB7B,2027-09-30,,business,Zorfemo Catering AB,,1998-01-14,catering,2000-04-08,2027-09-30,low,business operations,134000,no,no,,702,no
+CU-OLBZH7H27Q,2024-11-28,2027-12-08,business,Quibobo Bilverkstad AB,,2015-09-04,car repair,2019-09-06,2024-11-28,low,business operations,76000,no,no,,169,no
+CU-OLBZH7H27Q,2027-12-08,,business,Quibobo Bilverkstad AB,,2015-09-04,car repair,2019-09-06,2027-12-08,low,business operations,158000,no,no,,169,no
+CU-OPRWV3ECJI,2022-08-11,2025-07-21,private,Petra Nyström,1964-08-02,,sole trader: hairdresser,2007-05-29,2022-08-11,low,business operations (sole trader) and private expenses,81000,no,no,,417,no
+CU-OPRWV3ECJI,2025-07-21,,private,Petra Nyström,1964-08-02,,sole trader: hairdresser,2007-05-29,2025-07-21,low,business operations (sole trader) and private expenses,72000,no,no,,417,no
+CU-OTIVBQTEDH,2023-12-21,2026-01-08,private,Kenneth Lundqvist,1962-05-02,,sole trader: hairdresser,1994-07-29,2023-12-21,medium,business operations (sole trader) and private expenses,135000,yes,no,,116,no
+CU-OTIVBQTEDH,2026-01-08,2028-01-03,private,Kenneth Lundqvist,1962-05-02,,sole trader: hairdresser,1994-07-29,2026-01-08,medium,business operations (sole trader) and private expenses,135000,yes,no,,116,no
+CU-OTIVBQTEDH,2028-01-03,,private,Kenneth Lundqvist,1962-05-02,,sole trader: hairdresser,1994-07-29,2028-01-03,medium,business operations (sole trader) and private expenses,118000,yes,no,,116,no
+CU-OXDH2RWGYY,2023-07-23,2027-06-25,private,Stina Hassan,1991-03-19,,electrician,2010-04-19,2023-07-23,low,salary and everyday expenses,8000,no,no,,421,no
+CU-OXDH2RWGYY,2027-06-25,,private,Stina Hassan,1991-03-19,,electrician,2010-04-19,2027-06-25,medium,salary and everyday expenses,15000,no,no,,421,no
+CU-P5NSWQRKPI,2023-09-17,2027-06-29,private,Sofia Jonsson,1965-07-21,,consultant,2021-09-22,2023-09-17,low,salary and everyday expenses,39000,no,no,,217,no
+CU-P5NSWQRKPI,2027-06-29,,private,Sofia Jonsson,1965-07-21,,consultant,2021-09-22,2027-06-29,low,salary and everyday expenses,39000,no,no,,217,no
+CU-P67P2R6VL7,2023-02-11,2026-02-06,private,Ebba Abdi,2005-01-21,,student,2020-05-28,2023-02-11,low,studies and everyday expenses,13000,no,no,,972,yes
+CU-P67P2R6VL7,2026-02-06,,private,Ebba Abdi,2005-01-21,,student,2020-05-28,2026-02-06,low,studies and everyday expenses,12000,no,no,,972,yes
+CU-PA54PNXSWF,2023-08-28,2027-06-08,business,Qartilo VVS AB,,2007-02-21,plumbing,2016-06-01,2023-08-28,low,business operations,194000,no,no,,352,no
+CU-PA54PNXSWF,2027-06-08,,business,Qartilo VVS AB,,2007-02-21,plumbing,2016-06-01,2027-06-08,low,business operations,194000,no,no,,352,no
+CU-PAONJGHX62,2022-09-13,2025-08-22,private,Amanda Claesson,1983-07-15,,bus driver,2000-10-01,2022-09-13,low,salary and everyday expenses,26000,no,no,,753,no
+CU-PAONJGHX62,2025-08-22,,private,Amanda Claesson,1983-07-15,,bus driver,2000-10-01,2025-08-22,low,salary and everyday expenses,26000,no,no,,753,no
+CU-PC6PWHFIYI,2024-06-25,2027-06-17,private,Johan Claesson,1990-10-17,,electrician,2020-11-07,2024-06-25,low,salary and everyday expenses,21000,no,yes,Member of the Riksdag,352,yes
+CU-PC6PWHFIYI,2027-06-17,,private,Johan Claesson,1990-10-17,,electrician,2020-11-07,2027-06-17,low,salary and everyday expenses,19000,no,yes,Member of the Riksdag,352,yes
+CU-PCA4C6SYLH,2024-10-07,2027-10-20,business,Xorvex Städ AB,,2011-07-14,cleaning services,2012-12-16,2024-10-07,low,business operations,134000,no,no,,852,no
+CU-PCA4C6SYLH,2027-10-20,,business,Xorvex Städ AB,,2011-07-14,cleaning services,2012-12-16,2027-10-20,low,business operations,119000,no,no,,852,no
+CU-PINLAL52QY,2025-02-14,2027-06-28,business,Xuntilo Catering AB,,2012-09-20,catering,2014-09-30,2025-02-14,medium,business operations,109000,no,no,,214,no
+CU-PINLAL52QY,2027-06-28,,business,Xuntilo Catering AB,,2012-09-20,catering,2014-09-30,2027-06-28,medium,business operations,109000,no,no,,214,no
+CU-PJNYKSWNSN,2023-12-06,2027-06-28,private,Mattias Karlsson,1985-08-15,,nurse,2008-08-12,2023-12-06,low,salary and everyday expenses,33000,no,no,,421,yes
+CU-PJNYKSWNSN,2027-06-28,,private,Mattias Karlsson,1985-08-15,,nurse,2008-08-12,2027-06-28,low,salary and everyday expenses,24000,no,no,,421,yes
+CU-PM2PYWYD5D,2024-07-03,2027-07-08,business,Zaxxumba Måleri AB,,2014-10-11,painting,2022-04-12,2024-07-03,low,business operations,194000,no,no,,211,no
+CU-PM2PYWYD5D,2027-07-08,,business,Zaxxumba Måleri AB,,2014-10-11,painting,2022-04-12,2027-07-08,low,business operations,178000,no,no,,211,no
+CU-PMTIYKJ7W3,2023-10-10,2027-04-27,private,Sanna Tran,1956-01-25,,pensioner,2009-10-18,2023-10-10,low,pension and everyday expenses,20000,no,no,,163,no
+CU-PMTIYKJ7W3,2027-04-27,,private,Sanna Tran,1956-01-25,,pensioner,2009-10-18,2027-04-27,low,pension and everyday expenses,20000,no,no,,163,no
+CU-PN4WAOBI25,2023-02-05,2026-02-05,private,Albin Bergström,1975-03-28,,sole trader: restaurant,2022-12-19,2023-02-05,low,business operations (sole trader) and private expenses,78000,yes,no,,753,no
+CU-PN4WAOBI25,2026-02-05,,private,Albin Bergström,1975-03-28,,sole trader: restaurant,2022-12-19,2026-02-05,low,business operations (sole trader) and private expenses,78000,yes,no,,753,no
+CU-PNAQO5FCYS,2023-04-05,2026-03-23,private,Leyla Nowak,1943-02-09,,,1993-08-07,2023-04-05,low,savings,1000,no,no,,136,no
+CU-PNAQO5FCYS,2026-03-23,,private,Leyla Nowak,1943-02-09,,,1993-08-07,2026-03-23,low,savings,1000,no,no,,136,no
+CU-PNMH3XMAH5,2024-12-05,2027-06-08,private,Rasmus Yilmaz,1968-01-29,,sole trader: restaurant,2022-12-26,2024-12-05,medium,business operations (sole trader) and private expenses,109000,yes,no,,145,no
+CU-PNMH3XMAH5,2027-06-08,,private,Rasmus Yilmaz,1968-01-29,,sole trader: restaurant,2022-12-26,2027-06-08,medium,business operations (sole trader) and private expenses,109000,yes,no,,145,no
+CU-PPT4FCFUJT,2025-02-06,2028-02-25,private,Erik Haddad,2005-05-17,,student,2024-02-01,2025-02-06,low,studies and everyday expenses,5000,no,no,,421,no
+CU-PPT4FCFUJT,2028-02-25,,private,Erik Haddad,2005-05-17,,student,2024-02-01,2028-02-25,low,studies and everyday expenses,5000,no,no,,421,no
+CU-PPXMRKH23W,2023-02-16,2026-03-03,private,Maria Yilmaz,1980-03-15,,researcher,2010-08-07,2023-02-16,low,salary and everyday expenses,28000,no,no,,129,no
+CU-PPXMRKH23W,2026-03-03,,private,Maria Yilmaz,1980-03-15,,researcher,2010-08-07,2026-03-03,low,salary and everyday expenses,19000,no,no,,129,no
+CU-PXP44F6AYW,2023-11-19,2027-06-15,private,Sara Virtanen,1998-11-25,,customer service agent,2022-07-16,2023-11-19,low,salary and everyday expenses,32000,no,no,,831,no
+CU-PXP44F6AYW,2027-06-15,,private,Sara Virtanen,1998-11-25,,customer service agent,2022-07-16,2027-06-15,low,salary and everyday expenses,32000,no,no,,831,no
+CU-PXSMMLAU2V,2022-06-03,2025-05-27,private,Anders Lindberg,1977-01-09,,on parental leave,2017-10-07,2022-06-03,low,salary and everyday expenses,1000,no,no,,302,no
+CU-PXSMMLAU2V,2025-05-27,,private,Anders Lindberg,1977-01-09,,on parental leave,2017-10-07,2025-05-27,low,salary and everyday expenses,1000,no,no,,302,no
+CU-PZZJ64ZK5E,2024-11-18,2027-06-09,private,Yusuf Bergström,1985-03-20,,sole trader: nail salon,2012-08-03,2024-11-18,medium,business operations (sole trader) and private expenses,46000,yes,no,,114,no
+CU-PZZJ64ZK5E,2027-06-09,,private,Yusuf Bergström,1985-03-20,,sole trader: nail salon,2012-08-03,2027-06-09,medium,business operations (sole trader) and private expenses,46000,yes,no,,114,no
+CU-Q5Y22WWGBZ,2022-08-30,2025-08-25,private,Johanna Korhonen,1982-08-29,,consultant,2021-01-24,2022-08-30,low,salary and everyday expenses,29000,no,no,,352,no
+CU-Q5Y22WWGBZ,2025-08-25,,private,Johanna Korhonen,1982-08-29,,consultant,2021-01-24,2025-08-25,low,salary and everyday expenses,32000,no,no,,352,no
+CU-Q6TBH4FAYU,2023-06-24,2027-04-30,private,Mariam Mattsson,1991-10-15,,on parental leave,2011-10-02,2023-06-24,low,savings,1000,no,no,,217,no
+CU-Q6TBH4FAYU,2027-04-30,,private,Mariam Mattsson,1991-10-15,,on parental leave,2011-10-02,2027-04-30,low,savings,1000,no,no,,217,no
+CU-Q76AG5KKHJ,2024-10-17,2027-10-28,private,Karl Holm,1967-07-21,,cleaner,2017-10-07,2024-10-17,low,salary and everyday expenses,50000,no,yes,Ambassador,182,no
+CU-Q76AG5KKHJ,2027-10-28,,private,Karl Holm,1967-07-21,,cleaner,2017-10-07,2027-10-28,low,salary and everyday expenses,50000,no,yes,Ambassador,182,no
+CU-QENXA2X33G,2024-09-07,2027-09-19,private,Karl Berglund,1975-02-07,,bus driver,2017-09-15,2024-09-07,low,salary and everyday expenses,13000,no,no,,114,no
+CU-QENXA2X33G,2027-09-19,,private,Karl Berglund,1975-02-07,,bus driver,2017-09-15,2027-09-19,low,salary and everyday expenses,13000,no,no,,114,no
+CU-QEWQ7ILICH,2025-02-09,2028-01-25,private,Linh Bergman,1951-06-18,,pensioner,2025-01-10,2025-02-09,low,pension and everyday expenses,14000,no,no,,116,no
+CU-QEWQ7ILICH,2028-01-25,,private,Linh Bergman,1951-06-18,,pensioner,2025-01-10,2028-01-25,low,pension and everyday expenses,12000,no,no,,116,no
+CU-QHBJMHR35I,2024-10-27,2027-10-29,private,Noor Yilmaz,2005-06-19,,student,2021-11-03,2024-10-27,low,studies and everyday expenses,18000,no,no,,112,yes
+CU-QHBJMHR35I,2027-10-29,,private,Noor Yilmaz,2005-06-19,,student,2021-11-03,2027-10-29,low,studies and everyday expenses,14000,no,no,,112,yes
+CU-QJ2EG73E5V,2024-09-09,2027-09-03,business,Xambobo Fastigheter AB,,2024-04-29,property management,2024-09-05,2024-09-09,low,business operations,238000,no,no,,191,no
+CU-QJ2EG73E5V,2027-09-03,,business,Xambobo Fastigheter AB,,2024-04-29,property management,2024-09-05,2027-09-03,low,business operations,230000,no,no,,191,no
+CU-QJZVFEB5XN,2023-08-08,2027-05-22,private,Liam Petrovic,2007-01-26,,student,2022-03-06,2023-08-08,low,studies and everyday expenses,5000,no,no,,169,no
+CU-QJZVFEB5XN,2027-05-22,,private,Liam Petrovic,2007-01-26,,student,2022-03-06,2027-05-22,low,studies and everyday expenses,5000,no,no,,169,no
+CU-QLMRYAIGZK,2024-12-13,2027-12-23,private,Gunilla Sjöberg,2002-03-29,,student,2019-05-18,2024-12-13,low,studies and everyday expenses,15000,no,no,,791,no
+CU-QLMRYAIGZK,2027-12-23,,private,Gunilla Sjöberg,2002-03-29,,student,2019-05-18,2027-12-23,low,studies and everyday expenses,15000,no,no,,791,no
+CU-QMTFO2NUKA,2023-08-08,2027-05-16,private,Albin Wallin,1971-06-16,,pharmacist,1996-03-07,2023-08-08,low,salary and everyday expenses,21000,no,no,,126,no
+CU-QMTFO2NUKA,2027-05-16,,private,Albin Wallin,1971-06-16,,pharmacist,1996-03-07,2027-05-16,low,salary and everyday expenses,21000,no,no,,126,no
+CU-QMTZM5SZSB,2023-07-03,2027-05-31,private,Patrik Axelsson,1974-06-13,,consultant,2005-06-09,2023-07-03,low,salary and everyday expenses,26000,no,no,,702,no
+CU-QMTZM5SZSB,2027-05-31,,private,Patrik Axelsson,1974-06-13,,consultant,2005-06-09,2027-05-31,low,salary and everyday expenses,31000,no,no,,702,no
+CU-QNF6EPHRGO,2023-05-23,2027-05-17,private,Kerstin Karimi,1972-12-24,,software developer,2022-10-30,2023-05-23,low,salary and everyday expenses,38000,no,no,,113,no
+CU-QNF6EPHRGO,2027-05-17,,private,Kerstin Karimi,1972-12-24,,software developer,2022-10-30,2027-05-17,low,salary and everyday expenses,38000,no,no,,113,no
+CU-QO65MXXOA5,2024-10-22,2027-10-23,private,Sofia Claesson,1983-11-03,,doctor,2021-09-15,2024-10-22,low,salary and everyday expenses,26000,no,no,,852,no
+CU-QO65MXXOA5,2027-10-23,,private,Sofia Claesson,1983-11-03,,doctor,2021-09-15,2027-10-23,low,salary and everyday expenses,30000,no,no,,852,no
+CU-QOAOE2WUK4,2024-02-16,2027-05-15,private,Jenny Gustafsson,1967-12-27,,warehouse worker,2005-06-02,2024-02-16,low,salary and everyday expenses,20000,no,no,,118,no
+CU-QOAOE2WUK4,2027-05-15,,private,Jenny Gustafsson,1967-12-27,,warehouse worker,2005-06-02,2027-05-15,low,salary and everyday expenses,33000,no,no,,118,no
+CU-QPZRN3LWTM,2023-04-25,2025-04-14,private,Ida Gustafsson,1997-09-06,,bus driver,2012-11-08,2023-04-25,medium,salary and everyday expenses,14000,no,no,,431,no
+CU-QPZRN3LWTM,2025-04-14,2027-04-25,private,Ida Gustafsson,1997-09-06,,bus driver,2012-11-08,2025-04-14,medium,salary and everyday expenses,14000,no,no,,431,no
+CU-QPZRN3LWTM,2027-04-25,,private,Ida Gustafsson,1997-09-06,,bus driver,2012-11-08,2027-04-25,medium,salary and everyday expenses,36000,no,no,,431,no
+CU-QQVLAVQZMZ,2025-03-02,2027-06-12,private,Camilla Karlsson,1983-02-19,,engineer,2025-01-29,2025-03-02,medium,salary and everyday expenses,10000,no,no,,120,no
+CU-QQVLAVQZMZ,2027-06-12,,private,Camilla Karlsson,1983-02-19,,engineer,2025-01-29,2027-06-12,medium,salary and everyday expenses,29000,no,no,,120,no
+CU-QRA6VRFYHE,2024-02-24,2027-04-24,private,Emil Henriksson,1978-09-03,,chef,2023-01-06,2024-02-24,low,salary and everyday expenses,11000,no,yes,Ambassador,411,no
+CU-QRA6VRFYHE,2027-04-24,,private,Emil Henriksson,1978-09-03,,project manager,2023-01-06,2027-04-24,low,salary and everyday expenses,29000,no,yes,Ambassador,411,no
+CU-QS5HWD4SYW,2023-11-09,2027-06-16,private,Rasmus Kaya,1970-01-07,,preschool teacher,2017-12-18,2023-11-09,low,salary and everyday expenses,44000,no,no,,182,no
+CU-QS5HWD4SYW,2027-06-16,,private,Rasmus Kaya,1970-01-07,,preschool teacher,2017-12-18,2027-06-16,medium,salary and everyday expenses,44000,no,no,,182,no
+CU-QTGTMLCOM2,2024-12-25,2028-01-07,private,Hassan Rahimi,1982-05-31,,civil servant,2001-06-22,2024-12-25,low,salary and everyday expenses,21000,no,no,,145,no
+CU-QTGTMLCOM2,2028-01-07,,private,Hassan Rahimi,1982-05-31,,civil servant,2001-06-22,2028-01-07,low,salary and everyday expenses,23000,no,no,,145,no
+CU-QTHHB6HQ5Z,2022-06-27,2025-06-18,private,Mohammed Kowalski,1938-02-17,,pensioner,2021-09-07,2022-06-27,low,pension and everyday expenses,15000,yes,no,,175,no
+CU-QTHHB6HQ5Z,2025-06-18,,private,Mohammed Kowalski,1938-02-17,,pensioner,2021-09-07,2025-06-18,low,pension and everyday expenses,15000,yes,no,,175,no
+CU-QUNBKVGB35,2023-01-27,2026-01-28,private,Noor Lundqvist,1951-04-27,,pensioner,2007-01-26,2023-01-27,low,pension and everyday expenses,12000,no,yes,Board member of a state-owned enterprise,252,no
+CU-QUNBKVGB35,2026-01-28,,private,Noor Lundqvist,1951-04-27,,pensioner,2007-01-26,2026-01-28,low,pension and everyday expenses,10000,no,yes,Board member of a state-owned enterprise,252,no
+CU-QXUKKEJD4G,2025-02-26,2027-05-26,private,Ali Engström,1943-04-05,,pensioner,2008-10-18,2025-02-26,medium,pension and everyday expenses,6000,no,no,,191,no
+CU-QXUKKEJD4G,2027-05-26,,private,Ali Engström,1943-04-05,,pensioner,2008-10-18,2027-05-26,medium,pension and everyday expenses,12000,no,no,,191,no
+CU-QZAF3WN327,2025-01-16,2028-01-15,private,Jenny Hassan,1938-11-23,,pensioner,2009-10-15,2025-01-16,low,pension and everyday expenses,5000,yes,no,,413,no
+CU-QZAF3WN327,2028-01-15,,private,Jenny Hassan,1938-11-23,,pensioner,2009-10-15,2028-01-15,low,pension and everyday expenses,10000,yes,no,,413,no
+CU-R3VSGZV3MG,2022-09-25,2025-10-11,private,Anders Jönsson,1988-04-22,,police officer,2009-07-12,2022-09-25,low,salary and everyday expenses,13000,no,no,,112,no
+CU-R3VSGZV3MG,2025-10-11,,private,Anders Jönsson,1988-04-22,,police officer,2009-07-12,2025-10-11,low,salary and everyday expenses,26000,no,no,,112,no
+CU-RCGJ3OLZZO,2023-07-24,2025-07-22,private,Sanna Haddad,1971-02-02,,sole trader: hairdresser,2014-05-31,2023-07-24,medium,business operations (sole trader) and private expenses,42000,no,no,,211,no
+CU-RCGJ3OLZZO,2025-07-22,2027-07-07,private,Sanna Haddad,1971-02-02,,sole trader: hairdresser,2014-05-31,2025-07-22,medium,business operations (sole trader) and private expenses,39000,no,no,,211,no
+CU-RCGJ3OLZZO,2027-07-07,,private,Sanna Haddad,1971-02-02,,sole trader: hairdresser,2014-05-31,2027-07-07,medium,business operations (sole trader) and private expenses,32000,no,no,,211,no
+CU-RD4LRHUZQB,2025-01-26,2028-01-13,private,Susanne Lundqvist,1995-01-19,,on parental leave,2010-03-08,2025-01-26,low,salary and everyday expenses,5000,no,no,,753,no
+CU-RD4LRHUZQB,2028-01-13,,private,Susanne Lundqvist,1995-01-19,,on parental leave,2010-03-08,2028-01-13,low,salary and everyday expenses,6000,no,no,,753,no
+CU-REVRUH3FDH,2024-08-01,2027-08-19,private,Annika Arvidsson,1993-04-19,,care assistant,2011-04-25,2024-08-01,low,salary and everyday expenses,31000,no,no,,211,no
+CU-REVRUH3FDH,2027-08-19,,private,Annika Arvidsson,1993-04-19,,care assistant,2011-04-25,2027-08-19,low,salary and everyday expenses,32000,no,no,,211,no
+CU-RGVWADCUU3,2024-08-20,2027-08-13,private,Ulla Virtanen,1960-02-26,,unemployed,2012-09-14,2024-08-20,low,occasional payments,1000,no,no,,831,no
+CU-RGVWADCUU3,2027-08-13,,private,Ulla Virtanen,1960-02-26,,unemployed,2012-09-14,2027-08-13,low,occasional payments,1000,no,no,,831,no
+CU-RM37N6I3I3,2023-07-27,2027-06-12,private,Alva Axelsson,2003-10-05,,student,2023-04-07,2023-07-27,low,studies and everyday expenses,14000,no,no,,116,no
+CU-RM37N6I3I3,2027-06-12,,private,Alva Axelsson,2003-10-05,,student,2023-04-07,2027-06-12,medium,studies and everyday expenses,10000,no,no,,116,no
+CU-RMAHC3FHL7,2023-01-12,2025-12-30,private,Albin Jonsson,1989-07-06,,retired abroad,2018-10-30,2023-01-12,low,savings,5000,no,no,,602,no
+CU-RMAHC3FHL7,2025-12-30,,private,Albin Jonsson,1989-07-06,,retired abroad,2018-10-30,2025-12-30,low,savings,5000,no,no,,602,no
+CU-RNQATVDR3M,2022-04-20,2028-03-13,private,Kerstin Nguyen,1953-06-26,,pensioner,1998-05-19,2022-04-20,low,pension and everyday expenses,15000,no,no,,113,no
+CU-RNQATVDR3M,2028-03-13,,private,Kerstin Nguyen,1953-06-26,,pensioner,1998-05-19,2028-03-13,low,pension and everyday expenses,14000,no,no,,113,no
+CU-RPREOO2T7P,2023-03-20,2026-03-23,private,Björn Bergström,1950-01-12,,pensioner,2000-09-03,2023-03-20,low,pension and everyday expenses,18000,no,no,,141,no
+CU-RPREOO2T7P,2026-03-23,,private,Björn Bergström,1950-01-12,,pensioner,2000-09-03,2026-03-23,low,pension and everyday expenses,18000,no,no,,141,no
+CU-RRU2JNFQW5,2023-06-04,2026-04-09,private,Anders Blomqvist,1989-10-15,,mechanic,2012-11-07,2023-06-04,low,salary and everyday expenses,29000,no,,,411,no
+CU-RRU2JNFQW5,2026-04-09,2027-06-10,private,Anders Blomqvist,1989-10-15,,mechanic,2012-11-07,2026-04-09,low,salary and everyday expenses,29000,no,no,,411,no
+CU-RRU2JNFQW5,2027-06-10,,private,Anders Blomqvist,1989-10-15,,mechanic,2012-11-07,2027-06-10,low,salary and everyday expenses,29000,no,yes,family member of a PEP (spouse or partner),411,no
+CU-RT6OQ2UWQM,2024-11-22,2027-11-01,private,Alexander Hussein,2006-07-18,,student,2024-01-31,2024-11-22,low,studies and everyday expenses,14000,no,no,,123,no
+CU-RT6OQ2UWQM,2027-11-01,,private,Alexander Hussein,2006-07-18,,student,2024-01-31,2027-11-01,low,studies and everyday expenses,14000,no,no,,123,no
+CU-RUH5IVGLEB,2024-02-24,2027-04-27,business,Wexlinka Konsult AB,,1998-07-28,IT consulting,1999-08-06,2024-02-24,low,business operations,152000,no,no,,117,no
+CU-RUH5IVGLEB,2027-04-27,,business,Wexlinka Konsult AB,,1998-07-28,IT consulting,1999-08-06,2027-04-27,low,business operations,152000,no,no,,117,no
+CU-RYAC7Q6UEL,2022-06-27,2025-06-12,private,Linnea Gunnarsson,1967-03-30,,sales assistant,2013-11-01,2022-06-27,low,salary and everyday expenses,31000,no,no,,182,no
+CU-RYAC7Q6UEL,2025-06-12,,private,Linnea Gunnarsson,1967-03-30,,sales assistant,2013-11-01,2025-06-12,low,salary and everyday expenses,28000,no,no,,182,no
+CU-S4IJT2C4XR,2024-03-05,2026-02-22,private,Mirja Persson,1962-07-04,,engineer,2004-07-30,2024-03-05,medium,salary and everyday expenses,39000,no,yes,Director or board member of an international organisation,791,no
+CU-S4IJT2C4XR,2026-02-22,,private,Mirja Persson,1962-07-04,,engineer,2004-07-30,2026-02-22,low,salary and everyday expenses,47000,no,yes,Director or board member of an international organisation,791,no
+CU-S7OAJWN366,2023-07-13,2027-06-29,private,Hassan Karlsson,2007-09-12,,student,2023-05-30,2023-07-13,low,studies and everyday expenses,10000,no,no,,413,yes
+CU-S7OAJWN366,2027-06-29,,private,Hassan Karlsson,2007-09-12,,student,2023-05-30,2027-06-29,medium,studies and everyday expenses,10000,no,no,,413,yes
+CU-S7OI3OAO66,2023-09-17,2027-04-23,private,Julia Johansson,1971-03-08,,,1991-08-25,2023-09-17,low,salary and everyday expenses,,no,no,,582,no
+CU-S7OI3OAO66,2027-04-23,,private,Julia Johansson,1971-03-08,,,1991-08-25,2027-04-23,low,salary and everyday expenses,,no,no,,582,no
+CU-SCSXOKH52Q,2024-11-27,2027-12-08,business,Zelkafo Bygg AB,,2008-07-08,construction,2015-02-12,2024-11-27,low,business operations,450000,no,no,,141,no
+CU-SCSXOKH52Q,2027-12-08,,business,Zelkafo Bygg AB,,2008-07-08,construction,2015-02-12,2027-12-08,low,business operations,351000,no,no,,141,no
+CU-SG7KBTQSCS,2024-07-06,2027-06-16,business,Quibitta Design AB,,2021-03-03,graphic design,2022-05-18,2024-07-06,low,business operations,245000,no,no,,116,no
+CU-SG7KBTQSCS,2027-06-16,,business,Quibitta Design AB,,2021-03-03,graphic design,2022-05-18,2027-06-16,low,business operations,215000,no,no,,116,no
+CU-SGIX2BTJSR,2025-01-18,2028-01-15,private,Ahmed Karimi,1983-03-17,,accountant,2020-06-05,2025-01-18,low,salary and everyday expenses,19000,no,no,,123,no
+CU-SGIX2BTJSR,2028-01-15,,private,Ahmed Karimi,1983-03-17,,accountant,2020-06-05,2028-01-15,low,salary and everyday expenses,19000,no,no,,123,no
+CU-SHNFKNJARV,2022-05-05,2025-04-25,private,Mirja Berg,1962-03-18,,customer service agent,1996-05-20,2022-05-05,low,salary and everyday expenses,30000,no,no,,214,no
+CU-SHNFKNJARV,2025-04-25,,private,Mirja Berg,1962-03-18,,customer service agent,1996-05-20,2025-04-25,low,salary and everyday expenses,30000,no,no,,214,no
+CU-SN4OKAGAS3,2024-04-22,2027-04-22,private,Roger Virtanen,1982-11-17,,police officer,2012-02-02,2024-04-22,low,salary and everyday expenses,10000,no,no,,117,no
+CU-SN4OKAGAS3,2027-04-22,,private,Roger Virtanen,1982-11-17,,police officer,2012-02-02,2027-04-22,low,salary and everyday expenses,10000,no,no,,117,no
+CU-SNVXLS7PIP,2024-06-09,2027-06-22,private,Aisha Fransson,1972-04-16,,doctor,2002-05-17,2024-06-09,low,salary and everyday expenses,11000,no,no,,415,no
+CU-SNVXLS7PIP,2027-06-22,,private,Aisha Fransson,1972-04-16,,doctor,2002-05-17,2027-06-22,low,salary and everyday expenses,13000,no,no,,415,no
+CU-SS3PEDZXHK,2024-08-23,2027-09-04,private,Hanna Johansson,1958-07-13,,unemployed,2024-07-07,2024-08-23,low,savings,1000,no,no,,411,no
+CU-SS3PEDZXHK,2027-09-04,,private,Hanna Johansson,1958-07-13,,unemployed,2024-07-07,2027-09-04,low,savings,1000,no,no,,411,no
+CU-STG535RNNK,2023-09-23,2027-05-01,business,Zaxxemo Konsult AB,,2014-07-07,IT consulting,2023-07-02,2023-09-23,low,business operations,179000,no,no,,118,no
+CU-STG535RNNK,2027-05-01,,business,Zaxxemo Konsult AB,,2014-07-07,IT consulting,2023-07-02,2027-05-01,low,business operations,150000,no,no,,118,no
+CU-SVTK6YKEB2,2023-11-01,2027-06-08,private,Hans Sjöberg,1982-05-31,,self-employed abroad,2020-09-06,2023-11-01,low,salary and everyday expenses,2000,no,no,,182,no
+CU-SVTK6YKEB2,2027-06-08,,private,Hans Sjöberg,1982-05-31,,self-employed abroad,2020-09-06,2027-06-08,low,salary and everyday expenses,2000,no,no,,182,no
+CU-SVYSSPSIWF,2024-11-16,2027-11-21,private,Eva Persson,1963-02-01,,customer service agent,2018-11-19,2024-11-16,low,salary and everyday expenses,44000,no,no,,417,no
+CU-SVYSSPSIWF,2027-11-21,,private,Eva Persson,1963-02-01,,customer service agent,2018-11-19,2027-11-21,low,salary and everyday expenses,44000,no,no,,417,no
+CU-SW4LJXCVY3,2024-02-24,2026-04-09,private,Per Petrovic,1964-08-21,,bus driver,2005-07-06,2024-02-24,low,salary and everyday expenses,31000,no,no,,117,no
+CU-SW4LJXCVY3,2026-04-09,2027-06-22,private,Per Petrovic,1964-08-21,,bus driver,2005-07-06,2026-04-09,low,salary and everyday expenses,31000,no,yes,Municipal councillor (kommunfullmäktige),117,no
+CU-SW4LJXCVY3,2027-06-22,,private,Per Petrovic,1964-08-21,,bus driver,2005-07-06,2027-06-22,low,salary and everyday expenses,26000,no,yes,Municipal councillor (kommunfullmäktige),117,no
+CU-SXR73NUGEA,2024-07-02,2027-06-07,business,Quibobo Fastigheter AB,,1999-05-16,property management,2005-06-13,2024-07-02,medium,business operations,227000,no,no,,411,no
+CU-SXR73NUGEA,2027-06-07,,business,Quibobo Fastigheter AB,,1999-05-16,property management,2005-06-13,2027-06-07,medium,business operations,227000,no,no,,411,no
+CU-SZEMW3ZHIZ,2022-07-22,2025-07-25,private,Anders Persson,1977-12-19,,software developer,2001-03-12,2022-07-22,low,salary and everyday expenses,31000,yes,no,,112,no
+CU-SZEMW3ZHIZ,2025-07-25,2027-07-26,private,Anders Persson,1977-12-19,,software developer,2001-03-12,2025-07-25,medium,salary and everyday expenses,36000,yes,no,,112,no
+CU-SZEMW3ZHIZ,2027-07-26,,private,Anders Persson,1977-12-19,,software developer,2001-03-12,2027-07-26,medium,salary and everyday expenses,36000,yes,no,,112,no
+CU-T4FN6RG3U4,2023-07-06,2027-06-25,private,Liam Söderberg,1994-02-04,,engineer,2023-06-23,2023-07-06,low,salary and everyday expenses,25000,no,no,,352,no
+CU-T4FN6RG3U4,2027-06-25,,private,Liam Söderberg,1994-02-04,,engineer,2023-06-23,2027-06-25,low,salary and everyday expenses,25000,no,no,,352,no
+CU-T57PB6XZQH,2023-02-02,2026-01-12,private,Bengt Bergström,2003-05-24,,student,2019-03-26,2023-02-02,low,studies and everyday expenses,13000,no,,,211,no
+CU-T57PB6XZQH,2026-01-12,,private,Bengt Bergström,2003-05-24,,student,2019-03-26,2026-01-12,low,studies and everyday expenses,13000,no,no,,211,no
+CU-T6JLRKAEXP,2023-08-14,2027-04-10,business,Qyntafo Import AB,,2002-12-03,wholesale import,2012-12-11,2023-08-14,low,business operations,93000,no,no,,112,no
+CU-T6JLRKAEXP,2027-04-10,,business,Qyntafo Import AB,,2002-12-03,wholesale import,2012-12-11,2027-04-10,medium,business operations,93000,no,no,,112,no
+CU-TA5SHTUWHH,2023-08-24,2027-06-23,business,Zompafo VVS AB,,2009-07-23,plumbing,2012-08-02,2023-08-24,low,business operations,177000,no,no,,126,no
+CU-TA5SHTUWHH,2027-06-23,,business,Zompafo VVS AB,,2009-07-23,plumbing,2012-08-02,2027-06-23,low,business operations,177000,no,no,,126,no
+CU-TBE456DVFC,2023-11-24,2027-04-07,private,Klara Sjöberg,1987-05-27,,customer service agent,2010-01-17,2023-11-24,low,salary and everyday expenses,37000,no,no,,415,no
+CU-TBE456DVFC,2027-04-07,,private,Klara Sjöberg,1987-05-27,,customer service agent,2010-01-17,2027-04-07,low,salary and everyday expenses,37000,no,no,,415,no
+CU-TBJS7F2SJF,2025-10-30,,private,Björn Magnusson,1969-07-22,,,2025-10-30,2025-10-30,low,savings,1000,no,no,,114,no
+CU-TGQ5NYFDGC,2022-06-25,2025-07-10,private,Niklas Pettersson,1946-11-17,,pensioner,2005-01-01,2022-06-25,low,pension and everyday expenses,33000,no,no,,413,no
+CU-TGQ5NYFDGC,2025-07-10,,private,Niklas Pettersson,1946-11-17,,pensioner,2005-01-01,2025-07-10,low,pension and everyday expenses,28000,no,no,,413,no
+CU-TJHNYU7D22,2027-11-13,,private,Amanda Rahimi,1990-09-06,,unemployed,2027-11-13,2027-11-13,low,salary and everyday expenses,6000,no,no,,302,no
+CU-TLV4W3K33H,2024-05-05,2027-04-15,private,Magnus Forsberg,1940-06-28,,,2003-05-20,2024-05-05,low,savings,1000,no,no,,831,no
+CU-TLV4W3K33H,2027-04-15,,private,Magnus Forsberg,1940-06-28,,,2003-05-20,2027-04-15,low,savings,1000,no,no,,831,no
+CU-TM5HMC6OBQ,2023-08-05,2027-06-10,private,Lucas Nyström,2005-06-18,,student,2020-08-28,2023-08-05,low,studies and everyday expenses,6000,no,no,,136,no
+CU-TM5HMC6OBQ,2027-06-10,,private,Lucas Nyström,2005-06-18,,student,2020-08-28,2027-06-10,low,studies and everyday expenses,15000,no,no,,136,no
+CU-TRTAVWEC7V,2025-01-04,2028-01-13,private,Andreas Engström,1962-11-16,,self-employed abroad,2021-05-10,2025-01-04,low,savings,2000,no,no,,120,no
+CU-TRTAVWEC7V,2028-01-13,,private,Andreas Engström,1962-11-16,,self-employed abroad,2021-05-10,2028-01-13,low,savings,2000,no,no,,120,no
+CU-TUADZ6RFL4,2025-03-16,2028-03-16,private,Minh Lundgren,1953-10-06,,,2024-01-05,2025-03-16,low,occasional payments,1000,no,no,,211,no
+CU-TUADZ6RFL4,2028-03-16,,private,Minh Lundgren,1953-10-06,,,2024-01-05,2028-03-16,low,occasional payments,1000,no,no,,211,no
+CU-TUHXCE3E3R,2022-08-29,2025-08-19,private,Ali Lundqvist,1989-04-16,,sales assistant,2020-10-15,2022-08-29,low,salary and everyday expenses,37000,no,no,,126,no
+CU-TUHXCE3E3R,2025-08-19,,private,Ali Lundqvist,1989-04-16,,sales assistant,2020-10-15,2025-08-19,low,salary and everyday expenses,37000,no,no,,126,no
+CU-TVCTTEFZPH,2027-04-26,,private,Isak Nowak,1958-07-16,,police officer,2027-04-26,2027-04-26,low,salary and everyday expenses,10000,no,no,,136,no
+CU-TVUXLNMIYD,2023-11-15,2027-05-10,private,Fatima Hassan,1944-09-17,,,1992-04-04,2023-11-15,low,salary and everyday expenses,1000,no,no,,117,no
+CU-TVUXLNMIYD,2027-05-10,,private,Fatima Hassan,1944-09-17,,,1992-04-04,2027-05-10,medium,salary and everyday expenses,1000,no,no,,117,no
+CU-TW4PIAID7Q,2024-09-17,2027-09-27,private,Lucas Claesson,1975-12-28,,engineer,2021-09-28,2024-09-17,low,salary and everyday expenses,47000,no,no,,136,no
+CU-TW4PIAID7Q,2027-09-27,,private,Lucas Claesson,1975-12-28,,engineer,2021-09-28,2027-09-27,low,salary and everyday expenses,47000,no,no,,136,no
+CU-U4HTHUMOZT,2024-08-20,2027-08-25,private,Emma Lindström,1934-06-27,,pensioner,2023-04-25,2024-08-20,low,pension and everyday expenses,16000,no,no,,252,no
+CU-U4HTHUMOZT,2027-08-25,,private,Emma Lindström,1934-06-27,,pensioner,2023-04-25,2027-08-25,low,pension and everyday expenses,29000,no,no,,252,no
+CU-U4LWGPKNLC,2024-12-21,2027-12-21,private,Sara Fredriksson,1973-05-28,,on parental leave,2004-04-28,2024-12-21,low,salary and everyday expenses,1000,no,no,,852,no
+CU-U4LWGPKNLC,2027-12-21,,private,Sara Fredriksson,1973-05-28,,on parental leave,2004-04-28,2027-12-21,low,salary and everyday expenses,1000,no,no,,852,no
+CU-UEN5QB7DBI,2022-08-24,2025-09-11,private,Sofia Jansson,1951-10-29,,pensioner,2020-11-04,2022-08-24,low,pension and everyday expenses,21000,no,no,,113,no
+CU-UEN5QB7DBI,2025-09-11,,private,Sofia Jansson,1951-10-29,,pensioner,2020-11-04,2025-09-11,low,pension and everyday expenses,21000,no,no,,113,no
+CU-UGOD5ZZSFN,2025-03-27,2028-03-24,business,Xibbafo VVS AB,,2010-11-14,plumbing,2025-01-05,2025-03-27,low,business operations,235000,no,no,,214,no
+CU-UGOD5ZZSFN,2028-03-24,,business,Xibbafo VVS AB,,2010-11-14,plumbing,2025-01-05,2028-03-24,low,business operations,256000,no,no,,214,no
+CU-UI66YUIQXL,2023-08-05,2027-04-08,private,Anders Berglund,1977-12-09,,software developer,2011-07-12,2023-08-05,low,salary and everyday expenses,33000,no,no,,753,no
+CU-UI66YUIQXL,2027-04-08,,private,Anders Berglund,1977-12-09,,software developer,2011-07-12,2027-04-08,low,salary and everyday expenses,33000,no,no,,753,no
+CU-UKDQNBYNJK,2023-11-28,2027-04-12,private,Ingrid Jonsson,1935-01-22,,pensioner,2006-05-03,2023-11-28,low,pension and everyday expenses,4000,yes,no,,431,no
+CU-UKDQNBYNJK,2027-04-12,,private,Ingrid Jonsson,1935-01-22,,pensioner,2006-05-03,2027-04-12,low,pension and everyday expenses,12000,yes,no,,431,no
+CU-UKLUQOUXHQ,2023-03-30,2027-04-09,private,Hanna Popescu,1949-01-07,,pensioner,2003-07-17,2023-03-30,low,pension and everyday expenses,10000,no,no,,182,no
+CU-UKLUQOUXHQ,2027-04-09,,private,Hanna Popescu,1949-01-07,,pensioner,2003-07-17,2027-04-09,low,pension and everyday expenses,10000,no,no,,182,no
+CU-UKOUT3RUDO,2024-08-24,2027-08-19,private,Mikael Nyström,1968-08-25,,researcher,2023-03-06,2024-08-24,low,salary and everyday expenses,44000,no,,,411,no
+CU-UKOUT3RUDO,2027-08-19,,private,Mikael Nyström,1968-08-25,,researcher,2023-03-06,2027-08-19,low,salary and everyday expenses,44000,no,no,,411,no
+CU-ULBA5XOJ6Q,2022-11-22,2025-11-11,private,Olof Ali,1934-09-16,,pensioner,1995-04-06,2022-11-22,low,pension and everyday expenses,36000,no,no,,129,no
+CU-ULBA5XOJ6Q,2025-11-11,2027-11-28,private,Olof Ali,1934-09-16,,pensioner,1995-04-06,2025-11-11,medium,pension and everyday expenses,39000,no,no,,129,no
+CU-ULBA5XOJ6Q,2027-11-28,,private,Olof Ali,1934-09-16,,pensioner,1995-04-06,2027-11-28,medium,pension and everyday expenses,25000,no,no,,129,no
+CU-ULY5UGBXRS,2023-06-15,2027-05-22,private,Hanna Isaksson,1998-03-22,,project manager,2014-08-18,2023-06-15,low,salary and everyday expenses,21000,no,no,,972,no
+CU-ULY5UGBXRS,2027-05-22,,private,Hanna Isaksson,1998-03-22,,project manager,2014-08-18,2027-05-22,low,salary and everyday expenses,28000,no,no,,972,no
+CU-UM3TJWPKMV,2024-04-05,2027-04-12,private,Noor Popescu,1964-04-16,,bus driver,2006-05-26,2024-04-05,low,salary and everyday expenses,29000,no,no,,421,yes
+CU-UM3TJWPKMV,2027-04-12,,private,Noor Popescu,1964-04-16,,bus driver,2006-05-26,2027-04-12,low,salary and everyday expenses,29000,no,no,,421,yes
+CU-UQUKPRNETB,2022-08-02,2025-08-20,private,Noah Bergström,1986-12-06,,self-employed abroad,2005-07-16,2022-08-02,low,salary and everyday expenses,4000,no,no,,114,no
+CU-UQUKPRNETB,2025-08-20,,private,Noah Bergström,1986-12-06,,self-employed abroad,2005-07-16,2025-08-20,low,salary and everyday expenses,7000,no,no,,114,no
+CU-UUZXOAWBZG,2024-12-01,2027-12-01,private,Erik Sandberg,1999-10-24,,carpenter,2020-08-26,2024-12-01,low,salary and everyday expenses,20000,no,no,,602,no
+CU-UUZXOAWBZG,2027-12-01,,private,Erik Sandberg,1999-10-24,,carpenter,2020-08-26,2027-12-01,low,salary and everyday expenses,39000,no,no,,602,no
+CU-UWXLLJTYUP,2022-12-18,2026-01-01,private,Ebba Wikström,1997-12-16,,consultant,2018-08-16,2022-12-18,low,salary and everyday expenses,33000,no,no,,175,no
+CU-UWXLLJTYUP,2026-01-01,,private,Ebba Wikström,1997-12-16,,consultant,2018-08-16,2026-01-01,low,salary and everyday expenses,33000,no,no,,175,no
+CU-V25MWBZP6P,2022-06-23,2025-06-06,private,Hugo Isaksson,1983-06-03,,engineer,2008-07-09,2022-06-23,low,salary and everyday expenses,11000,yes,no,,553,no
+CU-V25MWBZP6P,2025-06-06,,private,Hugo Isaksson,1983-06-03,,engineer,2008-07-09,2025-06-06,low,salary and everyday expenses,27000,yes,no,,553,no
+CU-V333FXQ76E,2024-02-16,2027-05-20,business,Zelkinka Design AB,,2014-03-15,graphic design,2015-06-13,2024-02-16,low,business operations,612000,no,no,,252,no
+CU-V333FXQ76E,2027-05-20,,business,Zelkinka Design AB,,2014-03-15,graphic design,2015-06-13,2027-05-20,low,business operations,593000,no,no,,252,no
+CU-V474AP2572,2025-05-19,,private,Aino Nowak,1977-04-23,,consultant,2025-05-19,2025-05-19,low,salary and everyday expenses,9000,no,no,,169,no
+CU-V7Z2BL4DXD,2022-06-03,2025-06-03,private,Hassan Abdi,1983-07-18,,warehouse worker,2016-03-13,2022-06-03,low,salary and everyday expenses,15000,no,no,,602,no
+CU-V7Z2BL4DXD,2025-06-03,,private,Hassan Abdi,1983-07-18,,warehouse worker,2016-03-13,2025-06-03,low,salary and everyday expenses,29000,no,no,,602,no
+CU-VBEM4NVYMN,2024-11-30,2027-12-10,private,Mohammed Lind,1967-05-18,,chef,1992-04-20,2024-11-30,low,salary and everyday expenses,56000,no,no,,116,no
+CU-VBEM4NVYMN,2027-12-10,,private,Mohammed Lind,1967-05-18,,chef,1992-04-20,2027-12-10,low,salary and everyday expenses,56000,no,no,,116,no
+CU-VBSWJVSY3C,2024-10-19,2027-06-24,business,Quibinka Bygg AB,,2019-04-12,construction,2022-03-22,2024-10-19,medium,business operations,416000,no,no,,211,no
+CU-VBSWJVSY3C,2027-06-24,,business,Quibinka Bygg AB,,2019-04-12,construction,2022-03-22,2027-06-24,medium,business operations,416000,no,no,,211,no
+CU-VETUX3WVMA,2023-04-21,2027-04-24,private,Omar Johansson,1968-03-01,,sole trader: photographer,2012-02-03,2023-04-21,low,business operations (sole trader) and private expenses,59000,no,no,,112,no
+CU-VETUX3WVMA,2027-04-24,,private,Omar Johansson,1968-03-01,,sole trader: photographer,2012-02-03,2027-04-24,low,business operations (sole trader) and private expenses,67000,no,no,,112,no
+CU-VFJ3GS33XK,2023-01-14,2026-01-21,private,Tobias Ahmed,1982-04-18,,electrician,1999-05-15,2023-01-14,low,salary and everyday expenses,12000,yes,no,,175,no
+CU-VFJ3GS33XK,2026-01-21,,private,Tobias Ahmed,1982-04-18,,electrician,1999-05-15,2026-01-21,low,salary and everyday expenses,28000,yes,no,,175,no
+CU-VFWAL3JEKY,2028-01-09,,private,Tobias Gunnarsson,1959-11-10,,on parental leave,2028-01-09,2028-01-09,medium,salary and everyday expenses,1000,no,,,112,no
+CU-VNWBELOSTL,2024-12-08,2027-12-19,private,Leo Lundin,1978-08-25,,engineer,2021-08-22,2024-12-08,low,salary and everyday expenses,12000,no,no,,421,no
+CU-VNWBELOSTL,2027-12-19,,private,Leo Lundin,1978-08-25,,engineer,2021-08-22,2027-12-19,low,salary and everyday expenses,12000,no,no,,421,no
+CU-VQ763DCJI5,2024-09-05,2027-09-10,private,Maja Karimi,1939-05-14,,pensioner,1999-04-05,2024-09-05,low,pension and everyday expenses,6000,yes,no,,182,no
+CU-VQ763DCJI5,2027-09-10,,private,Maja Karimi,1939-05-14,,pensioner,1999-04-05,2027-09-10,low,pension and everyday expenses,6000,yes,no,,182,no
+CU-VZYQTMQRLB,2023-07-16,2025-07-08,private,Alva Engström,1975-10-13,,consultant,2003-11-28,2023-07-16,medium,salary and everyday expenses,33000,no,no,,431,no
+CU-VZYQTMQRLB,2025-07-08,2027-07-19,private,Alva Engström,1975-10-13,,consultant,2003-11-28,2025-07-08,medium,salary and everyday expenses,30000,no,no,,431,no
+CU-VZYQTMQRLB,2027-07-19,,private,Alva Engström,1975-10-13,,consultant,2003-11-28,2027-07-19,medium,salary and everyday expenses,35000,no,no,,431,no
+CU-W4QKOO6VEE,2023-11-10,2027-05-06,private,Karl Svensson,1992-05-11,,sales assistant,2008-09-17,2023-11-10,low,salary and everyday expenses,27000,no,no,,129,no
+CU-W4QKOO6VEE,2027-05-06,,private,Karl Svensson,1992-05-11,,sales assistant,2008-09-17,2027-05-06,low,salary and everyday expenses,32000,no,no,,129,no
+CU-W5Y7OVY3DX,2024-01-25,2027-05-18,private,Karin Hassan,1990-10-15,,economist,2005-05-30,2024-01-25,low,salary and everyday expenses,25000,no,no,,413,no
+CU-W5Y7OVY3DX,2027-05-18,,private,Karin Hassan,1990-10-15,,economist,2005-05-30,2027-05-18,low,salary and everyday expenses,25000,no,no,,413,no
+CU-W7OTMVWGWA,2024-02-20,2027-05-05,private,Ingrid Rahimi,1944-03-19,,on parental leave,2012-05-03,2024-02-20,low,salary and everyday expenses,1000,no,no,,191,no
+CU-W7OTMVWGWA,2027-05-05,,private,Ingrid Rahimi,1944-03-19,,on parental leave,2012-05-03,2027-05-05,low,salary and everyday expenses,1000,no,no,,191,no
+CU-WBD7GXHXLE,2024-07-23,2027-07-03,business,Xuntilo Städ AB,,2009-12-09,cleaning services,2011-10-10,2024-07-23,low,business operations,478000,no,no,,302,no
+CU-WBD7GXHXLE,2027-07-03,,business,Xuntilo Städ AB,,2009-12-09,cleaning services,2011-10-10,2027-07-03,low,business operations,478000,no,no,,302,no
+CU-WFLQU22EFP,2024-07-22,2027-07-02,private,Hugo Lindgren,2007-02-01,,student,2024-06-28,2024-07-22,low,studies and everyday expenses,12000,no,no,,169,no
+CU-WFLQU22EFP,2027-07-02,,private,Hugo Lindgren,2007-02-01,,student,2024-06-28,2027-07-02,low,studies and everyday expenses,12000,no,no,,169,no
+CU-WGUZJZYSNW,2022-08-16,2025-07-25,business,Qartemo Import AB,,2014-12-20,wholesale import,2016-05-25,2022-08-16,low,business operations,386000,no,no,,129,no
+CU-WGUZJZYSNW,2025-07-25,,business,Qartemo Import AB,,2014-12-20,wholesale import,2016-05-25,2025-07-25,low,business operations,261000,no,no,,129,no
+CU-WJKDCRCPQG,2024-12-07,2027-04-11,private,Gustav Yilmaz,1964-09-28,,sole trader: taxi,1993-02-08,2024-12-07,medium,business operations (sole trader) and private expenses,21000,yes,,,802,no
+CU-WJKDCRCPQG,2027-04-11,,private,Gustav Yilmaz,1964-09-28,,sole trader: taxi,1993-02-08,2027-04-11,medium,business operations (sole trader) and private expenses,33000,yes,no,,802,no
+CU-WLWQ5WFUR4,2024-07-16,2027-07-26,private,Gustav Hansson,2003-03-16,,student,2023-08-25,2024-07-16,low,studies and everyday expenses,10000,no,no,,431,no
+CU-WLWQ5WFUR4,2027-07-26,,private,Gustav Hansson,2003-03-16,,student,2023-08-25,2027-07-26,low,studies and everyday expenses,9000,no,no,,431,no
+CU-WNYOYUASSV,2025-03-13,2028-03-08,private,Therese Magnusson,1967-04-08,,chef,2007-03-05,2025-03-13,low,salary and everyday expenses,28000,no,no,,123,no
+CU-WNYOYUASSV,2028-03-08,,private,Therese Magnusson,1967-04-08,,chef,2007-03-05,2028-03-08,medium,salary and everyday expenses,17000,no,no,,123,no
+CU-WPV5XLUQXE,2023-12-24,2027-05-15,private,Maja Popescu,1963-07-19,,engineer,1992-12-02,2023-12-24,low,salary and everyday expenses,13000,no,no,,163,no
+CU-WPV5XLUQXE,2027-05-15,,private,Maja Popescu,1963-07-19,,engineer,1992-12-02,2027-05-15,low,salary and everyday expenses,35000,no,no,,163,no
+CU-WRUBD5FH5F,2024-02-06,2027-06-15,private,Matilda Hansson,1964-12-18,,civil servant,1993-05-14,2024-02-06,low,salary and everyday expenses,24000,no,no,,431,no
+CU-WRUBD5FH5F,2027-06-15,,private,Matilda Hansson,1964-12-18,,civil servant,1993-05-14,2027-06-15,low,salary and everyday expenses,24000,no,no,,431,no
+CU-WSWLKHI4JM,2023-03-05,2026-03-08,private,Klara Nguyen,1982-06-27,,teacher,2012-12-09,2023-03-05,low,salary and everyday expenses,36000,no,no,,112,yes
+CU-WSWLKHI4JM,2026-03-08,,private,Klara Nguyen,1982-06-27,,teacher,2012-12-09,2026-03-08,low,salary and everyday expenses,31000,no,no,,112,yes
+CU-WURXNTSAOL,2023-12-05,2027-05-24,private,Nora Hussein,1960-09-23,,,1996-10-23,2023-12-05,low,occasional payments,1000,no,no,,169,no
+CU-WURXNTSAOL,2027-05-24,,private,Nora Hussein,1960-09-23,,,1996-10-23,2027-05-24,medium,occasional payments,1000,no,no,,169,no
+CU-WVJ32TA7IP,2024-10-07,2027-10-21,private,Thomas Gustafsson,1947-10-10,,pensioner,2012-04-09,2024-10-07,low,pension and everyday expenses,28000,no,no,,129,no
+CU-WVJ32TA7IP,2027-10-21,,private,Thomas Gustafsson,1947-10-10,,pensioner,2012-04-09,2027-10-21,low,pension and everyday expenses,25000,no,no,,129,no
+CU-WWV3MWD2MD,2025-03-23,2028-03-26,private,Mohammed Virtanen,2006-09-27,,student,2022-12-04,2025-03-23,low,studies and everyday expenses,14000,no,no,,753,no
+CU-WWV3MWD2MD,2028-03-26,,private,Mohammed Virtanen,2006-09-27,,student,2022-12-04,2028-03-26,low,studies and everyday expenses,14000,no,no,,753,no
+CU-WZOVRLQOTY,2024-02-14,2027-04-28,private,Anna Holmberg,2002-05-19,,student,2022-07-22,2024-02-14,low,studies and everyday expenses,17000,no,no,,415,no
+CU-WZOVRLQOTY,2027-04-28,,private,Anna Holmberg,2002-05-19,,student,2022-07-22,2027-04-28,low,studies and everyday expenses,12000,no,no,,415,no
+CU-XBTXWC4RAD,2022-05-29,2025-06-09,private,Mattias Claesson,2004-02-15,,student,2022-03-10,2022-05-29,low,studies and everyday expenses,15000,no,no,,802,no
+CU-XBTXWC4RAD,2025-06-09,,private,Mattias Claesson,2004-02-15,,student,2022-03-10,2025-06-09,low,studies and everyday expenses,11000,no,no,,802,no
+CU-XCVNOMZV2J,2023-05-08,2027-05-13,private,Isak Karimi,1978-10-30,,mechanic,2017-04-02,2023-05-08,low,salary and everyday expenses,15000,no,no,,211,no
+CU-XCVNOMZV2J,2027-05-13,,private,Isak Karimi,1978-10-30,,mechanic,2017-04-02,2027-05-13,low,salary and everyday expenses,15000,no,no,,211,no
+CU-XDXQG7NWH4,2022-06-27,2025-06-10,private,Rasmus Nilsson,1994-10-22,,doctor,2017-05-02,2022-06-27,low,salary and everyday expenses,37000,no,no,,753,no
+CU-XDXQG7NWH4,2025-06-10,,private,Rasmus Nilsson,1994-10-22,,doctor,2017-05-02,2025-06-10,low,salary and everyday expenses,37000,no,no,,753,no
+CU-XHYOXGW7V7,2022-12-28,2025-12-29,private,Patrik Nyström,2001-06-18,,unemployed,2018-12-28,2022-12-28,low,savings,1000,no,no,,791,no
+CU-XHYOXGW7V7,2025-12-29,,private,Patrik Nyström,2001-06-18,,unemployed,2018-12-28,2025-12-29,low,savings,1000,no,no,,791,no
+CU-XIN3X7EWIX,2024-08-21,2027-07-31,private,Mattias Larsson,1968-04-12,,carpenter,2020-12-03,2024-08-21,low,salary and everyday expenses,10000,no,no,,852,no
+CU-XIN3X7EWIX,2027-07-31,,private,Mattias Larsson,1968-04-12,,carpenter,2020-12-03,2027-07-31,low,salary and everyday expenses,10000,no,no,,852,no
+CU-XIY7OR2MVE,2025-02-12,2028-02-27,private,Sven Eriksson,1990-03-20,,on parental leave,2006-12-08,2025-02-12,low,savings,9000,yes,no,,217,no
+CU-XIY7OR2MVE,2028-02-27,,private,Sven Eriksson,1990-03-20,,on parental leave,2006-12-08,2028-02-27,low,savings,9000,yes,no,,217,no
+CU-XJI7E3WNUJ,2023-02-18,2026-02-10,private,Magnus Fransson,1987-09-01,,sole trader: photographer,2009-08-12,2023-02-18,low,business operations (sole trader) and private expenses,31000,no,no,,182,no
+CU-XJI7E3WNUJ,2026-02-10,2028-02-29,private,Magnus Fransson,1987-09-01,,sole trader: photographer,2009-08-12,2026-02-10,medium,business operations (sole trader) and private expenses,31000,no,no,,182,no
+CU-XJI7E3WNUJ,2028-02-29,,private,Magnus Fransson,1987-09-01,,sole trader: photographer,2009-08-12,2028-02-29,medium,business operations (sole trader) and private expenses,35000,no,no,,182,no
+CU-XKIH4YD4PZ,2023-09-09,2027-06-12,business,Zompinka Transport AB,,2014-05-20,haulage,2015-08-25,2023-09-09,low,business operations,142000,no,no,,903,no
+CU-XKIH4YD4PZ,2027-06-12,,business,Zompinka Transport AB,,2014-05-20,haulage,2015-08-25,2027-06-12,low,business operations,142000,no,no,,903,no
+CU-XKWAGTPDIM,2023-02-04,2026-02-11,private,Erik Sjöberg,2005-12-25,,police officer,2021-12-29,2023-02-04,low,occasional payments,1000,no,no,,118,no
+CU-XKWAGTPDIM,2026-02-11,,private,Erik Sjöberg,2005-12-25,,police officer,2021-12-29,2026-02-11,low,occasional payments,1000,no,no,,118,no
+CU-XLIC35RUA6,2024-06-11,2027-05-06,private,Karl Sandberg,1934-09-08,,pensioner,2003-05-01,2024-06-11,medium,pension and everyday expenses,10000,no,no,,415,no
+CU-XLIC35RUA6,2027-05-06,,private,Karl Sandberg,1934-09-08,,pensioner,2003-05-01,2027-05-06,medium,pension and everyday expenses,14000,no,no,,415,no
+CU-XMQA4QBD6H,2022-11-25,2025-11-12,private,Tobias Andersson,1979-10-23,,mechanic,2020-10-14,2022-11-25,low,salary and everyday expenses,29000,no,no,,117,no
+CU-XMQA4QBD6H,2025-11-12,,private,Tobias Andersson,1979-10-23,,mechanic,2020-10-14,2025-11-12,low,salary and everyday expenses,52000,no,no,,117,no
+CU-XNUTTWZB2C,2025-02-15,2027-04-20,business,Xibbafo Bilverkstad AB,,2022-01-05,car repair,2024-05-15,2025-02-15,medium,business operations,62000,no,no,,175,no
+CU-XNUTTWZB2C,2027-04-20,,business,Xibbafo Bilverkstad AB,,2022-01-05,car repair,2024-05-15,2027-04-20,medium,business operations,92000,no,no,,175,no
+CU-XRFM4CE6VM,2028-02-03,,private,Lars Bengtsson,2005-09-30,,student,2028-02-03,2028-02-03,low,studies and everyday expenses,13000,no,no,,502,no
+CU-XUVKR5ROF2,2024-02-20,2027-05-17,private,Agnieszka Ahmed,1991-06-17,,lawyer,2015-03-12,2024-02-20,low,salary and everyday expenses,18000,no,no,,582,no
+CU-XUVKR5ROF2,2027-05-17,,private,Agnieszka Ahmed,1991-06-17,,lawyer,2015-03-12,2027-05-17,low,salary and everyday expenses,25000,no,no,,582,no
+CU-XVMMHAIV6A,2024-03-24,2027-04-10,private,Erik Svensson,1984-05-18,,on parental leave,2018-11-02,2024-03-24,low,salary and everyday expenses,1000,no,no,,791,no
+CU-XVMMHAIV6A,2027-04-10,,private,Erik Svensson,1984-05-18,,on parental leave,2018-11-02,2027-04-10,low,salary and everyday expenses,1000,no,no,,791,no
+CU-XWF6MPMOW5,2022-06-15,2025-06-01,private,Minh Nyberg,1994-06-26,,engineer,2010-03-26,2022-06-15,low,salary and everyday expenses,51000,no,no,,417,no
+CU-XWF6MPMOW5,2025-06-01,,private,Minh Nyberg,1994-06-26,,engineer,2010-03-26,2025-06-01,low,salary and everyday expenses,51000,no,no,,417,no
+CU-Y4LFFMKTUK,2026-01-28,2028-01-29,private,Ahmed Gunnarsson,1981-08-07,,cleaner,2026-01-28,2026-01-28,medium,salary and everyday expenses,41000,no,no,,602,no
+CU-Y4LFFMKTUK,2028-01-29,,private,Ahmed Gunnarsson,1981-08-07,,cleaner,2026-01-28,2028-01-29,medium,salary and everyday expenses,41000,no,no,,602,no
+CU-Y63JUW7VP3,2024-07-17,2027-06-30,business,Zelkilo Transport AB,,1999-08-21,event services,2014-08-01,2024-07-17,low,business operations,163000,no,no,,421,no
+CU-Y63JUW7VP3,2027-06-30,,business,Zelkilo Transport AB,,1999-08-21,event services,2014-08-01,2027-06-30,low,business operations,163000,no,no,,421,no
+CU-Y7BY3PFOJD,2022-07-18,2025-07-12,private,Aisha Fredriksson,1951-12-17,,pensioner,2011-06-03,2022-07-18,low,pension and everyday expenses,27000,yes,no,,163,no
+CU-Y7BY3PFOJD,2025-07-12,,private,Aisha Fredriksson,1951-12-17,,pensioner,2011-06-03,2025-07-12,low,pension and everyday expenses,22000,yes,no,,163,no
+CU-Y7N27HAKIU,2022-08-31,2025-08-17,private,Peter Karlsson,1973-02-22,,project manager,1991-09-11,2022-08-31,low,salary and everyday expenses,26000,no,no,,431,no
+CU-Y7N27HAKIU,2025-08-17,,private,Peter Karlsson,1973-02-22,,project manager,1991-09-11,2025-08-17,low,salary and everyday expenses,26000,no,no,,431,no
+CU-YAPZ654JOE,2024-05-16,2027-06-04,private,William Engström,1978-12-16,,sales assistant,2021-05-27,2024-05-16,low,salary and everyday expenses,41000,no,no,,118,no
+CU-YAPZ654JOE,2027-06-04,,private,William Engström,1978-12-16,,sales assistant,2021-05-27,2027-06-04,low,salary and everyday expenses,39000,no,no,,118,no
+CU-YB5A5QHGQA,2023-09-03,2027-04-06,private,Lars Kaya,1936-11-27,,pensioner,2001-07-08,2023-09-03,low,pension and everyday expenses,13000,yes,no,,417,no
+CU-YB5A5QHGQA,2027-04-06,,private,Lars Kaya,1936-11-27,,pensioner,2001-07-08,2027-04-06,low,pension and everyday expenses,13000,yes,no,,417,no
+CU-YCSCSUQUXC,2023-07-30,2027-06-07,private,Omar Larsson,1984-09-18,,civil servant,2005-03-16,2023-07-30,low,salary and everyday expenses,10000,no,no,,191,no
+CU-YCSCSUQUXC,2027-06-07,,private,Omar Larsson,1984-09-18,,civil servant,2005-03-16,2027-06-07,low,salary and everyday expenses,19000,no,no,,191,no
+CU-YEYQUA4WCY,2023-03-09,2026-02-28,business,Wobbinka Redovisning AB,,2012-06-22,accounting,2013-07-07,2023-03-09,low,business operations,57000,no,no,,214,no
+CU-YEYQUA4WCY,2026-02-28,,business,Wobbinka Redovisning AB,,2012-06-22,accounting,2013-07-07,2026-02-28,low,business operations,57000,no,no,,214,no
+CU-YFG3L5NHJD,2023-10-01,2027-05-11,private,Mariam Holmberg,1966-01-26,,mechanic,2015-05-17,2023-10-01,low,salary and everyday expenses,19000,no,no,,117,no
+CU-YFG3L5NHJD,2027-05-11,,private,Mariam Holmberg,1966-01-26,,mechanic,2015-05-17,2027-05-11,low,salary and everyday expenses,19000,no,no,,117,no
+CU-YHAMPGPTML,2025-02-17,2028-02-10,business,Zompora Redovisning AB,,2024-02-06,accounting,2024-12-30,2025-02-17,low,business operations,185000,no,no,,163,no
+CU-YHAMPGPTML,2028-02-10,,business,Zompora Redovisning AB,,2024-02-06,accounting,2024-12-30,2028-02-10,low,business operations,185000,no,no,,163,no
+CU-YHXBMOBIM3,2024-04-03,2026-03-22,private,Julia Lindberg,1988-07-15,,sales assistant,2016-06-25,2024-04-03,medium,salary and everyday expenses,28000,no,no,,112,no
+CU-YHXBMOBIM3,2026-03-22,,private,Julia Lindberg,1988-07-15,,sales assistant,2016-06-25,2026-03-22,low,salary and everyday expenses,33000,no,no,,112,no
+CU-YJO3K4O2P2,2023-11-08,2027-04-18,private,Lars Popescu,1940-10-17,,,2014-02-13,2023-11-08,low,salary and everyday expenses,3000,no,no,,175,no
+CU-YJO3K4O2P2,2027-04-18,,private,Lars Popescu,1940-10-17,,,2014-02-13,2027-04-18,low,salary and everyday expenses,3000,no,no,,175,no
+CU-YK2DC5FY54,2024-11-08,2027-11-19,private,Peter Lindqvist,2006-04-26,,student,2024-11-02,2024-11-08,low,studies and everyday expenses,16000,no,no,,129,no
+CU-YK2DC5FY54,2027-11-19,,private,Peter Lindqvist,2006-04-26,,student,2024-11-02,2027-11-19,low,studies and everyday expenses,13000,no,no,,129,no
+CU-YPGZMNIXXF,2022-09-26,2025-09-15,private,Mattias Wikström,1953-04-19,,pensioner,2007-05-09,2022-09-26,low,pension and everyday expenses,5000,no,no,,116,no
+CU-YPGZMNIXXF,2025-09-15,,private,Mattias Wikström,1953-04-19,,pensioner,2007-05-09,2025-09-15,low,pension and everyday expenses,5000,no,no,,116,no
+CU-YPTMKOBHEU,2024-08-15,2027-08-13,private,Aino Jansson,2002-01-11,,student,2022-02-04,2024-08-15,low,studies and everyday expenses,14000,no,no,,972,no
+CU-YPTMKOBHEU,2027-08-13,,private,Aino Jansson,2002-01-11,,student,2022-02-04,2027-08-13,low,studies and everyday expenses,15000,no,no,,972,no
+CU-YSHKVTDHTZ,2024-11-07,2027-11-24,private,Gustav Svensson,2007-07-18,,student,2022-07-30,2024-11-07,low,studies and everyday expenses,11000,no,no,,126,no
+CU-YSHKVTDHTZ,2027-11-24,,private,Gustav Svensson,2007-07-18,,student,2022-07-30,2027-11-24,low,studies and everyday expenses,11000,no,no,,126,no
+CU-YUL6NN7V2F,2024-06-25,2027-07-05,private,Wilma Gunnarsson,1985-10-02,,accountant,2019-05-24,2024-06-25,low,salary and everyday expenses,16000,no,no,,136,no
+CU-YUL6NN7V2F,2027-07-05,,private,Wilma Gunnarsson,1985-10-02,,warehouse worker,2019-05-24,2027-07-05,low,salary and everyday expenses,39000,no,no,,136,no
+CU-YX54I4YURX,2024-06-05,2027-05-26,private,Julia Henriksson,2001-07-25,,student,2017-04-13,2024-06-05,low,studies and everyday expenses,12000,no,no,,582,no
+CU-YX54I4YURX,2027-05-26,,private,Julia Henriksson,2001-07-25,,student,2017-04-13,2027-05-26,low,studies and everyday expenses,11000,no,no,,582,no
+CU-YY6AZYVKGD,2024-09-30,2027-10-14,private,Tomasz Andersson,1971-11-06,,sole trader: photographer,2024-05-29,2024-09-30,low,business operations (sole trader) and private expenses,32000,no,no,,120,no
+CU-YY6AZYVKGD,2027-10-14,,private,Tomasz Andersson,1971-11-06,,sole trader: photographer,2024-05-29,2027-10-14,low,business operations (sole trader) and private expenses,33000,no,no,,120,no
+CU-YZ6HSFNSPZ,2022-06-19,2025-06-12,private,Wilma Sjöberg,1981-11-23,,cleaner,2006-03-05,2022-06-19,low,salary and everyday expenses,11000,no,no,,113,no
+CU-YZ6HSFNSPZ,2025-06-12,,private,Wilma Sjöberg,1981-11-23,,cleaner,2006-03-05,2025-06-12,low,salary and everyday expenses,32000,no,no,,113,no
+CU-YZCZHC2JP2,2024-07-22,2027-07-17,private,Yusuf Forsberg,1957-07-16,,pensioner,2013-07-24,2024-07-22,low,pension and everyday expenses,24000,no,no,,117,no
+CU-YZCZHC2JP2,2027-07-17,,private,Yusuf Forsberg,1957-07-16,,pensioner,2013-07-24,2027-07-17,low,pension and everyday expenses,30000,no,no,,117,no
+CU-YZVI3P5ZIM,2022-12-03,2025-12-10,private,Lucas Samuelsson,1979-05-05,,carpenter,1995-11-10,2022-12-03,low,salary and everyday expenses,13000,no,no,,117,no
+CU-YZVI3P5ZIM,2025-12-10,,private,Lucas Samuelsson,1979-05-05,,carpenter,1995-11-10,2025-12-10,low,salary and everyday expenses,12000,no,no,,117,no
+CU-Z4BAQQNKLD,2023-04-26,2026-04-07,private,Albin Danielsson,1992-06-27,,self-employed abroad,2010-10-12,2023-04-26,low,savings,1000,yes,no,,182,no
+CU-Z4BAQQNKLD,2026-04-07,,private,Albin Danielsson,1992-06-27,,self-employed abroad,2010-10-12,2026-04-07,low,savings,1000,yes,no,,182,no
+CU-Z4Q426ETUH,2024-11-10,2027-10-22,private,Margareta Forsberg,1944-07-06,,pensioner,2022-05-07,2024-11-10,low,pension and everyday expenses,29000,no,no,,141,no
+CU-Z4Q426ETUH,2027-10-22,,private,Margareta Forsberg,1944-07-06,,pensioner,2022-05-07,2027-10-22,low,pension and everyday expenses,29000,no,no,,141,no
+CU-Z7BT6TJQYQ,2025-01-24,2028-02-10,private,Maja Nyberg,2004-02-07,,student,2022-11-15,2025-01-24,low,studies and everyday expenses,11000,no,no,,123,no
+CU-Z7BT6TJQYQ,2028-02-10,,private,Maja Nyberg,2004-02-07,,student,2022-11-15,2028-02-10,low,studies and everyday expenses,11000,no,no,,123,no
+CU-ZB7TUH4Y2P,2024-05-05,2027-05-07,business,Wyrkemo El AB,,2016-03-27,garden services,2023-12-08,2024-05-05,medium,business operations,47000,no,no,,182,no
+CU-ZB7TUH4Y2P,2027-05-07,,business,Wyrkemo El AB,,2016-03-27,garden services,2023-12-08,2027-05-07,medium,business operations,47000,no,no,,182,no
+CU-ZCWNXTPPLF,2024-12-27,2027-12-06,private,Bengt Ahmed,2005-02-19,,student,2024-11-21,2024-12-27,low,studies and everyday expenses,11000,no,no,,163,no
+CU-ZCWNXTPPLF,2027-12-06,,private,Bengt Ahmed,2005-02-19,,student,2024-11-21,2027-12-06,low,studies and everyday expenses,11000,no,no,,163,no
+CU-ZDFZVGI7RZ,2025-01-04,2028-01-03,private,William Björk,2006-12-16,,student,2021-02-05,2025-01-04,low,studies and everyday expenses,14000,no,no,,413,no
+CU-ZDFZVGI7RZ,2028-01-03,,private,William Björk,2006-12-16,,student,2021-02-05,2028-01-03,low,studies and everyday expenses,13000,no,no,,413,no
+CU-ZI4HSBFNWL,2024-11-23,2027-11-26,private,Adam Bergström,1986-12-04,,self-employed abroad,2016-04-16,2024-11-23,low,occasional payments,1000,no,no,,415,no
+CU-ZI4HSBFNWL,2027-11-26,,private,Adam Bergström,1986-12-04,,self-employed abroad,2016-04-16,2027-11-26,low,occasional payments,1000,no,no,,415,no
+CU-ZIUG3KCGFG,2024-08-16,2027-09-03,private,Klara Lundgren,1986-10-05,,care assistant,2024-05-06,2024-08-16,low,salary and everyday expenses,27000,no,yes,Justice of the Supreme Court or Supreme Administrative Court,431,no
+CU-ZIUG3KCGFG,2027-09-03,,private,Klara Lundgren,1986-10-05,,care assistant,2024-05-06,2027-09-03,low,salary and everyday expenses,25000,no,yes,Justice of the Supreme Court or Supreme Administrative Court,431,no
+CU-ZLJGCDYBA7,2022-09-04,2025-08-13,private,Elisabeth Larsson,1981-06-17,,,2009-11-23,2022-09-04,low,occasional payments,1000,no,no,,169,no
+CU-ZLJGCDYBA7,2025-08-13,,private,Elisabeth Larsson,1981-06-17,,,2009-11-23,2025-08-13,low,occasional payments,1000,no,no,,169,no
+CU-ZMSL2GV34I,2027-11-14,,private,Rolf Gustafsson,1982-06-21,,self-employed abroad,2027-11-14,2027-11-14,low,occasional payments,6000,no,no,,113,no
+CU-ZR4NXQ7UNO,2022-11-30,2025-11-10,private,Stina Nowak,1943-05-29,,pensioner,1997-01-31,2022-11-30,low,pension and everyday expenses,24000,yes,no,,169,no
+CU-ZR4NXQ7UNO,2025-11-10,,private,Stina Nowak,1943-05-29,,pensioner,1997-01-31,2025-11-10,low,pension and everyday expenses,21000,yes,no,,169,no
+CU-ZR6ECACHCC,2022-09-08,2025-08-21,private,Amanda Jönsson,2002-07-15,,student,2017-04-15,2022-09-08,low,studies and everyday expenses,12000,no,no,,722,no
+CU-ZR6ECACHCC,2025-08-21,,private,Amanda Jönsson,2002-07-15,,student,2017-04-15,2025-08-21,low,studies and everyday expenses,12000,no,no,,722,no
+CU-ZSZPTVIA4W,2023-02-21,2026-02-12,private,Per Nowak,1968-03-07,,carpenter,1996-04-04,2023-02-21,low,salary and everyday expenses,18000,no,no,,112,no
+CU-ZSZPTVIA4W,2026-02-12,,private,Per Nowak,1968-03-07,,carpenter,1996-04-04,2026-02-12,low,salary and everyday expenses,17000,no,no,,112,no
+CU-ZTV3S5VMO6,2024-02-22,2027-04-17,private,Klara Jönsson,1959-05-31,,sole trader: translator,2020-07-20,2024-02-22,low,business operations (sole trader) and private expenses,49000,no,no,,461,no
+CU-ZTV3S5VMO6,2027-04-17,,private,Klara Jönsson,1959-05-31,,sole trader: translator,2020-07-20,2027-04-17,low,business operations (sole trader) and private expenses,61000,no,no,,461,no
+CU-ZTZQ6WWGXZ,2024-05-31,2027-05-24,private,Björn Svensson,1949-01-03,,pensioner,2000-08-02,2024-05-31,medium,pension and everyday expenses,18000,yes,no,,214,no
+CU-ZTZQ6WWGXZ,2027-05-24,,private,Björn Svensson,1949-01-03,,pensioner,2000-08-02,2027-05-24,medium,pension and everyday expenses,29000,yes,no,,214,no
+CU-ZV52RDYFOU,2024-09-13,2027-08-25,private,Hassan Sjöberg,1980-02-01,,teacher,2016-06-12,2024-09-13,low,salary and everyday expenses,27000,no,no,,116,no
+CU-ZV52RDYFOU,2027-08-25,,private,Hassan Sjöberg,1980-02-01,,teacher,2016-06-12,2027-08-25,low,salary and everyday expenses,24000,no,no,,116,no
+CU-ZW3S3NBMBV,2024-08-22,2027-08-01,private,Isak Lindström,1972-08-18,,doctor,2011-12-26,2024-08-22,low,salary and everyday expenses,10000,no,no,,421,no
+CU-ZW3S3NBMBV,2027-08-01,,private,Isak Lindström,1972-08-18,,doctor,2011-12-26,2027-08-01,low,salary and everyday expenses,25000,no,no,,421,no
+CU-ZZRHFXGFDW,2024-11-28,2027-11-13,private,Noah Pettersson,2004-07-19,,student,2024-09-20,2024-11-28,low,studies and everyday expenses,6000,no,no,,211,yes
+CU-ZZRHFXGFDW,2027-11-13,,private,Noah Pettersson,2004-07-19,,student,2024-09-20,2027-11-13,low,studies and everyday expenses,13000,no,no,,211,yes

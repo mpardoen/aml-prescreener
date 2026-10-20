@@ -98,7 +98,7 @@ def main():
                 json.dump(cl, f, indent=1, ensure_ascii=False)
         row = {"alert": aid, "showcase": show[aid]["showcase_id"] if aid in show else "", "label": labels.get(aid, ""),
                "assessment": recommendation(rec["draft"]), "risk": rec["draft"]["risk_score"],
-               "kyc_action": rec["draft"]["kyc_action"]}
+               "kyc_action": rec["draft"]["kyc_action"], "profile_update": rec["draft"].get("profile_update")}
         if cl is not None:
             claims = [{"alert_id": aid, "fact": c["fact"], "value": c["value"], "approx": c["approx"], "quote": c["quote"]}
                       for c in cl["claims"]]
@@ -133,7 +133,8 @@ def main():
                   f"other alerts escalated {sum(1 for r in other if r['assessment'] == 'escalate')}/{len(other)}. "
                   "Recommendations by label: " + "; ".join(f"{lab} {by_label[lab]}" for lab in EXPECTED if by_label[lab]),
                   f"**KYC action:** on {rn['review_needed_with_kyc_action']}/{rn['review_needed']} review-needed alerts, "
-                  f"and on {rn['kyc_action_on_other_alerts']} other alerts"]
+                  f"and on {rn['kyc_action_on_other_alerts']} other alerts; profile update suggested on "
+                  f"{sum(1 for r in judged if r.get('profile_update'))} alerts (not scored)"]
     if all_claims:
         n = len(all_claims)
         lines += ["", f"**Faithfulness, all claims ({n}):** " + ", ".join(

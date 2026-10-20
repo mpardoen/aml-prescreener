@@ -2,6 +2,9 @@
 serves (never from the evaluation files). Rendered as plain text for the model."""
 import pandas as pd
 
+# evidence-v2: days open, earlier transactions with the triggering counterparties, shared surname
+EVIDENCE_VERSION = "evidence-v2"
+
 EVERYDAY = {"groceries", "transport", "fuel", "utilities", "pharmacy"}
 CUSTOMER_FIELDS = ["type", "name", "birth_date", "registration_date", "age_at_date", "occupation_or_business",
                    "declared_purpose", "expected_monthly_turnover_sek", "risk_class", "declared_cash_use",
@@ -11,6 +14,37 @@ CUSTOMER_FIELDS = ["type", "name", "birth_date", "registration_date", "age_at_da
 
 def sek(x):
     return f"{float(x):,.2f}".replace(",", " ")
+
+
+def surname(name):
+    return name.split()[-1].lower() if name and len(name.split()) > 1 else None
+
+
+def counterparty_history(tx, trig, cps, customer):
+    """Earlier transactions with each triggering counterparty in the year before the first
+    triggering transaction, and whether a person counterparty shares the customer's surname."""
+    start = trig["t"].min()
+    before = tx[(tx["t"] < start) & (tx["t"] >= start - pd.Timedelta(days=365))
+                & ~tx["transaction_id"].isin(set(trig["transaction_id"]))]
+    own = surname(customer.get("name")) if customer.get("type") == "private" else None
+    lines, none = ["\n# Earlier transactions with the triggering counterparties (365 days before the first)"], []
+    for cid in trig["counterparty_id"].dropna().unique():
+        cp = cps.get(cid, {})
+        same = " (same surname as the customer)" if own and surname(cp.get("name")) == own else ""
+        h = before[before["counterparty_id"] == cid]
+        if not len(h):
+            none.append(cp.get("name", cid) + same)
+            continue
+        parts = []
+        for d, g in h.groupby("direction"):
+            parts.append(f"{d} {len(g)}, SEK {sek(g['amount_sek'].astype(float).sum())}")
+        refs = sorted({r for r in h["reference"] if isinstance(r, str) and r})
+        lines.append(f"- {cp.get('name', cid)}{same}: " + "; ".join(parts)
+                     + f"; {h['timestamp'].min()[:10]} to {h['timestamp'].max()[:10]}"
+                     + (f"; references: {', '.join(refs[:5])}" if refs else "; no references"))
+    if none:
+        lines.append(f"- no earlier transactions: {len(none)} counterpart{'y' if len(none) == 1 else 'ies'} ({', '.join(none)})")
+    return lines
 
 
 def build(ds, alert_id):
@@ -24,6 +58,8 @@ def build(ds, alert_id):
     L = []
     L.append(f"# Alert {a['alert_id']}")
     L.append(f"Raised at: {a['raised_at']} (queue reviewed as of {ctx['as_of']})")
+    open_days = (pd.Timestamp(ctx["as_of"]).tz_convert("UTC") - raised).days
+    L.append(f"Open for: {open_days} days on the queue date, not yet handled")
     L.append(f"Account: {a['account_id']}")
     for rid in a["rule_ids"]:
         L.append(f"Rule {rid}: {rules[rid]['description']}")
@@ -55,6 +91,7 @@ def build(ds, alert_id):
         L.append(f"Totals: in {len(inn)} transactions SEK {sek(inn['amount_sek'].astype(float).sum())}; "
                  f"out {len(out)} transactions SEK {sek(out['amount_sek'].astype(float).sum())}; "
                  f"distinct counterparties {trig['counterparty_id'].dropna().nunique()}")
+        L += counterparty_history(tx, trig, cps, c)
     ext = tx[tx["own_account_id"].isna()]
     L.append("\n# Activity before the alert (external transactions)")
     for days in (30, 90):

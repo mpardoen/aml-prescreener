@@ -50,6 +50,14 @@
     "valid_from": "2017-08-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
    }
   ],
   "note": "Monitoring duty and the duty to assess the deviation; Trustly p. 38 is the precedent for alerts closed with a generic comment."
@@ -120,6 +128,14 @@
     "valid_from": "2017-08-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
    }
   ],
   "note": "Low-priority look-alike: the assessment is still required and its record kept five years. Search missed 5 kap. 3 § at this date (Q08)."
@@ -165,6 +181,14 @@
     "ref": "5 kap. 3 §",
     "version": "SFS 2017:630",
     "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
    }
@@ -243,6 +267,14 @@
     "ref": "5 kap. 3 §",
     "version": "SFS 2017:630",
     "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
    }
@@ -400,6 +432,14 @@
     "ref": "3 kap. 3 §",
     "version": "SFS 2017:630",
     "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
    }

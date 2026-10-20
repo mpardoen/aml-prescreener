@@ -3,7 +3,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-DATASET = os.path.join(ROOT, "data", "synthetic", "v1.1")
+DATASET = os.path.join(ROOT, "data", "synthetic", "v1.2")
 DATAGEN = os.path.join(ROOT, "datagen")
 RUNS = os.path.join(HERE, "runs")
 

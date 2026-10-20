@@ -1,6 +1,6 @@
 """Loader for the Fiktivbanken dataset: what the AML analyzer is allowed to see.
 
-    ds = Fiktivbanken("data/synthetic/v1.1", queue=1)
+    ds = Fiktivbanken("data/synthetic/v1.2", queue=1)
     for alert in ds.queue():
         ctx = ds.context(alert["alert_id"])
 

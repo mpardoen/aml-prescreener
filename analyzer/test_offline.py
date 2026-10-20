@@ -19,7 +19,7 @@ import config as K  # noqa: E402
 import draft as D  # noqa: E402
 
 DRAFT = {"recommendation": "escalate", "points_for_explanation": [], "points_against_explanation": [{"point": "fast forwarding", "example": "SEK 67 700.00 within 24 hours"}], "checks_before_closing": [], "risk_score": 80, "narrative": "Trigger\nR2 fired.", "kyc_action": False,
-         "citations": [{"source_id": "L1", "supports": "examination"}], "kyc_action_detail": "", "open_questions": []}
+         "citations": [{"source_id": "L1", "supports": "examination"}], "kyc_action_detail": "", "profile_update": False, "profile_update_detail": "", "open_questions": []}
 CLAIMS = {"claims": [{"quote": "R2 fired", "fact": "rule_ids", "value": "R2", "approx": False}]}
 
 

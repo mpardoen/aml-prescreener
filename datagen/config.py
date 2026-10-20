@@ -6,10 +6,13 @@ import os
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-VERSION = "v1.1"
+VERSION = "v1.2"
 # What changed against earlier versions (shown in the README). The generated data is identical
 # across these versions; only the evaluation files differ.
 CHANGES = [
+    ("v1.2", "2026-10-20", "Gold citations: where the data shows the customer record to be out of date (30-day "
+     "inflow at least twice the declared expected turnover, or a required field empty: S01, S03, S04, S06, S08, "
+     "S09), SFS 2017:630 3 kap. 13 § (keeping customer knowledge current) is also acceptable."),
     ("v1.1", "2026-10-20", "Gold citations (`showcase.csv`): the acceptable tier of every queued showcase now also "
      "holds the duties that apply to handling any alert (monitoring, assessment, keeping the record) and, for the "
      "crime showcases, reporting and refraining from the transaction. S11 also accepts SFS 2017:630 3 kap. 13 §. "

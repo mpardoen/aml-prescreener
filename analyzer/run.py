@@ -72,7 +72,7 @@ def main():
         date = ctx["alert"]["raised_at"][:10]
         cands = legal.candidates(search, ctx["alert"], ctx["customer"], date, ctx["as_of"])
         rec = {"alert_id": alert_id, "label": w if w in sc else "", "queue": q, "date": date,
-               "model": K.MODEL, "effort": K.EFFORT, "prompt_version": D.PROMPT_VERSION,
+               "model": K.MODEL, "effort": K.EFFORT, "prompt_version": D.PROMPT_VERSION, "evidence_version": E.EVIDENCE_VERSION,
                "evidence": ev, "sources": [{k: c[k] for k in ("id", "doc", "ref", "version", "valid_from", "valid_to",
                                                                "kind", "questions")} for c in cands]}
         if client is not None:

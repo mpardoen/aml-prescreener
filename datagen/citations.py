@@ -86,6 +86,24 @@ SUSPICION = {"SE": [("SFS 2017:630", "4 kap. 3 §"), ("SFS 2017:630", "3 kap. 3 
 CRIME = {"S01", "S02", "S04", "S05", "S09"}
 NO_ALERT = {"S07"}  # no queue alert; its citations are for reviewing the suppression setting
 GOLD["S11"]["acceptable"].append(("SFS 2017:630", "3 kap. 13 §"))  # the screening hit is a reason to check the record
+# v1.2: where the data shows the customer record is out of date, keeping customer knowledge current
+# (3 kap. 13 §) is legal ground too. Out of date: 30-day inflow at least twice the declared expected
+# turnover, or a required field empty (facts turnover.in_30d_vs_declared, customer.empty_fields).
+# build.py checks this set against facts.csv. After the switch, AMLR Art. 26 (in BASE) covers it.
+STALE_RATIO = 2.0
+STALE_RECORD = {"S01", "S02", "S03", "S04", "S05", "S06", "S08", "S09"}
+KEEP_CURRENT = {"SE": [("SFS 2017:630", "3 kap. 13 §")], "EU": []}
+
+
+def stale_from_facts(facts, showcase_alerts):
+    """Showcases whose customer record the facts show to be out of date (see STALE_RECORD)."""
+    out = set()
+    for sid, aid in showcase_alerts.items():
+        f = facts[aid]
+        ratio = f.get("turnover.in_30d_vs_declared", ("", ""))[0]
+        if f.get("customer.empty_fields", ("", ""))[0] or (ratio and float(ratio) >= STALE_RATIO):
+            out.add(sid)
+    return out
 
 
 def widened(sid):
@@ -93,7 +111,8 @@ def widened(sid):
     if sid in NO_ALERT:
         return g["acceptable"]
     regime = "SE" if SHOWCASES[sid][0] < SWITCH else "EU"
-    extra = BASE[regime] + (SUSPICION[regime] if sid in CRIME else [])
+    extra = (BASE[regime] + (SUSPICION[regime] if sid in CRIME else [])
+             + (KEEP_CURRENT[regime] if sid in STALE_RECORD else []))
     have = set(g["required"]) | set(g["acceptable"])
     return g["acceptable"] + [c for c in extra if c not in have]
 
