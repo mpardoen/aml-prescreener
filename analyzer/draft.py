@@ -60,12 +60,33 @@ class Draft(BaseModel):
     open_questions: List[str]
 
 
+_summaries = None
+
+
+def source_text(c):
+    """The text shown for a source: its cached summary (summarize.py), or with SOURCE_TEXT
+    "excerpt" the first EXCERPT_CHARS of the passage. A source without a summary is shown in full."""
+    global _summaries
+    if K.SOURCE_TEXT == "excerpt":
+        return c["text"][:K.EXCERPT_CHARS], "excerpt"
+    if _summaries is None:
+        import summarize
+        _summaries = summarize.load()
+    s = _summaries.get(f"{c['doc']}|{c['ref']}|{c['version']}")
+    if not s or len(c["text"]) <= 1.3 * len(s):  # the passage itself when it is about as short
+        return c["text"], "full text"
+    return s, "summary"
+
+
 def sources_block(cands, date):
-    out = [f"# Legal sources in force on {date}"]
+    out = [f"# Legal sources in force on {date}",
+           "Each source is shown as a summary of the passage unless marked otherwise."]
     for c in cands:
         span = f"{c['valid_from']}..{c['valid_to'] or 'open'}"
-        out.append(f"\n[{c['id']}] {c['doc']} {c['ref']} (version {c['version']}, in force {span}; {c['kind']}, {c['lang']})")
-        out.append(c["text"][:K.EXCERPT_CHARS])
+        text, form = source_text(c)
+        out.append(f"\n[{c['id']}] {c['doc']} {c['ref']} (version {c['version']}, in force {span}; {c['kind']}, {c['lang']}"
+                   + ("" if form == "summary" else f"; {form}") + ")")
+        out.append(text)
     return "\n".join(out)
 
 

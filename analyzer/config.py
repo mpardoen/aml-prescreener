@@ -18,9 +18,10 @@ MAX_TOKENS = 16000
 LEGAL_INDEX = os.environ.get("LEGAL_INDEX", os.path.join(ROOT, "research", "round4", "partb", "data", "lancedb"))
 OLLAMA_EMBED = "http://127.0.0.1:11434/api/embed"  # "localhost" tries IPv6 first on Windows
 EMBED_MODEL = "qwen3-embedding:4b"
-LAW_PER_QUERY = 3  # binding texts and guidance per legal question
-MATERIAL_PER_QUERY = 2  # decisions and preparatory works per legal question
-EXCERPT_CHARS = 1400  # text shown to the model per provision
+LAW_PER_QUERY = 5  # binding texts and guidance per legal question
+MATERIAL_PER_QUERY = 3  # decisions and preparatory works per legal question
+SOURCE_TEXT = "summary"  # "summary" (analyzer/legal_summaries.jsonl, made by summarize.py) or "excerpt"
+EXCERPT_CHARS = 1400  # text shown per provision when SOURCE_TEXT is "excerpt"
 
 # API key: Windows Credential Manager (or the OS keyring elsewhere), set once outside Claude Code with
 #   .venv/Scripts/python -m keyring set aml-prescreener anthropic

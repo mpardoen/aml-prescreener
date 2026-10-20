@@ -176,6 +176,8 @@ def verdict(fact, claim_value, approx=False):
         items = claim_value if isinstance(claim_value, list) else str(claim_value).split(";")
         got = {" ".join(_words(x)) for x in items if _words(x)}
         have = {" ".join(_words(x)) for x in value.split(";") if _words(x)}
+        if not have:  # an empty set: only a claim of none matches
+            return "supported" if not got else "contradicted"
         return "supported" if got and got <= have else "contradicted"
     return "supported" if _text_match(claim_value, value) else "contradicted"
 
