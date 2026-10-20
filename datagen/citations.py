@@ -74,6 +74,30 @@ GOLD = {
                 acceptable=[("AMLR 2024/1624", "Art. 20")],
                 note="After the switch: PEP measures (Art. 42) extended to family members (Art. 46); Art. 20(1)(g) requires determining the status."),
 }
+# Added to the acceptable tier of every queued showcase (v1.1, 2026-10-20): the duties that apply to
+# handling any alert (monitoring, assessment, keeping the record), and for the crime showcases also
+# reporting and refraining. Citing them is legally right even where the hand list above leaves them
+# out; the first Haiku runs cited them and were marked wrong for it.
+SWITCH = "2027-07-10"  # AMLR applies from this date
+BASE = {"SE": [("SFS 2017:630", "4 kap. 1 §"), ("SFS 2017:630", "4 kap. 2 §"), ("SFS 2017:630", "5 kap. 3 §")],
+        "EU": [("AMLR 2024/1624", "Art. 26"), ("AMLR 2024/1624", "Art. 77")]}
+SUSPICION = {"SE": [("SFS 2017:630", "4 kap. 3 §"), ("SFS 2017:630", "3 kap. 3 §")],
+             "EU": [("AMLR 2024/1624", "Art. 69"), ("AMLR 2024/1624", "Art. 71")]}
+CRIME = {"S01", "S02", "S04", "S05", "S09"}
+NO_ALERT = {"S07"}  # no queue alert; its citations are for reviewing the suppression setting
+GOLD["S11"]["acceptable"].append(("SFS 2017:630", "3 kap. 13 §"))  # the screening hit is a reason to check the record
+
+
+def widened(sid):
+    g = GOLD[sid]
+    if sid in NO_ALERT:
+        return g["acceptable"]
+    regime = "SE" if SHOWCASES[sid][0] < SWITCH else "EU"
+    extra = BASE[regime] + (SUSPICION[regime] if sid in CRIME else [])
+    have = set(g["required"]) | set(g["acceptable"])
+    return g["acceptable"] + [c for c in extra if c not in have]
+
+
 TEST_CASES = {"S01": "Q14;Q01;Q12", "S02": "Q15;Q02;Q13;Q09", "S03": "Q08", "S04": "Q06;Q10", "S05": "Q30;Q07;Q11",
               "S06": "", "S07": "Q16", "S08": "", "S09": "Q18;Q21", "S10": "Q33;Q35", "S11": "Q33;Q35", "S12": "Q34"}
 
@@ -86,8 +110,8 @@ def write_gold():
     for sid, g in GOLD.items():
         d = SHOWCASES[sid][0]
         rows = []
-        for tier in ("required", "acceptable"):
-            for doc, ref in g[tier]:
+        for tier, cites in (("required", g["required"]), ("acceptable", widened(sid))):
+            for doc, ref in cites:
                 hit = [u for u in units if u["doc"] == doc and u["ref"] == ref and u["valid_from"] <= d <= (u["valid_to"] or "9999-12-31")]
                 if not hit:
                     raise SystemExit(f"{sid}: {doc} {ref} has no version in force on {d}")

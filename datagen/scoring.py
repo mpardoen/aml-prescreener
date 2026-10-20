@@ -4,12 +4,13 @@ the three-way faithfulness scorer (spec section 9). They exist before the analyz
 Ranking is measured on crime against everything else, per queue and pooled. "Review needed"
 alerts are scored separately: did the analyzer propose a KYC action?
 
-    python datagen/scoring.py [data/synthetic/v1]     # prints the baseline results
+    python datagen/scoring.py [data/synthetic/v1.1]     # prints the baseline results
 """
 import csv
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -127,6 +128,30 @@ def _num(x):
         return None
 
 
+# Country names a narrative may write for the codes in the data
+COUNTRIES = {"belgium": "be", "germany": "de", "iraq": "iq", "lithuania": "lt", "norway": "no", "sweden": "se",
+             "somalia": "so", "turkey": "tr", "türkiye": "tr", "vietnam": "vn", "viet nam": "vn"}
+FILLER = {"customer", "the", "a", "an"}  # "private customer" states the type "private"
+
+
+def _words(x):
+    """Lower-case words without punctuation, filler words dropped, country names as codes."""
+    t = re.sub(r"[^\w\s]|_", " ", str(x).lower())
+    for name, code in COUNTRIES.items():
+        t = re.sub(rf"\b{name}\b", code, t)
+    return [w for w in t.split() if w not in FILLER]
+
+
+def _text_match(claim, value):
+    """Same words, or one is a shortening of the other ("Lindqvist" for "Peter Lindqvist",
+    "family member, spouse or partner of a PEP" for "family member"). An empty claim never
+    matches a non-empty value."""
+    a, b = _words(claim), _words(value)
+    if not a or not b:
+        return a == b
+    return a == b or set(a) <= set(b) or set(b) <= set(a)
+
+
 def verdict(fact, claim_value, approx=False):
     """supported / contradicted for one claim against one fact (value, kind)."""
     value, kind = fact
@@ -143,12 +168,16 @@ def verdict(fact, claim_value, approx=False):
     if kind == "date":
         return "supported" if str(claim_value)[:10] == value[:10] else "contradicted"
     if kind == "timestamp":
-        return "supported" if str(claim_value)[:16] == value[:16] else "contradicted"
+        # a claim may give the date only, or the time with a space instead of T
+        c = str(claim_value).strip().replace(" ", "T", 1)
+        n = 10 if len(c) <= 10 else 16
+        return "supported" if c[:n] == value[:n] else "contradicted"
     if kind == "set":
-        got = {x.strip().lower() for x in (claim_value if isinstance(claim_value, list) else str(claim_value).split(";")) if x.strip()}
-        have = {x.strip().lower() for x in value.split(";") if x.strip()}
-        return "supported" if got <= have else "contradicted"
-    return "supported" if " ".join(str(claim_value).lower().split()) == " ".join(value.lower().split()) else "contradicted"
+        items = claim_value if isinstance(claim_value, list) else str(claim_value).split(";")
+        got = {" ".join(_words(x)) for x in items if _words(x)}
+        have = {" ".join(_words(x)) for x in value.split(";") if _words(x)}
+        return "supported" if got and got <= have else "contradicted"
+    return "supported" if _text_match(claim_value, value) else "contradicted"
 
 
 def score_claims(facts, claims):
@@ -165,7 +194,7 @@ def score_claims(facts, claims):
 
 
 def main():
-    out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "data", "synthetic", "v1")
+    out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "data", "synthetic", "v1.1")
     result = {}
     for name, fn in (("B0 rules only", b0), ("B1 declared-field heuristic", b1)):
         result[name] = evaluate_ranking(out_dir, {q: fn(Fiktivbanken(out_dir, q)) for q in (1, 2)})

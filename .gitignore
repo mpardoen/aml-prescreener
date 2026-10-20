@@ -54,3 +54,15 @@ logs/
 # Temp
 *.tmp
 *.bak
+*~
+*.un~
+
+# Claude
+CLAUDE.local.md
+
+# Python
+.venv/
+__pycache__/
+
+# Analyzer run outputs (runtime files)
+analyzer/runs/

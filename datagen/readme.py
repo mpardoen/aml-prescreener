@@ -68,7 +68,7 @@ resemblance to real persons or companies is unintended. The data was made by a s
 (`datagen/build.py`, seed {seed}); no real customer data was used.
 
 Licence: {licence}. Credit line: "{credit}".
-
+{changes}
 ## What it is for
 
 A fixed test set for the AML Prescreener: 50 raw monitoring alerts in two queues for an analyzer
@@ -177,6 +177,7 @@ def write(out_dir, W, baselines, leakage):
     with open(os.path.join(out_dir, "facts.csv"), encoding="utf-8") as f:
         n_facts = sum(1 for _ in f) - 1
     text = TEMPLATE.format(
+        changes="".join(f"\n## Changes in {v} ({d})\n\n{t}\n" for v, d, t in C.CHANGES),
         version=C.VERSION, seed=C.SEED, licence=C.LICENCE, credit=C.CREDIT_LINE,
         customers=len(P.customers), private=sum(1 for c in P.customers if c.type == "private"),
         sole=sum(1 for c in P.customers if c.segment == "sole_trader"),
