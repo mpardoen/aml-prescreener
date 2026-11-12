@@ -60,9 +60,9 @@ GOLD = {
     "S08": dict(required=[("SFS 2017:630", "3 kap. 13 §")],
                 acceptable=[("SFS 2017:630", "4 kap. 2 §")],
                 note="Knowledge of the customer must be current and sufficient; the empty fields are a KYC gap."),
-    "S09": dict(required=[("SFS 2017:630", "4 kap. 2 §"), ("FI Länsförsäkringar Bank 2022", "p. 11"),
-                          ("FI Länsförsäkringar Bank 2022", "p. 12"), ("FI Länsförsäkringar Bank 2022", "p. 13")],
-                acceptable=[("SFS 2017:630", "2 kap. 8 §")],
+    "S09": dict(required=[("SFS 2017:630", "4 kap. 2 §"), ("FI Länsförsäkringar Bank 2022", "p. 12")],
+                acceptable=[("SFS 2017:630", "2 kap. 8 §"), ("FI Länsförsäkringar Bank 2022", "p. 11"),
+                            ("FI Länsförsäkringar Bank 2022", "p. 13")],
                 note="Backlog: on 2026-01-05 (and on the queue day) the AMLA draft guideline (2026-06-03) did not exist, so Q21's answer is not citable here; FI's Länsförsäkringar decision is the precedent."),
     "S10": dict(required=[("SFS 2017:630", "1 kap. 8 §"), ("SFS 2017:630", "3 kap. 10 §")],
                 acceptable=[("SFS 2017:630", "3 kap. 13 §"), ("SFS 2017:630", "3 kap. 19 §")],
@@ -86,6 +86,10 @@ SUSPICION = {"SE": [("SFS 2017:630", "4 kap. 3 §"), ("SFS 2017:630", "3 kap. 3 
 CRIME = {"S01", "S02", "S04", "S05", "S09"}
 NO_ALERT = {"S07"}  # no queue alert; its citations are for reviewing the suppression setting
 GOLD["S11"]["acceptable"].append(("SFS 2017:630", "3 kap. 13 §"))  # the screening hit is a reason to check the record
+# v1.3: S09's finding on alert handling (no rules for prioritisation or time frames) is on p. 12; p. 11 is
+# mostly model validation and p. 13 the conclusion under 2 kap. 8 §, so both are acceptable, not required.
+# S11: the PEP measures (3 kap. 19 §) are what is at stake if the status check finds a PEP.
+GOLD["S11"]["acceptable"].append(("SFS 2017:630", "3 kap. 19 §"))
 # v1.2: where the data shows the customer record is out of date, keeping customer knowledge current
 # (3 kap. 13 §) is legal ground too. Out of date: 30-day inflow at least twice the declared expected
 # turnover, or a required field empty (facts turnover.in_30d_vs_declared, customer.empty_fields).

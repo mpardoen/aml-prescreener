@@ -4,7 +4,7 @@ the three-way faithfulness scorer (spec section 9). They exist before the analyz
 Ranking is measured on crime against everything else, per queue and pooled. "Review needed"
 alerts are scored separately: did the analyzer propose a KYC action?
 
-    python datagen/scoring.py [data/synthetic/v1.2]     # prints the baseline results
+    python datagen/scoring.py [data/synthetic/v1.3]     # prints the baseline results
 """
 import csv
 import json
@@ -196,7 +196,7 @@ def score_claims(facts, claims):
 
 
 def main():
-    out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "data", "synthetic", "v1.2")
+    out_dir = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(HERE), "data", "synthetic", "v1.3")
     result = {}
     for name, fn in (("B0 rules only", b0), ("B1 declared-field heuristic", b1)):
         result[name] = evaluate_ranking(out_dir, {q: fn(Fiktivbanken(out_dir, q)) for q in (1, 2)})

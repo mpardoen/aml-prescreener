@@ -1,0 +1,7 @@
+rule_id,description,parameters
+R1,"Cash near internal limit: at least 3 cash deposits (branch or deposit machine) of SEK 8,000-9,999.99 within 7 days. SEK 10,000 is the bank's own limit above which staff must ask about origin.","{""amount_max"": 9999.99, ""amount_min"": 8000, ""cooldown_days"": 7, ""min_count"": 3, ""window_days"": 7}"
+R2,Swish fan-in: at least 10 incoming Swish payments from at least 8 senders within 3 days. Suppressed for 6 months after an R2 alert on the same customer.,"{""min_count"": 10, ""min_senders"": 8, ""suppression_days"": 182, ""window_days"": 3}"
+R3,"Pass-through: at least 80% of the 7-day inflow leaves within 24 hours of arriving, inflow at least SEK 50,000.","{""cooldown_days"": 7, ""forward_hours"": 24, ""min_inflow"": 50000, ""min_share"": 0.8, ""window_days"": 7}"
+R4,"Dormant reactivation: 180 days with no customer-initiated activity, observed inside the data window, then turnover of at least SEK 100,000 within 30 days.","{""dormant_days"": 180, ""min_turnover"": 100000, ""turnover_days"": 30}"
+R5,"New foreign counterparty: outgoing international transfer of at least SEK 30,000 to a counterparty first seen within 30 days.","{""min_amount"": 30000, ""new_days"": 30}"
+R6,"PEP mismatch: declared PEP status differs from the screening result (hit with score at least 0.85, or no hit). Blank declaration counts as 'no'.","{""threshold"": 0.85}"

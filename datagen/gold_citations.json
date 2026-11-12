@@ -373,23 +373,7 @@
    },
    {
     "doc": "FI Länsförsäkringar Bank 2022",
-    "ref": "p. 11",
-    "version": "dnr 21-15795",
-    "valid_from": "2022-12-13",
-    "valid_to": null,
-    "tier": "required"
-   },
-   {
-    "doc": "FI Länsförsäkringar Bank 2022",
     "ref": "p. 12",
-    "version": "dnr 21-15795",
-    "valid_from": "2022-12-13",
-    "valid_to": null,
-    "tier": "required"
-   },
-   {
-    "doc": "FI Länsförsäkringar Bank 2022",
-    "ref": "p. 13",
     "version": "dnr 21-15795",
     "valid_from": "2022-12-13",
     "valid_to": null,
@@ -401,6 +385,22 @@
     "version": "SFS 2017:630",
     "valid_from": "2017-08-01",
     "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "FI Länsförsäkringar Bank 2022",
+    "ref": "p. 11",
+    "version": "dnr 21-15795",
+    "valid_from": "2022-12-13",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "FI Länsförsäkringar Bank 2022",
+    "ref": "p. 13",
+    "version": "dnr 21-15795",
+    "valid_from": "2022-12-13",
+    "valid_to": null,
     "tier": "acceptable"
    },
    {
@@ -534,6 +534,14 @@
     "ref": "3 kap. 13 §",
     "version": "SFS 2020:51",
     "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 19 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
     "valid_to": "2027-07-09",
     "tier": "acceptable"
    },

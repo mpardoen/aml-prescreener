@@ -6,10 +6,13 @@ import os
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
-VERSION = "v1.2"
+VERSION = "v1.3"
 # What changed against earlier versions (shown in the README). The generated data is identical
 # across these versions; only the evaluation files differ.
 CHANGES = [
+    ("v1.3", "2026-10-24", "Gold citations: S09 requires only p. 12 of FI's Länsförsäkringar Bank decision (the finding "
+     "on alert handling, prioritisation and time frames); p. 11 (mostly model validation) and p. 13 (the conclusion "
+     "under 2 kap. 8 §) are acceptable. S11 also accepts SFS 2017:630 3 kap. 19 § (the PEP measures at stake)."),
     ("v1.2", "2026-10-20", "Gold citations: where the data shows the customer record to be out of date (30-day "
      "inflow at least twice the declared expected turnover, or a required field empty: S01, S03, S04, S06, S08, "
      "S09), SFS 2017:630 3 kap. 13 § (keeping customer knowledge current) is also acceptable."),
