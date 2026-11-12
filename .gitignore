@@ -1,28 +1,3 @@
-# Java
-*.class
-*.jar
-*.war
-*.ear
-*.nar
-target/
-build/
-out/
-*.iml
-
-# Maven
-.mvn/wrapper/maven-wrapper.jar
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.next
-release.properties
-dependency-reduced-pom.xml
-
-# Gradle
-.gradle/
-gradle-app.setting
-!gradle-wrapper.jar
-
 # IDE
 .idea/
 *.iws
@@ -63,6 +38,10 @@ CLAUDE.local.md
 # Python
 .venv/
 __pycache__/
+
+# Third-party PDFs (not redistributed; see docs)
+aml_eu_sweden_transaction_monitoring/raw/*.pdf
+aml_eu_sweden_transaction_monitoring/raw/*.coredownload*
 
 # Analyzer run outputs (runtime files)
 analyzer/runs/
