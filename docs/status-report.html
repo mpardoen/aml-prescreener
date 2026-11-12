@@ -1,0 +1,407 @@
+<title>AML Prescreener Status</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,650&display=swap">
+<style>
+/* Layout: a single reading column (about 70ch) that widens to 1080px for the examples and charts; sections stacked, no hero. */
+:root {
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --fg: #18212c;
+  --muted: #5a6776;
+  --line: #d9dfe6;
+  --accent: #1f5f8b;
+  --accent-soft: #e2edf5;
+  --date: #9a5b00;
+  --date-soft: #fbefd9;
+  --ok: #1e7a4c;
+  --ok-soft: #dcf1e5;
+  --bad: #b23a3a;
+  --bad-soft: #f8e1e1;
+  --bar1: #1f5f8b;
+  --bar5: #6d9dc0;
+  --bar10: #c3d6e5;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #11161c; --surface: #18202a; --fg: #e3e8ee; --muted: #9aa7b5; --line: #2b3643;
+    --accent: #7db3da; --accent-soft: #1d3245; --date: #f0b75c; --date-soft: #3a2c14;
+    --ok: #6fd19d; --ok-soft: #173326; --bad: #ef8a8a; --bad-soft: #3c1d1d;
+    --bar1: #7db3da; --bar5: #4a7ea6; --bar10: #2a4256; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #11161c; --surface: #18202a; --fg: #e3e8ee; --muted: #9aa7b5; --line: #2b3643;
+  --accent: #7db3da; --accent-soft: #1d3245; --date: #f0b75c; --date-soft: #3a2c14;
+  --ok: #6fd19d; --ok-soft: #173326; --bad: #ef8a8a; --bad-soft: #3c1d1d;
+  --bar1: #7db3da; --bar5: #4a7ea6; --bar10: #2a4256; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg); font-family: var(--sans); font-size: 16px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 64px;
+}
+.wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; }
+.prose { max-width: 70ch; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 650; text-wrap: balance; margin: 0; line-height: 1.2; }
+h1 { font-size: clamp(2rem, 4.5vw, 2.8rem); }
+h2 { font-size: 1.6rem; }
+h3 { font-size: 1.15rem; }
+p { margin: 0; }
+section { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.lede { font-size: 1.15rem; color: var(--fg); max-width: 62ch; }
+.meta { color: var(--muted); font-size: 0.9rem; }
+code, .mono { font-family: var(--mono); font-size: 0.86em; }
+a { color: var(--accent); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+header { display: flex; flex-direction: column; gap: 14px; }
+
+/* Demo status board */
+.board { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.piece { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 16px; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.piece h3 { font-size: 1.02rem; }
+.piece p { color: var(--muted); font-size: 0.92rem; }
+.state { align-self: flex-start; font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.05em; text-transform: uppercase; padding: 2px 8px; border-radius: 999px; }
+.state.done { background: var(--ok-soft); color: var(--ok); }
+.state.part { background: var(--date-soft); color: var(--date); }
+.state.none { background: var(--bad-soft); color: var(--bad); }
+
+/* Timeline */
+.timeline { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.timeline li { display: grid; grid-template-columns: 7.5rem 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.timeline time { font-family: var(--mono); font-size: 0.85rem; color: var(--muted); padding-top: 2px; }
+.timeline h3 { font-family: var(--sans); font-size: 1rem; font-weight: 600; margin-bottom: 4px; }
+.timeline p { color: var(--muted); font-size: 0.94rem; max-width: 70ch; }
+.timeline .files { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); margin-top: 6px; overflow-wrap: anywhere; }
+
+/* Findings list */
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 0 32px; }
+.findings div { padding: 12px 0; border-top: 1px solid var(--line); }
+.findings b { display: block; font-weight: 600; margin-bottom: 2px; }
+.findings span { color: var(--muted); font-size: 0.93rem; }
+
+/* Pipeline */
+.flow { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; counter-reset: step; list-style: none; padding: 0; margin: 0; }
+.flow li { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px; font-size: 0.92rem; min-width: 0; }
+.flow li::before { counter-increment: step; content: counter(step); display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 50%; background: var(--accent-soft); color: var(--accent); font-family: var(--mono); font-size: 0.75rem; margin-bottom: 8px; }
+.flow b { display: block; margin-bottom: 2px; }
+.flow span { color: var(--muted); }
+
+/* Feature table */
+.tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; font-size: 0.93rem; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; }
+tr:last-child td { border-bottom: 0; }
+td.num { font-variant-numeric: tabular-nums; text-align: right; font-family: var(--mono); }
+
+/* Version timeline */
+.vt { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.vt-track { position: relative; height: 54px; }
+.vt-seg { position: absolute; top: 0; height: 30px; border-radius: 3px; background: var(--accent-soft); border: 1px solid var(--bar5); display: grid; place-items: center; font-family: var(--mono); font-size: 0.68rem; color: var(--fg); overflow: hidden; white-space: nowrap; }
+.vt-seg.eu { background: var(--date-soft); border-color: var(--date); }
+.vt-seg.hit { background: var(--bar1); color: var(--surface); border-color: var(--bar1); }
+.vt-tick { position: absolute; top: 34px; font-family: var(--mono); font-size: 0.68rem; color: var(--muted); transform: translateX(-50%); }
+.vt-q { position: absolute; top: -6px; bottom: 18px; width: 2px; background: var(--date); }
+.vt-legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.85rem; color: var(--muted); }
+.vt-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 6px; border: 1px solid var(--bar5); background: var(--accent-soft); }
+.vt-legend i.eu { background: var(--date-soft); border-color: var(--date); }
+.vt-legend i.q { width: 2px; border: 0; background: var(--date); }
+.vt-scroll { overflow-x: auto; }
+.vt-inner { min-width: 620px; padding-top: 8px; }
+
+/* Examples */
+.tabs { display: flex; flex-wrap: wrap; gap: 8px; }
+.tab { font: inherit; font-size: 0.88rem; border: 1px solid var(--line); background: var(--surface); color: var(--fg); padding: 7px 12px; border-radius: 999px; cursor: pointer; display: inline-flex; gap: 8px; align-items: center; }
+.tab:hover { border-color: var(--accent); }
+.tab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--surface); }
+.tab .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
+.tab .dot.miss { background: var(--bad); }
+.case { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.case-head { display: flex; flex-direction: column; gap: 10px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.chip { font-family: var(--mono); font-size: 0.76rem; padding: 3px 9px; border-radius: 4px; background: var(--accent-soft); color: var(--accent); }
+.chip.date { background: var(--date-soft); color: var(--date); }
+.chip.ok { background: var(--ok-soft); color: var(--ok); }
+.chip.bad { background: var(--bad-soft); color: var(--bad); }
+.case-q { font-family: var(--serif); font-size: 1.2rem; line-height: 1.4; max-width: 70ch; }
+.expect { font-size: 0.93rem; color: var(--muted); max-width: 75ch; }
+.expect b { color: var(--fg); font-weight: 600; }
+.note { font-size: 0.93rem; border-left: 3px solid var(--date); padding: 4px 0 4px 12px; max-width: 75ch; }
+.lanes { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px; }
+.lane { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+.lane h4 { margin: 0; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; }
+.hit { border: 1px solid var(--line); border-radius: 6px; padding: 10px 12px; display: grid; grid-template-columns: 1.6rem 1fr; gap: 4px 8px; min-width: 0; }
+.hit.gold { border-color: var(--ok); background: var(--ok-soft); }
+.hit .rk { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); padding-top: 1px; }
+.hit .body { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.hit .ttl { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; }
+.hit .ref { font-family: var(--mono); font-weight: 500; font-size: 0.9rem; }
+.hit .doc { font-size: 0.82rem; color: var(--muted); }
+.hit .ver { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); }
+.hit .tag { font-family: var(--mono); font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 1px 6px; border-radius: 3px; background: var(--accent-soft); color: var(--accent); }
+.hit .tag.g { background: var(--ok); color: var(--surface); }
+.hit .txt { font-size: 0.84rem; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; }
+.hit.open .txt { -webkit-line-clamp: unset; display: block; }
+.hit button.more { grid-column: 2; justify-self: start; font: inherit; font-size: 0.78rem; background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; }
+
+/* Chart */
+.chart { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.crow { display: grid; grid-template-columns: minmax(150px, 17rem) 1fr; gap: 12px; align-items: center; }
+.crow .lbl { font-size: 0.88rem; }
+.crow .lbl.best { font-weight: 600; }
+.cbar { position: relative; height: 22px; }
+.cbar span { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; }
+.cbar .b10 { background: var(--bar10); }
+.cbar .b5 { background: var(--bar5); }
+.cbar .b1 { background: var(--bar1); }
+.cbar em { position: absolute; top: 2px; font-style: normal; font-family: var(--mono); font-size: 0.72rem; color: var(--muted); white-space: nowrap; }
+.axis { display: grid; grid-template-columns: minmax(150px, 17rem) 1fr; gap: 12px; }
+.axis-in { position: relative; height: 16px; border-top: 1px solid var(--line); }
+.axis-in span { position: absolute; top: 2px; font-family: var(--mono); font-size: 0.68rem; color: var(--muted); transform: translateX(-50%); }
+.grid-line { position: absolute; top: -4px; bottom: -4px; width: 1px; background: var(--line); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.85rem; color: var(--muted); }
+.legend i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; vertical-align: -1px; margin-right: 6px; }
+
+.todo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.todo div { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; font-size: 0.93rem; }
+.todo b { display: block; margin-bottom: 4px; }
+.todo span { color: var(--muted); }
+.ask { background: var(--accent-soft); border-radius: 8px; padding: 20px 22px; display: flex; flex-direction: column; gap: 8px; }
+.ask p { max-width: 70ch; }
+
+@media (max-width: 560px) {
+  .timeline li { grid-template-columns: 1fr; gap: 4px; }
+  .crow, .axis { grid-template-columns: 1fr; gap: 4px; }
+  .axis > :first-child { display: none; }
+  .case { padding: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .cbar span { transition: width 0.4s ease; }
+}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">AML Prescreener · status on 19 October 2026</span>
+  <h1>AML Prescreener: where it stands</h1>
+  <p class="lede">The research is done and the first working component exists. Asked a question and a date, a local search engine finds the Swedish or EU provision that applied on that date, with the FI decisions that back it up. Nothing for alerts themselves has been built yet.</p>
+  <p class="meta">Built from <code>docs/history.md</code>, the research rounds in <code>research/</code> and a live run of the search prototype on this machine today.</p>
+</header>
+
+<section>
+  <span class="eyebrow">The demo, piece by piece</span>
+  <h2>What the 90-second demo needs, and what exists</h2>
+  <p class="prose">The target from <code>docs/demo-proposal.md</code>: 50 alerts from a synthetic bank are risk-ranked, the top one gets a draft narrative citing the transaction pattern and the regulatory ground, and a dashboard compares the system with the analyst's decisions.</p>
+  <div class="board">
+    <div class="piece"><span class="state done">Working prototype</span><h3>Regulatory ground</h3><p>Date-aware search over the Swedish AML act, FFFS 2017:11, the AMLR, the AMLA draft guideline and three FI decisions. Runs locally. Covered below.</p></div>
+    <div class="piece"><span class="state part">Researched, not built</span><h3>Synthetic bank data</h3><p>No existing dataset combines customers, rule alerts, Swish and ground truth, so a custom generator is needed. Typologies with Swedish amounts are collected.</p></div>
+    <div class="piece"><span class="state part">Researched, not built</span><h3>Risk ranking of alerts</h3><p>Ranking metrics identified in round 3. The AMLA draft allows prioritisation by risk if the rationale is documented.</p></div>
+    <div class="piece"><span class="state none">Not started</span><h3>Narrative drafting</h3><p>Needs an answering model on top of the search. It must run locally in the end; hosted models are fine for test data.</p></div>
+    <div class="piece"><span class="state part">Search only</span><h3>Evaluation</h3><p>A mechanical test bench exists for the legal search (32 questions). Nothing yet measures ranking or narratives against analyst decisions.</p></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Timeline</span>
+  <h2>What has been done</h2>
+  <ol class="timeline">
+    <li><time>2026-07-03</time><div><h3>Round 1: first research report and project framing</h3><p>A deep-research report on EU and Swedish AML rules for transaction monitoring, the analyst persona (Elin at Fiktivbanken AB) and the go/no-go one-pager for a two-week spike.</p><div class="files">aml_eu_sweden_transaction_monitoring/report.md · docs/elin-persona-use-case.md · docs/aml-triage-go-no-go-onepager.md</div></div></li>
+    <li><time>2026-10-13</time><div><h3>Round 2: enforcement from primary texts (16 tasks)</h3><p>Swedbank, SEB and Klarna decisions read in the original. Corrections to round 1, including a SEB quote that is not in the decision and a mixed-up Swedbank file. A first look at how to store the law. Spot check: 17 of 17 sampled quotes found in their sources.</p><div class="files">research/round2/enforcement.md · report-changes.md · knowledge-base-options.md</div></div></li>
+    <li><time>2026-10-13</time><div><h3>Round 3: what the rules say about alert handling (21 tasks)</h3><p>The 2027 EU rules on alerts, FI decisions that actually concern alert handling, what analysts deal with, what to build from. The persona and one-pager were corrected afterwards. Spot check: 46 of 46 quotes found, 11 with a wrong page or scope.</p><div class="files">research/round3/alert-handling-requirements.md · analyst-world.md · build-inputs.md · open-items-closed.md</div></div></li>
+    <li><time>2026-10-14</time><div><h3>Round 4: how to give the tool the law (14 tasks, 274 findings)</h3><p>Ten ways to build the legal knowledge base, compared on published measurements. Only versioned indexes have measured date-correct retrieval. Recommendation: design B, a versioned hybrid index. Spot check: 27 of 28 quotes found.</p><div class="files">research/round4/solutions.md</div></div></li>
+    <li><time>2026-10-18</time><div><h3>You chose design B; part B built and tested</h3><p>1,678 dated units, two local embedding models, eleven search setups, 32 test questions. Best setup finds the right provision in the right version for 27 of 32.</p><div class="files">research/round4/partb/ · results.md · review-questions.md</div></div></li>
+  </ol>
+</section>
+
+<section>
+  <span class="eyebrow">Research findings that shape the build</span>
+  <h2>What we now know</h2>
+  <div class="findings">
+    <div><b>Every closed alert will need a record</b><span>From 10 July 2027, AMLR Art. 77(1)(b) requires a record of each assessment, including alerts closed without a report.</span></div>
+    <div><b>Automatic closing is allowed only under conditions</b><span>AMLA draft guideline paras 75–79: prioritise by risk and document why, watch backlogs, close automatically only when nothing points to suspicion, with documented logic and human sampling.</span></div>
+    <div><b>FI has sanctioned poor alert handling</b><span>Trustly 2022 (alerts dismissed with a stock comment), Länsförsäkringar Bank 2022, and the SEB order of 2020 (scenarios switched off when an alert fired).</span></div>
+    <div><b>No public alert statistics</b><span>"90–95% false positives" is a vendor figure. Studies on real bank data show 3–17% of alerted cases as suspicious. The persona now marks its numbers as assumptions.</span></div>
+    <div><b>No official dated Swedish law texts</b><span>No official source publishes earlier wordings with dates. lagen.nu keeps archived versions, and the prototype uses those.</span></div>
+    <div><b>No ready-made test data</b><span>No dataset or generator, AMLSim and PaySim included, combines customer profiles, rule alerts, Swedish payment channels and ground truth. A custom generator is needed.</span></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">Feature 1</span>
+  <h2>The law as it stood on the alert's date</h2>
+  <p class="prose">Each section of the Swedish act is stored once per wording, with the dates that wording applied. A search for a date only sees the wording in force then. Below is the tipping-off ban, 4 kap. 9 §, which has had five wordings, and its EU successor. The marker shows the date of test question Q04.</p>
+  <div class="vt">
+    <div class="vt-scroll"><div class="vt-inner"><div class="vt-track" id="vt"></div></div></div>
+    <div class="vt-legend"><span><i></i>Swedish AML act 4 kap. 9 §, labelled by the amending act</span><span><i class="eu"></i>AMLR (EU) from 10 July 2027</span><span><i class="q"></i>Question date 2023-06-01</span></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">How a question is answered</span>
+  <h2>What happens when you ask</h2>
+  <ol class="flow">
+    <li><b>Question and date</b><span>In Swedish or English. The date is the alert's date.</span></li>
+    <li><b>Meaning and words</b><span>Qwen3-Embedding-4B turns the question into a vector on the local GPU, and a keyword search runs alongside.</span></li>
+    <li><b>Date filter</b><span>Only text in force on that date is searched. The Swedish act stops and the AMLR starts at the 2027 switch.</span></li>
+    <li><b>Two lists</b><span>Five binding provisions and guidance, then five supporting passages from FI decisions and the bill.</span></li>
+    <li><b>Answer with sources</b><span>Each hit carries its reference, its version and its validity dates. About 70–100 ms per question.</span></li>
+  </ol>
+</section>
+
+<section>
+  <span class="eyebrow">Live examples</span>
+  <h2>Try the examples</h2>
+  <p class="prose">Real output from the best setup, run today. Green marks the answer the test expected. Excerpts are the original text, cut short, so Swedish sources stay in Swedish.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="case" id="case" role="tabpanel"></div>
+</section>
+
+<section>
+  <span class="eyebrow">Measured</span>
+  <h2>How the search setups compare</h2>
+  <p class="prose">32 questions with known answers. A hit counts only if the right provision is found <em>and</em> it is the version in force on the question's date.</p>
+  <div class="chart" id="chart"></div>
+  <div class="legend"><span><i style="background:var(--bar1)"></i>first place</span><span><i style="background:var(--bar5)"></i>in the top 5</span><span><i style="background:var(--bar10)"></i>in the top 10</span></div>
+  <p class="prose meta">The catalogue-only row searches just the 66 curated provisions. It finds all 30 answers in the catalogue within ten results and, by design, none of the two outside it.</p>
+</section>
+
+<section>
+  <span class="eyebrow">Inventory</span>
+  <h2>What is in the knowledge base</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Source</th><th>What</th><th>Units</th><th>Valid</th></tr></thead>
+    <tbody>
+      <tr><td>Swedish AML act (SFS 2017:630)</td><td>Every section, one row per wording (25 versions from lagen.nu)</td><td class="num">233</td><td>2017-08-01 to 2027-07-09*</td></tr>
+      <tr><td>FFFS 2017:11</td><td>FI's regulations, original text and consolidation through FFFS 2024:4</td><td class="num">57</td><td>2017-08-01 to 2027-07-09*</td></tr>
+      <tr><td>AMLR (EU) 2024/1624</td><td>All articles, English and Swedish</td><td class="num">180</td><td>from 2027-07-10</td></tr>
+      <tr><td>AMLA draft guideline, Art. 26(5)</td><td>Paragraphs of the ongoing-monitoring consultation paper</td><td class="num">95</td><td>from 2026-06-03</td></tr>
+      <tr><td>FI decisions</td><td>Trustly 2022, Länsförsäkringar Bank 2022, SEB order 2020, page by page</td><td class="num">91</td><td>from decision date</td></tr>
+      <tr><td>Bill prop. 2016/17:173</td><td>Preparatory works for the Swedish act, page by page</td><td class="num">1,022</td><td>from 2017-03-30</td></tr>
+      <tr><td><b>Curated catalogue</b></td><td>51 provisions picked in rounds 2–3 for alert narratives, tagged on the same rows</td><td class="num">66</td><td></td></tr>
+    </tbody>
+  </table></div>
+  <p class="meta">* Assumed end date. The rounds took 9 July 2027 as the last day of the Swedish act; no repeal act has been checked.</p>
+</section>
+
+<section>
+  <span class="eyebrow">Limits</span>
+  <h2>What does not work yet</h2>
+  <div class="todo">
+    <div><b>English questions about Swedish-only law</b><span>Q03 and Q04 on tipping-off fail in every setup. Planned fix: store an English summary with each Swedish provision.</span></div>
+    <div><b>Version choice is lightly tested</b><span>Only four questions concern a section with several wordings. More are needed.</span></div>
+    <div><b>Some version dates are approximate</b><span>lagen.nu orders versions by act number, so a few sections start weeks or months late. No test question depends on them.</span></div>
+    <div><b>The test questions are mine</b><span>All 32 were written from the research. None has been checked by you yet.</span></div>
+  </div>
+</section>
+
+<section class="ask">
+  <span class="eyebrow">Your part</span>
+  <h3>Review ten test questions</h3>
+  <p><code>research/round4/partb/review-questions.md</code> lists ten questions with the expected answers. For each one, say whether it is the kind of question the tool will face, and what kind is missing. No legal judgement is needed.</p>
+  <p class="meta">After that, the next tests are the English summaries for Swedish provisions, more questions on sections with several wordings, and a local model that writes the narrative on top of the search.</p>
+</section>
+
+</div>
+
+<script>
+const EX = [{"qid": "Q01", "date": "2026-03-02", "q": "Which provision obliges a bank to examine a transaction flagged by its monitoring system and decide whether there are reasonable grounds to suspect money laundering?", "ans": "Swedish AML Act 4 kap. 2 §: if deviations or suspicious activities are noticed, the entity shall, through enhanced customer due diligence and other necessary measures, assess whether there are reasonable grounds to suspect money laundering (orchestrator's translation). Before 2027-07-10 the Swedish act applies.", "gold": [["SFS 2017:630", "4 kap. 2 §"]], "ms": 333, "law": [{"doc": "SFS 2017:630", "ref": "4 kap. 2 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "2 § Om avvikelser eller misstänkta aktiviteter eller transaktioner uppmärksammas enligt 1 § eller på annat sätt, ska en verksamhetsutövare genom skärpta åtgärder för kundkännedom enligt 3 kap. 16 § och andra nödvändiga åtgärder bedöma om det finns skälig grund att misstänka att det är fråga om penni"}, {"doc": "FFFS 2017:11", "ref": "4 kap. 1 §", "version": "FFFS 2017:11", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "Ett företags system enligt 4 kap. 7 § lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism ska vara elektroniskt eller manuellt. Företaget ska se till att systemet är utformat så att uppgifterna kan lämnas i ett digitalt, strukturerat och bearbetningsbart format. Företaget ska"}, {"doc": "SFS 2017:630", "ref": "4 kap. 1 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "1 § En verksamhetsutövare ska övervaka pågående affärsförbindelser och bedöma enstaka transaktioner i syfte att upptäcka aktiviteter och transaktioner som 1. avviker från vad verksamhetsutövaren har anledning att räkna med utifrån den kännedom om kunden som verksamhetsutövaren har, 2. avviker från v"}, {"doc": "SFS 2017:630", "ref": "4 kap. 7 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "7 § En verksamhetsutövare ska ha ett system för att snabbt och fullständigt kunna lämna uppgifter om huruvida verksamhetsutövaren under de senaste fem åren har haft en affärsförbindelse med en viss person och, om så skulle vara fallet, om förbindelsens art."}, {"doc": "SFS 2017:630", "ref": "3 kap. 3 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "3 § En verksamhetsutövare får inte utföra en transaktion om det på skälig grund kan misstänkas att den utgör ett led i penningtvätt eller finansiering av terrorism. Om en rapport har lämnats till Polismyndigheten enligt 4 kap. 3 § ska verksamhetsutövaren även beakta den information som Polismyndighe"}], "mat": [{"doc": "FI Länsförsäkringar Bank 2022", "ref": "p. 5", "version": "dnr 21-15795", "from": "2022-12-13", "to": "9999-12-31", "cat": false, "text": "FI Dnr 21-15795 bestämma med utgångpunkt i den allmänna riskbedömningen och bankens kännedom om kunden. Enligt penningtvättslagen är en bank också skyldig att övervaka pågående affärsförbindelser och bedöma enstaka transaktioner för att upptäcka avvikande aktiviteter och transaktioner. Övervakningen"}, {"doc": "FI SEB order 2020", "ref": "p. 4", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": false, "text": "FI Dnr 18-19413 närmare analys kvarstår, ska uppgifter om alla omständigheter som kan tyda på penningtvätt eller finansiering av terrorism utan dröjsmål lämnas till Finanspolisen, som inom Polismyndigheten ansvarar för underrättelseverksamhet på området. 3 Finansinspektionens iakttagelser och bedömn"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 135", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "2. ett belopp motsvarande en Prop. 2016/17:173 miljon euro. Bilaga 4 Vid ingripande enligt 32 a § får avgiften inte bestämmas till ett lägre belopp än 5 000 kronor. Avgiften tillfaller staten. 34 b § Vid beslut enligt 32 b § ska Revisorsnämnden tillämpa bestäm- melserna om sanktionsförelägg- ande i "}, {"doc": "Prop. 2016/17:173", "ref": "p. 81", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "en person som avses i 3 a § andra Prop. 2016/17:173 stycket. En disciplinär åtgärd enligt första stycket får vidtas endast om överträdelsen är allvarlig, upp- repad eller systematisk och personen i fråga uppsåtligen eller av grov oaktsamhet orsakat över- trädelsen. En disciplinär åtgärd enligt först"}, {"doc": "Prop. 2016/17:173", "ref": "p. 289", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "utföras oftare än vad som är fallet enligt gällande rätt, enligt vilken det Prop. 2016/17:173 endast är misstänkta transaktioner som ska granskas. Det bör dock framhållas att kravet på att uppmärksamma avvikande aktiviteter inte innebär att verksamhetsutövare alltid måste genomföra skärpta åtgärder "}]}, {"qid": "Q02", "date": "2028-03-01", "q": "Which provision obliges a bank to examine a transaction flagged by its monitoring system and decide whether there are reasonable grounds to suspect money laundering?", "ans": "AMLR Art. 69(2): obliged entities shall assess transactions or activities against any relevant fact and information known to them, and may prioritise that assessment. Applies from 2027-07-10.", "gold": [["AMLR 2024/1624", "Art. 69"]], "ms": 83, "law": [{"doc": "AMLR 2024/1624", "ref": "Art. 34", "version": "32024R1624", "from": "2027-07-10", "to": "9999-12-31", "cat": true, "text": "1. In the cases referred to in Articles 29, 30, 31 and 36 to 46, as well as in other cases of higher risk that are identified by obliged entities pursuant to Article 20(2), second subparagraph, obliged entities shall apply enhanced due diligence measures to manage and mitigate such risks appropriate"}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 15", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "15. In case of detection of unusual or suspicious transactions and activities, obliged entities should take the necessary action in accordance with Article 69 of AMLR. 22 CONSULTATION PAPER ON DRAFT GUIDELINES ON ONGOING MONITORING OF A BUSINESS RELATIONSHIP UNDER ARTICLE 26(5) OF REGULATION (EU) 20"}, {"doc": "AMLR 2024/1624", "ref": "Art. 69", "version": "32024R1624", "from": "2027-07-10", "to": "9999-12-31", "cat": true, "text": "1. Obliged entities, and, where applicable, their directors and employees, shall cooperate fully with the FIU by promptly: (a) reporting to the FIU, on their own initiative, where the obliged entity knows, suspects or has reasonable grounds to suspect that funds or activities, regardless of the amou"}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 34", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "34. Obliged entities should ensure that their monitoring framework, including transaction and activity monitoring processes and controls, is based on their business-wide risk assessment and: a) Leverages systems and processes required by other Union legislation, such as Regulation (EU) 2023/1113 or "}, {"doc": "AMLR 2024/1624", "ref": "Art. 77", "version": "32024R1624", "from": "2027-07-10", "to": "9999-12-31", "cat": true, "text": "1. Obliged entities shall retain the following documents and information: (a) a copy of the documents and information obtained in the performance of customer due diligence pursuant to Chapter III, including information obtained through electronic identification means; (b) a record of the assessment "}], "mat": [{"doc": "FI Länsförsäkringar Bank 2022", "ref": "p. 5", "version": "dnr 21-15795", "from": "2022-12-13", "to": "9999-12-31", "cat": false, "text": "FI Dnr 21-15795 bestämma med utgångpunkt i den allmänna riskbedömningen och bankens kännedom om kunden. Enligt penningtvättslagen är en bank också skyldig att övervaka pågående affärsförbindelser och bedöma enstaka transaktioner för att upptäcka avvikande aktiviteter och transaktioner. Övervakningen"}, {"doc": "FI SEB order 2020", "ref": "p. 4", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": false, "text": "FI Dnr 18-19413 närmare analys kvarstår, ska uppgifter om alla omständigheter som kan tyda på penningtvätt eller finansiering av terrorism utan dröjsmål lämnas till Finanspolisen, som inom Polismyndigheten ansvarar för underrättelseverksamhet på området. 3 Finansinspektionens iakttagelser och bedömn"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 135", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "2. ett belopp motsvarande en Prop. 2016/17:173 miljon euro. Bilaga 4 Vid ingripande enligt 32 a § får avgiften inte bestämmas till ett lägre belopp än 5 000 kronor. Avgiften tillfaller staten. 34 b § Vid beslut enligt 32 b § ska Revisorsnämnden tillämpa bestäm- melserna om sanktionsförelägg- ande i "}, {"doc": "Prop. 2016/17:173", "ref": "p. 81", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "en person som avses i 3 a § andra Prop. 2016/17:173 stycket. En disciplinär åtgärd enligt första stycket får vidtas endast om överträdelsen är allvarlig, upp- repad eller systematisk och personen i fråga uppsåtligen eller av grov oaktsamhet orsakat över- trädelsen. En disciplinär åtgärd enligt först"}, {"doc": "Prop. 2016/17:173", "ref": "p. 289", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "utföras oftare än vad som är fallet enligt gällande rätt, enligt vilken det Prop. 2016/17:173 endast är misstänkta transaktioner som ska granskas. Det bör dock framhållas att kravet på att uppmärksamma avvikande aktiviteter inte innebär att verksamhetsutövare alltid måste genomföra skärpta åtgärder "}]}, {"qid": "Q14", "date": "2026-04-10", "q": "Alert on a retail customer: 14 incoming Swish payments of SEK 4,900 from different senders within three days, forwarded abroad the same day. The analyst closed the alert with the standard comment 'known customer, no suspicion' and took no further steps. What is the legal ground for requiring a proper examination of this alert?", "ans": "Swedish AML Act 4 kap. 2 § (examination of deviations). FI's Trustly decision p. 38 is the enforcement precedent for alerts dismissed with a generic comment (not scored).", "gold": [["SFS 2017:630", "4 kap. 2 §"]], "ms": 79, "law": [{"doc": "SFS 2017:630", "ref": "4 kap. 2 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "2 § Om avvikelser eller misstänkta aktiviteter eller transaktioner uppmärksammas enligt 1 § eller på annat sätt, ska en verksamhetsutövare genom skärpta åtgärder för kundkännedom enligt 3 kap. 16 § och andra nödvändiga åtgärder bedöma om det finns skälig grund att misstänka att det är fråga om penni"}, {"doc": "FFFS 2017:11", "ref": "7 kap. 1 §", "version": "FFFS 2017:11", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "Ett företag ska årligen lämna uppgifter till Finansinspektionen om 1. den verksamhet som företaget bedriver, 2. företagets riskbedömning och rutiner, 3. företagets åtgärder för kundkännedom, 4. företagets övervakning och rapportering enligt 4 kap. lagen (2017:630) om åtgärder mot penningtvätt och fi"}, {"doc": "SFS 2017:630", "ref": "3 kap. 3 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "3 § En verksamhetsutövare får inte utföra en transaktion om det på skälig grund kan misstänkas att den utgör ett led i penningtvätt eller finansiering av terrorism. Om en rapport har lämnats till Polismyndigheten enligt 4 kap. 3 § ska verksamhetsutövaren även beakta den information som Polismyndighe"}, {"doc": "SFS 2017:630", "ref": "8 kap. 1 §", "version": "SFS 2025:603", "from": "2025-07-01", "to": "2026-06-30", "cat": false, "text": "1 § Regeringen eller den myndighet som regeringen bestämmer får meddela föreskrifter om 1. undantag för vissa speltjänster från tillämpning av lagen eller bestämmelser i den, 2. innehållet i och omfattningen av den allmänna riskbedömningen enligt 2 kap. 1 § och om faktorer som kan tyda på låg eller "}, {"doc": "SFS 2017:630", "ref": "2 kap. 5 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "5 § Som omständigheter som kan tyda på att risken för penningtvätt eller finansiering av terrorism är hög kan verksamhetsutövaren beakta bland annat att 1. kundens ägarstruktur framstår som ovanlig eller alltför komplicerad för dess verksamhet, 2. kunden bedriver kontantintensiv verksamhet, 3. kunde"}], "mat": [{"doc": "Prop. 2016/17:173", "ref": "p. 231", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "innebörd saknas i gällande rätt och måste således införas i den nya penningtvättslagen. Som Svenska Bankföreningen anger gäller kraven på att vidta åtgärder för kundkännedom endast den verksamhetsutövare som har betalningsavsändaren som kund. Om överföringen sker inom ramen för en redan etablerad af"}, {"doc": "FI SEB order 2020", "ref": "p. 7", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": true, "text": "FI Dnr 18-19413 och transaktionerna i syfte att upptäcka aktiviteter och transaktioner som avviker från denna förväntansbild. Denna tolkning får också stöd i förarbetena, där det uttalas att underlaget för att bedöma vad som är avvikande varierar med omfattningen av kunskapen som verksamhetsutövaren"}, {"doc": "FI Trustly 2022", "ref": "p. 38", "version": "dnr 20-20967", "from": "2022-02-22", "to": "9999-12-31", "cat": true, "text": "FI dnr 20-20967 Finansinspektionen konstaterar att regelverket ställer krav på att ett betalningsinstituts inriktning och omfattning av övervakningen ska bestämmas med beaktande av de risker som identifierats i den allmänna riskbedömningen. Mot bakgrund av vad som anförts ovan bedömer Finansinspekti"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 135", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "2. ett belopp motsvarande en Prop. 2016/17:173 miljon euro. Bilaga 4 Vid ingripande enligt 32 a § får avgiften inte bestämmas till ett lägre belopp än 5 000 kronor. Avgiften tillfaller staten. 34 b § Vid beslut enligt 32 b § ska Revisorsnämnden tillämpa bestäm- melserna om sanktionsförelägg- ande i "}, {"doc": "Prop. 2016/17:173", "ref": "p. 250", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 har om kunden, dennes affärs- och riskprofil och, om det behövs, varifrån kundens ekonomiska medel kommer. Handlingar, uppgifter och upplysningar rörande kontrollen ska hållas aktuella. I 3 kap. 1 § anges att verksamhetsutövare ska granska transaktioner för att kunna upptäcka sådan"}]}, {"qid": "Q20", "date": "2026-10-01", "q": "We want to close low-risk alerts automatically without an analyst. Under what conditions would the supervisory guidance allow automated closing?", "ans": "AMLA draft paras 78-79: only where automated analysis shows no suspicious or unusual activity or other material risk indicators; decision logic documented; human oversight including sampling.", "gold": [["AMLA draft GL Art. 26(5)", "para 78"], ["AMLA draft GL Art. 26(5)", "para 79"]], "ms": 69, "law": [{"doc": "AMLA draft GL Art. 26(5)", "ref": "para 78", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": true, "text": "78. Obliged entities that use automated mechanisms to close monitoring outputs should ensure that these mechanisms are only applied to cases which, following automated analysis, do not indicate suspicious or unusual transactions and activities or other material ML/TF risk indicators. Such mechanisms"}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 87", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": true, "text": "87. Obliged entities should assess whether the use of automated or advanced analytical tools, including algorithms, machine learning, artificial intelligence and other innovative technologies, would enhance the effective identification and escalation of ML/TF risks within their monitoring framework."}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 28", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "28. Having regard to the nature, risks and complexity of their business, as well as the size of the obliged entity and overall business‑wide risk assessment, obliged entities should assess whether automated or semi-automated systems and processes, including the use of advanced analytical tools, are "}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 48", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": true, "text": "48. Obliged entities that use automated or semi-automated monitoring processes and controls should ensure that their rules, scenarios, thresholds and, where relevant, models or behavioural baselines are clearly defined and capable of detecting the relevant ML/FT risks, taking into account relevant t"}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 20", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "20. One of the considerations in adjusting the depth and intensity of a periodic review is when a business relationship exists but no new activity has occurred since the last customer information update, and no new services or products have been offered to the customer. Where, in a business relation"}], "mat": [{"doc": "FI SEB order 2020", "ref": "p. 9", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": true, "text": "FI Dnr 18-19413 3.2.3 Finansinspektionens bedömning Finansinspektionen finner det klarlagt att SEB AB:s scenarier stängs av automatiskt när ett larm genereras och att det därmed sker direkt och oavsett om larmet har utretts. Avstängningen av övervakningsscenarierna kräver således inte att banken för"}, {"doc": "FI SEB order 2020", "ref": "p. 7", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": true, "text": "FI Dnr 18-19413 och transaktionerna i syfte att upptäcka aktiviteter och transaktioner som avviker från denna förväntansbild. Denna tolkning får också stöd i förarbetena, där det uttalas att underlaget för att bedöma vad som är avvikande varierar med omfattningen av kunskapen som verksamhetsutövaren"}, {"doc": "Prop. 2016/17:173", "ref": "p. 210", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 210 Den möjlighet att göra undantag från kravet på dokumenterade riskbedömningar som följer av artikel 8.2 i direktivet bör utnyttjas. Sådana undantag ska kunna meddelas av regeringen eller den myndighet som regeringen bestämmer. Möjligheten till ett sådant undantag skapar förutsät"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 110", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 Bilaga 4 Förslag till lag om ändring i lotterilagen (1994:1000) Härigenom föreskrivs i fråga om lotterilagen (1994:1000) dels att 1, 45 och 59 §§ ska ha följande lydelse, dels att rubriken närmast före 10 § ska lyda ”Allmänna förutsättningar för tillstånd och registrering”, dels at"}, {"doc": "FI Länsförsäkringar Bank 2022", "ref": "p. 5", "version": "dnr 21-15795", "from": "2022-12-13", "to": "9999-12-31", "cat": false, "text": "FI Dnr 21-15795 bestämma med utgångpunkt i den allmänna riskbedömningen och bankens kännedom om kunden. Enligt penningtvättslagen är en bank också skyldig att övervaka pågående affärsförbindelser och bedöma enstaka transaktioner för att upptäcka avvikande aktiviteter och transaktioner. Övervakningen"}]}, {"qid": "Q17", "date": "2026-09-01", "q": "Alerts in our system can be dismissed with a pre-written standard comment. Has a Swedish supervisor sanctioned a firm for closing alerts this way?", "ans": "FI decision against Trustly, 2022-02-22, pp. 38-39: seven of ten sampled alerts dismissed with the same general comment, which also appeared in the procedures as a suggested comment; eight of ten inadequately examined.", "gold": [["FI Trustly 2022", "p. 38"], ["FI Trustly 2022", "p. 39"]], "ms": 70, "law": [{"doc": "SFS 2017:630", "ref": "4 kap. 2 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "2 § Om avvikelser eller misstänkta aktiviteter eller transaktioner uppmärksammas enligt 1 § eller på annat sätt, ska en verksamhetsutövare genom skärpta åtgärder för kundkännedom enligt 3 kap. 16 § och andra nödvändiga åtgärder bedöma om det finns skälig grund att misstänka att det är fråga om penni"}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 29", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "29. To identify events or circumstances that trigger a review and, where relevant, an update to the existing customer information, obliged entities may refer to: 26 CONSULTATION PAPER ON DRAFT GUIDELINES ON ONGOING MONITORING OF A BUSINESS RELATIONSHIP UNDER ARTICLE 26(5) OF REGULATION (EU) 2024/162"}, {"doc": "SFS 2017:630", "ref": "8 kap. 1 §", "version": "SFS 2026:1075 (current)", "from": "2026-07-01", "to": "2027-07-09", "cat": false, "text": "1 § Regeringen eller den myndighet som regeringen bestämmer får meddela föreskrifter om 1. undantag för vissa speltjänster från tillämpning av lagen eller bestämmelser i den, 2. innehållet i och omfattningen av den allmänna riskbedömningen enligt 2 kap. 1 § och om faktorer som kan tyda på låg eller "}, {"doc": "AMLA draft GL Art. 26(5)", "ref": "para 84", "version": "CP 2026-06-03", "from": "2026-06-03", "to": "9999-12-31", "cat": false, "text": "84. Obliged entities should consider, in assessing effectiveness, the extent to which their monitoring framework produces outcomes that are relevant, risk-based and capable of supporting the identification and reporting of ML/TF risks. Effectiveness should not be assessed solely by reference to aler"}, {"doc": "SFS 2017:630", "ref": "2 kap. 12 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "12 § Om kraven i 10 eller 11 § inte kan uppfyllas i fråga om ett dotterföretag utanför EES på grund av bestämmelser i hemviststaten, ska en verksamhetsutövare som avses i 9 § första stycket vidta åtgärder för att effektivt hantera den ökade risken för penningtvätt och finansiering av terrorism som d"}], "mat": [{"doc": "FI SEB order 2020", "ref": "p. 9", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": true, "text": "FI Dnr 18-19413 3.2.3 Finansinspektionens bedömning Finansinspektionen finner det klarlagt att SEB AB:s scenarier stängs av automatiskt när ett larm genereras och att det därmed sker direkt och oavsett om larmet har utretts. Avstängningen av övervakningsscenarierna kräver således inte att banken för"}, {"doc": "FI SEB order 2020", "ref": "p. 7", "version": "18-19413", "from": "2020-06-25", "to": "9999-12-31", "cat": true, "text": "FI Dnr 18-19413 och transaktionerna i syfte att upptäcka aktiviteter och transaktioner som avviker från denna förväntansbild. Denna tolkning får också stöd i förarbetena, där det uttalas att underlaget för att bedöma vad som är avvikande varierar med omfattningen av kunskapen som verksamhetsutövaren"}, {"doc": "FI Trustly 2022", "ref": "p. 38", "version": "dnr 20-20967", "from": "2022-02-22", "to": "9999-12-31", "cat": true, "text": "FI dnr 20-20967 Finansinspektionen konstaterar att regelverket ställer krav på att ett betalningsinstituts inriktning och omfattning av övervakningen ska bestämmas med beaktande av de risker som identifierats i den allmänna riskbedömningen. Mot bakgrund av vad som anförts ovan bedömer Finansinspekti"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 11", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 Bilaga 1 L 141/82 Europeiska unionens officiella tidning 5.6.2015 SV och unionens motåtgärder riskerar att fragmenteras. Detta direktiv bör därför föreskriva en rad administrativa sanktioner och åtgärder tillgängliga för medlemsstaterna åtminstone vid allvarliga, upprepade eller sy"}, {"doc": "Prop. 2016/17:173", "ref": "p. 401", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Tillsynsmyndigheten ska kunna förelägga en verksamhetsutövare att upphöra med verksamheten vid överträdelser av penningtvättslagen eller föreskrifter som meddelats med stöd av den lagen som är allvarliga, upprepade eller systematiska. Regeringens bedömning: Det krävs inga särskilda lagstiftnings- åt"}]}, {"qid": "Q03", "date": "2022-06-01", "q": "Which provision forbids telling the customer that their transactions are being examined for possible money laundering?", "ans": "Swedish AML Act 4 kap. 9 § in the wording of SFS 2021:903 (in force 2021-11-10 to 2022-12-31): the natural or legal person, its board members or employees may not disclose that an assessment under 2 § is being carried out.", "gold": [["SFS 2017:630", "4 kap. 9 §"]], "ms": 90, "law": [{"doc": "SFS 2017:630", "ref": "3 kap. 1 §", "version": "SFS 2019:608", "from": "2019-11-01", "to": "2027-07-09", "cat": false, "text": "1 § En verksamhetsutövare får inte etablera eller upprätthålla en affärsförbindelse eller utföra en enstaka transaktion, om verksamhetsutövaren inte har tillräcklig kännedom om kunden för att kunna 1. hantera risken för penningtvätt eller finansiering av terrorism som kan förknippas med kundrelation"}, {"doc": "FFFS 2017:11", "ref": "2 kap. 3 §", "version": "FFFS 2017:11", "from": "2017-08-01", "to": "2027-07-09", "cat": false, "text": "Bestämmelser om ett företags rutiner för informationsutbyte finns i 2 kap. 9 § andra stycket lagen (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism. Rutinerna ska omfatta hur information får delas inom koncernen om kundkännedom, konto- och transaktionsinformation och annan relev"}, {"doc": "SFS 2017:630", "ref": "4 kap. 2 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "2 § Om avvikelser eller misstänkta aktiviteter eller transaktioner uppmärksammas enligt 1 § eller på annat sätt, ska en verksamhetsutövare genom skärpta åtgärder för kundkännedom enligt 3 kap. 16 § och andra nödvändiga åtgärder bedöma om det finns skälig grund att misstänka att det är fråga om penni"}, {"doc": "SFS 2017:630", "ref": "3 kap. 3 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "3 § En verksamhetsutövare får inte utföra en transaktion om det på skälig grund kan misstänkas att den utgör ett led i penningtvätt eller finansiering av terrorism. Om en rapport har lämnats till Polismyndigheten enligt 4 kap. 3 § ska verksamhetsutövaren även beakta den information som Polismyndighe"}, {"doc": "SFS 2017:630", "ref": "4 kap. 1 §", "version": "SFS 2017:630", "from": "2017-08-01", "to": "2027-07-09", "cat": true, "text": "1 § En verksamhetsutövare ska övervaka pågående affärsförbindelser och bedöma enstaka transaktioner i syfte att upptäcka aktiviteter och transaktioner som 1. avviker från vad verksamhetsutövaren har anledning att räkna med utifrån den kännedom om kunden som verksamhetsutövaren har, 2. avviker från v"}], "mat": [{"doc": "Prop. 2016/17:173", "ref": "p. 300", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 besked från Polismyndigheten om att en anmäld transaktion inte utgjort ett led i penningtvätt eller finansiering av terrorism kan affärsförbindel- sen förstås också fortgå. Genom förslaget i avsnitt 8.5 anser regeringen att verksamhetsutövare ges tillräcklig vägledning om i vilka s"}, {"doc": "Prop. 2016/17:173", "ref": "p. 81", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "en person som avses i 3 a § andra Prop. 2016/17:173 stycket. En disciplinär åtgärd enligt första stycket får vidtas endast om överträdelsen är allvarlig, upp- repad eller systematisk och personen i fråga uppsåtligen eller av grov oaktsamhet orsakat över- trädelsen. En disciplinär åtgärd enligt först"}, {"doc": "Prop. 2016/17:173", "ref": "p. 521", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Paragrafen har i allt väsentligt utformats i enlighet med Lagrådets förslag. Övervägandena finns i avsnitt 8.5. 3 § Paragrafen genomför artikel 35 i direktivet och motsvarar delvis 3 kap. 1 § tredje stycket i 2009 års penningtvättslag. Paragrafen innehåller bestämmelser om verksamhetsutövares skyldi"}, {"doc": "Prop. 2016/17:173 del 2", "ref": "p. 135", "version": "del 2", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "2. ett belopp motsvarande en Prop. 2016/17:173 miljon euro. Bilaga 4 Vid ingripande enligt 32 a § får avgiften inte bestämmas till ett lägre belopp än 5 000 kronor. Avgiften tillfaller staten. 34 b § Vid beslut enligt 32 b § ska Revisorsnämnden tillämpa bestäm- melserna om sanktionsförelägg- ande i "}, {"doc": "Prop. 2016/17:173", "ref": "p. 302", "version": "del 1", "from": "2017-03-30", "to": "9999-12-31", "cat": false, "text": "Prop. 2016/17:173 vidarebefordras, kommer att vidarebefordras eller har vidarebefordrats i enlighet med artiklarna 33 eller 34, eller att en analys avseende penningtvätt eller finansiering av terrorism pågår eller kan komma att utföras (artikel 39.1). Artikeln motsvaras av 3 kap. 4 § första stycket "}]}];
+const NOTES = {
+  Q01: "Before 10 July 2027, so only the Swedish act and FFFS can come back from the binding texts.",
+  Q02: "The same question as Q01, dated 2028. The Swedish act is filtered out and the EU article comes back instead.",
+  Q14: "An alert description in plain words. The search finds the provision and FI's Trustly decision as precedent.",
+  Q20: "A design question for the tool itself, answered from the AMLA draft guideline.",
+  Q17: "A precedent question. The answer sits in the supporting list, where Trustly p. 38 comes third after SEB's order on alerts that switched scenarios off.",
+  Q03: "A failure. The Swedish tipping-off ban uses words like “röja” that an English question never contains, and the EU article that matches is correctly excluded by the date."
+};
+const LABEL = { Q01: "Examine an alert, 2026", Q02: "Same question, 2028", Q14: "Swish structuring alert", Q20: "Automatic closing", Q17: "Stock-comment precedent", Q03: "Tipping-off, 2022 (miss)" };
+
+function esc(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c])); }
+function isGold(q, r) { return q.gold.some(g => g[0] === r.doc && g[1] === r.ref); }
+function found(q) { return [...q.law, ...q.mat].some(r => isGold(q, r)); }
+
+const tabs = document.getElementById("tabs"), caseEl = document.getElementById("case");
+EX.forEach((q, i) => {
+  const b = document.createElement("button");
+  b.className = "tab"; b.id = "tab-" + q.qid; b.setAttribute("role", "tab");
+  b.innerHTML = `<span class="dot${found(q) ? "" : " miss"}"></span>${esc(LABEL[q.qid] || q.qid)}`;
+  b.addEventListener("click", () => show(i));
+  tabs.appendChild(b);
+});
+
+function lane(q, rows, title) {
+  return `<div class="lane"><h4>${title}</h4>` + rows.map((r, i) => {
+    const g = isGold(q, r);
+    const to = r.to === "9999-12-31" ? "open" : r.to;
+    return `<div class="hit${g ? " gold" : ""}"><span class="rk">${i + 1}</span><div class="body">
+      <div class="ttl"><span class="ref">${esc(r.ref)}</span><span class="doc">${esc(r.doc)}</span>${g ? '<span class="tag g">expected</span>' : ""}${r.cat ? '<span class="tag">catalogue</span>' : ""}</div>
+      <span class="ver">${esc(r.version)} · ${r.from} → ${to}</span>
+      <span class="txt">${esc(r.text)}</span></div>
+      <button class="more" type="button">Show more</button></div>`;
+  }).join("") + `</div>`;
+}
+
+function show(i) {
+  const q = EX[i];
+  [...tabs.children].forEach((b, j) => b.setAttribute("aria-selected", j === i ? "true" : "false"));
+  const ok = found(q);
+  const era = q.date >= "2027-07-10" ? "AMLR applies" : "Swedish AML act applies";
+  caseEl.innerHTML = `<div class="case-head">
+      <div class="chips"><span class="chip">${q.qid}</span><span class="chip date">date ${q.date}</span><span class="chip date">${era}</span><span class="chip ${ok ? "ok" : "bad"}">${ok ? "expected answer found" : "expected answer not found"}</span></div>
+      <p class="case-q">${esc(q.q)}</p>
+      <p class="expect"><b>Expected:</b> ${esc(q.ans)}</p>
+      <p class="note">${esc(NOTES[q.qid] || "")}</p>
+    </div>
+    <div class="lanes">${lane(q, q.law, "Binding texts and guidance")}${lane(q, q.mat, "FI decisions and the bill")}</div>`;
+  caseEl.querySelectorAll(".hit").forEach(h => {
+    const btn = h.querySelector(".more");
+    btn.addEventListener("click", () => { h.classList.toggle("open"); btn.textContent = h.classList.contains("open") ? "Show less" : "Show more"; });
+  });
+  try { localStorage.setItem("ex-tab", String(i)); } catch (e) {}
+}
+let start = 0;
+try { const s = parseInt(localStorage.getItem("ex-tab"), 10); if (s >= 0 && s < EX.length) start = s; } catch (e) {}
+show(start);
+
+/* Chart: strict hits out of 32 */
+const ARMS = [
+  ["Keyword only", 9, 14, 17],
+  ["bge-m3 only", 7, 12, 17],
+  ["Qwen3-Embedding-4B only", 15, 22, 27],
+  ["Hybrid, bge-m3", 9, 15, 20],
+  ["Hybrid, Qwen", 13, 24, 26],
+  ["Hybrid, Qwen, two lists (chosen)", 20, 23, 27, true],
+  ["Hybrid, Qwen, catalogue only", 19, 25, 30],
+];
+const chart = document.getElementById("chart");
+const pct = n => (n / 32 * 100).toFixed(2) + "%";
+chart.innerHTML = ARMS.map(([n, a, b, c, best]) => `<div class="crow"><span class="lbl${best ? " best" : ""}">${n}</span>
+  <div class="cbar" role="img" aria-label="${n}: ${a} first, ${b} in top 5, ${c} in top 10 of 32">
+  <span class="b10" style="width:${pct(c)}"></span><span class="b5" style="width:${pct(b)}"></span><span class="b1" style="width:${pct(a)}"></span>
+  <em style="left:calc(${pct(c)} + 6px)">${a} · ${b} · ${c}</em></div></div>`).join("")
+  + `<div class="axis"><span></span><div class="axis-in">${[0, 8, 16, 24, 32].map(t => `<span style="left:${pct(t)}">${t}</span>`).join("")}</div></div>`;
+
+/* Version timeline for 4 kap. 9 § */
+const VS = [
+  ["2017:630", "2017-08-01", "2018-09-30"], ["2018:1221", "2018-10-01", "2019-10-31"],
+  ["2019:608", "2019-11-01", "2021-11-09"], ["2021:903", "2021-11-10", "2022-12-31"],
+  ["2022:1537", "2023-01-01", "2027-07-09"], ["AMLR Art. 73", "2027-07-10", "2029-12-31", "eu"]
+];
+const t0 = Date.parse("2017-08-01"), t1 = Date.parse("2029-12-31");
+const x = d => ((Date.parse(d) - t0) / (t1 - t0) * 100);
+const Q = "2023-06-01";
+const vt = document.getElementById("vt");
+vt.innerHTML = VS.map(([lab, a, b, eu]) => {
+  const on = !eu && a <= Q && Q <= b;
+  return `<div class="vt-seg${eu ? " eu" : ""}${on ? " hit" : ""}" style="left:${x(a)}%;width:calc(${x(b) - x(a)}% - 2px)" title="${lab}: ${a} to ${eu ? "open" : b}">${lab}</div>`;
+}).join("")
+  + ["2018", "2020", "2022", "2024", "2026", "2028"].map(y => `<span class="vt-tick" style="left:${x(y + "-01-01")}%">${y}</span>`).join("")
+  + `<div class="vt-q" style="left:${x(Q)}%"></div>`;
+</script>
