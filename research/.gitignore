@@ -1,0 +1,8 @@
+**/corpus/raw/
+**/tasks/*/dl/
+*.pdf
+*.bin
+*.npy
+*.whl
+__pycache__/
+.venv/

@@ -1,0 +1,9 @@
+{
+  "task_id": "04",
+  "status": "done",
+  "updated": "2026-10-13T18:55:00",
+  "calls_used": 0,
+  "done": ["C:\\Users\\maxim\\dev\\aml-prescreener\\research\\round2\\corpus\\fi-klarna-aml.txt"],
+  "queue": [],
+  "resume_notes": "Corpus file fully read; 22 findings written; summary.md written. No web calls needed."
+}

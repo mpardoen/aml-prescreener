@@ -1,0 +1,695 @@
+
+=== PDF page 1 ===
+Annual Report 2025
+
+Financial Intelligence Unit of Sweden
+
+The Swedish Police Authority
+
+March 2026
+
+                                                               1
+
+=== PDF page 2 ===
+Contents
+
+Foreword ................................................................................................................ 3
+Objectives .............................................................................................................. 4
+
+   FIU Sweden – an intelligence unit......................................................................................5
+
+Headline statistics ................................................................................................ 6
+Reports to the FIU ................................................................................................. 7
+
+   Poor data quality poses challenges ..................................................................................7
+   More rejected transactions in 2025 ..................................................................................8
+   Increase of registered entities ...........................................................................................8
+   Misuse of legal entities in focus.........................................................................................8
+
+Key activities.......................................................................................................... 9
+
+   Scaling impact through partnerships ...............................................................................9
+   Disseminating empowers others to act ........................................................................ 10
+   Recovering proceeds of crime ........................................................................................ 12
+   Feedback to improve report quality .............................................................................. 14
+
+Statistical annex.................................................................................................. 15
+
+                                                           2
+
+=== PDF page 3 ===
+FIU Sweden Annual Report 2025                                        Foreword
+
+Foreword
+
+    In 2025, several important steps were taken in the fight against money laundering and
+
+       terrorist financing. The need to combat the criminal economy has increasingly become a focus of
+       public debate, contributing to greater awareness of the risks associated with money laundering and
+       terrorist financing. Many obliged entities have improved their routines and control systems, and FIU
+       Sweden received suspicious activity reports from more entities than ever before.
+
+       Legislation continued to evolve, and in 2025, clearing houses became subject to supervision and
+       reporting obligations. This was a welcome addition, as was the introduction of licensing require-
+       ments for currency exchange services during the year. Further tightening of rules will follow the
+       entry into force of the Sixth Anti-Money Laundering Directive and the Anti-Money Laundering
+       Regulation in 2027. Preparations are well underway to ensure compliance with the new EU
+       framework, including adjusting the annual report to the requirements regarding feedback to
+       reporting entities. In recent years, FIU Sweden has been given a broader mandate in the work
+       against the criminal economy, going beyond its function as a financial intelligence unit. This
+       includes efforts to recover criminal proceeds, an effective way to counter organized crime and deter
+       reinvestment in criminal activities.
+
+       2025 also marked the launch year of the European Anti-Money Laundering Authority (AMLA),
+       tasked with coordinating and strengthening anti-money laundering and counter-terrorist financing
+       efforts at the EU level. FIU Sweden is represented on AMLA’s board, and a staff member is based
+       in Frankfurt, contributing to the development of the agency’s operations.
+
+       As risk awareness increases and many obliged entities strengthen their AML control system,
+       demand grows for enablers who can help criminal actors circumvent these systems. Another
+       consequence of more effective controls may be that criminals turn to entirely illegal channels
+       outside the regulated financial system. During the year, FIU Sweden placed particular focus on
+       large-scale money laundering in companies as well as on professional enablers, including
+       cryptocurrency exchange services that provide financial infrastructure for organized crime.
+
+       Criminal activity is complex and difficult to detect, making partnerships and information sharing
+       powerful tools in addressing these challenges. FIU Sweden has therefore prioritized developing
+       various forms of collaboration with both public authorities and private actors, both domestically and
+       internationally. At the beginning of 2025, a financial intelligence center was launched to serve as a
+       forum for enhanced cooperation between banks and authorities. FIU Sweden has played a key role
+       in establishing this center and led a project that resulted in extensive seizures of criminal assets and
+       the closure of a significant number of bank accounts due to suspected money laundering.
+
+       I am proud of what we and our partners have achieved in 2025, and I look forward to further stren-
+       gthening partnerships and information sharing in the years ahead. Deeper collaboration, additional
+       regulatory enhancements, and increased societal awareness of the criminal economy will provide us
+       with even better conditions to combat money laundering and terrorist financing in the future.
+
+Lena Palmklint
+
+Head of FIU Sweden
+
+                                                                  3
+
+=== PDF page 4 ===
+FIU Sweden Annual Report 2025                               Objectives
+
+Objectives
+
+All EU member states are required to have a financial       The reporting obligations cover, among others, banks
+intelligence unit (FIU). FIU Sweden is part of the          and payment service providers, as well as businesses
+intelligence unit within the National Operations            outside the financial sector, such as gaming companies,
+Department of the Swedish Police Authority. In 2025,        auditors, and accounting consultants. Certain govern-
+approximately 60 people worked at FIU Sweden.               ment agencies are also required to report to FIU
+                                                            Sweden if circumstances arise that may be linked to, or
+An FIU is tasked with preventing, detecting, and            constitute, money laundering or terrorist financing.
+effectively combating money laundering and terrorist
+financing. An important part of this work is to receive     In addition to receiving reports on suspicious trans-
+reports on suspected money laundering or terrorist          actions or activities, FIU Sweden also actively collects
+financing from businesses and other entities obligated      information from a variety of sources, including FIUs
+to report under the Anti-Money Laundering Act.1             in other countries. Based on this aggregated infor-
+                                                            mation, financial crime investigators work in various
+   FIU – Financial Intelligence Unit                        ways towards the overarching goal of combating illicit
+                                                            financial flows. Key activities include:
+     According to EU directives, member states shall
+     establish an FIU (Financial Intelligence Unit) to      • Collaboration with private sector actors and public
+     prevent, detect and effectively combat money              authorities to jointly identify and counter money
+     laundering and terrorist financing. Each FIU must be      laundering and terrorist financing.
+     operationally independent and autonomous,
+     meaning that the FIU should have the mandate and       • Dissemination of analyses and intelligence to other
+     capacity to freely carry out its tasks, including the     stakeholders in society who can take action based
+     ability to make independent decisions regarding the       on this information to prevent or combat crime.
+     analysis, request and dissemination of specific
+     information. FIU Sweden's activities are evaluated by  • Confiscation of criminal proceeds by imposing
+     the FATF (Financial Action Task Force), which may         restraint orders3 or otherwise identifying assets that
+     result in recommendations for action affecting the        may be subject to confiscation.
+     organization's strategic focus and priorities.2
+                                                            • Providing feedback to reporting entities to improve
+                                                               the quality of suspicious activity reports and
+                                                               increase the impact of reported information.
+
+                                                            The work carried out in 2025 in line with the activities
+                                                            above is described in more detail in the section Key
+                                                            activities.
+
+1 Act (2017:630) on measures against money laundering and terrorist financing, called the Anti-Money Laundering Act
+2 Article 32.1 of Directive (EU) 2015/849 of the European Parliament and of the Council of 20 May 2015 on the prevention of the use of
+
+  the financial system for the purposes of money laundering or terrorist financing, and amending Regulation (EU) No 648/2012
+3 Restraint orders involve temporarily freezing the funds in an account pending a decision from a prosecutor.
+
+                                                                           4
+
+=== PDF page 5 ===
+FIU Sweden Annual Report 2025                                 Objectives
+
+   FIU Sweden is tasked with preventing,                      FIU Sweden is often asked what a specific suspicious
+   detecting, and effectively combating money                 activity report has led to. This question can rarely be
+   laundering and terrorist financing.                        answered, as a single report usually constitutes only a
+                                                              small part of the information analysed within a broader
+FIU Sweden – an intelligence unit                             context.
+
+It is difficult to directly measure the impact of the key        FIU Sweden’s vision
+activities, as FIU Sweden’s primary role is to provide
+information for others to act upon. A common mis-                  The Swedish FIU is well-known and internationally
+conception is that FIU Sweden conducts criminal                    recognised for its work on combating money
+investigations, which is not the case. However, being              laundering and terrorist financing. Using technical
+an intelligence unit, FIU Sweden can contribute with               developments, innovative methods and close
+information that may lead to the initiation of a criminal          collaborations, we stop criminal flows of money.
+investigation or provide valuable input to ongoing
+investigations.
+
+                                                           5
+
+=== PDF page 6 ===
+FIU Sweden Annual Report 2025                                                                                   Headline statistics
+
+Headline statistics
+
+ 66,341                             4,866                                 272
+
+   SUSPICIOUS TRANSACTION             DISSEMINATION WITHIN SWEDEN         ENQUIRIES FROM SWEDISH
+          REPORTS (STRs)                + 1% compared to previous year             AUTHORITIES
+
++ 26% compared to previous year    263                                  - 27% compared to previous year
+
+ 9,757                             INCOMING INTERNATIONAL
+                                              ENQUIRIES
+       SUSPICIOUS ACTIVITY
+          REPORTS (SARs)         + 14% compared to previous year
+
++ 15% compared to previous year
+
+   12                                                                        3,233
+
+    STRATEGIC INTELLIGENCE                                                        DISSEMINATION TO OTHER COUNTRIES
+              REPORTS                                                                + 1 ,193% compared to previous year
+
+- 57% compared to previous year                                            46
+
+                                                                        PRESENTATIONS AND LECTURES
+                                                                        - 45% compared to previous year
+
+533 2,869                                                           200,159,206
+
+    OBLIGED ENTITIES THAT              REGISTERED OBLIGED                SEK TOTAL IN 133 RESTRAINT ORDERS
+      SUBMITTED REPORTS                        ENTITIES              + 160% compared to previous year’s amount
+                                                                      + 71% compared to previous year’s number
++ 7% compared to previous year  + 35% compared to previous year
+
+                                                                 6
+
+=== PDF page 7 ===
+FIU Sweden Annual Report 2025                                                      Reports to the FIU
+
+Reports to the FIU
+
+One of FIU Sweden’s most important tasks is to                 As in previous years, the majority of suspicious acti-
+receive reports on suspected activities or transactions.       vity reports came from businesses within the financial
+Businesses and professionals covered by anti-money             sector (see figure 1). The share of reports from banking
+laundering legislation are required to monitor their           and financial institutions decreased slightly in 2025,
+business relationships and transactions, and must report       primarily due to a significant increase in reporting from
+to the financial crime investigators if there are suspi-       payment service providers and crypto-asset service
+cions of money laundering or terrorist financing, or if        providers (see the statistical annex). The proportion of
+property is suspected to originate from criminal               reports from non-financial sectors remained unchanged
+activity. Certain authorities, including supervisory           compared to the previous year.
+authorities in the field, are also obligated to notify FIU
+Sweden when suspicions arise.                                  Figure 1. Number of reports in 2025 by industry
+
+Suspicious activity reporting has increased year on                                Other non-financial sectors 1%
+year, and in 2025, FIU Sweden received a total of
+76,098 suspicious activity reports, which was                  Gaming services 6%  Authorities 1%
+24 percent more than the previous year.
+                                                               Other financial     Banking and
+                                                               businesses 23%      financial
+                                                                                   institutions 69%
+
+Reporting in 2025
+
+66,341 (+26%)
+
+Number of suspicious transaction reports (STR)
+
+   9,757 (+15%)                                                Poor data quality poses challenges
+
+     Number of suspicious activity reports (SAR)               The number of reports alone does not reflect the value
+                                                               of the information received by FIU Sweden. Some
+   2,869 (+35%)                                                individual suspicious activity reports contain in-depth
+                                                               analyses involving a large number of individuals or
+     Number of registered obliged entities                     companies, while others are considerably more
+                                                               concise.
+   533 (+7%)
+                                                               Another factor affecting the information’s value is the
+     Number of obliged entities that submitted reports         data quality of the reports. Missing information or data
+                                                               that has been incorrectly submitted reduces the possi-
+      (Percentage change compared to previous year)            bility to make use of the report’s content and, in the
+                                                               worst case, can render it unusable.
+One explanation for the rising trend may be that many
+businesses have improved their systems and monitor-            One of the challenges regarding data quality is the lack
+ing routines, giving them better conditions to detect          of information on account holders. The majority of the
+anomalies. Another contributing factor could be the
+increased awareness of money laundering and terrorist
+financing risks in society.
+
+                                                            7
+
+=== PDF page 8 ===
+FIU Sweden Annual Report 2025                                    Reports to the FIU
+
+accounts reported in suspicious activity reports during          Increase of registered entities
+2025 lacked sufficient information to identify the
+account holder. For 41 percent of the reported                   Both FIU Sweden and supervisory authorities have on
+accounts, information about the account holder was               various occasions emphasized the importance of regis-
+entirely missing. Such deficiencies reduce the ability to        tering in the goAML reporting system. Registration
+uncover money laundering structures and detect                   enables access to information distributed by FIU
+connections between individuals or companies.                    Sweden and is a prerequisite for complying with the
+                                                                 requirement to report suspicions promptly to FIU
+   Missing account information in 2025                           Sweden. The requirement for promptness also applies
+                                                                 when FIU Sweden sends questions to obliged entities.
+   73% (72%)
+                                                                 During 2025, there was a clear increase the number of
+     of reported accounts lacked sufficient information to       registered entities in sectors outside the financial
+     reliably identify the account holder                        sector. In particular, law firms stand out, where the
+                                                                 number of registrations increased more than seven
+   41% (40%)                                                     times during the year. At the end of 2025, there were
+                                                                 171 registered law firms, compared to 23 the previous
+     of reported accounts had no information about the           year. Independent legal practitioners, accounting servi-
+     account holder at all                                       ces, and tax advisory firms are other sectors where the
+                                                                 number of registrations increased significantly.
+   2% (2%)
+                                                                    During 2025, there was a clear increase the
+     of reported accounts were missing account numbers              number of registered reporting entities in
+                                                                    sectors outside the financial sector.
+      Numbers in parentheses show the change compared to the
+      previous year.
+
+More rejected transactions in 2025                               Misuse of legal entities in focus
+
+FIU Sweden devotes significant effort to various forms           In recent years, FIU Sweden has prioritised efforts to
+of crime prevention. A key part of this work involves            combat large-scale money laundering through compa-
+identifying and communicating risks and red flags, so            nies, which was also the focus of several partnership
+that businesses and other reporting entities can prevent         initiatives in 2025. This emphasis on companies as
+and deter criminal activity.                                     tools for criminal activity is partly reflected in the
+                                                                 reporting. FIU Sweden’s analysis shows that around
+   In 2025, 11,632 of the reported transactions                  15 percent of the reports submitted in 2025 involved
+   had been rejected by the reporting entity.                    suspicions regarding companies. This percentage was
+                                                                 unchanged from 2024, but represents an increase of
+Businesses are required to report to FIU Sweden even             3 percentage points compared to the 2023 level.
+in cases where transactions have already been halted
+due to suspicions of money laundering or terrorist                  Around 15 percent of the reports submitted in
+financing by the reporting entity, an increase of nearly            2025 involved suspicions regarding companies.
+300 percent compared to the previous year. The trend
+is encouraging, although the number is still only a              FIU Sweden has long highlighted the risks of money
+small fraction of all suspicious transactions.                   laundering through corporate accounts and assesses
+                                                                 that there is still a significant level of underreporting
+                                                                 regarding such setups.
+
+                                                              8
+
+=== PDF page 9 ===
+FIU Sweden Annual Report 2025                                  Key activities
+
+Key activities
+
+Scaling impact through partnerships                            criminal methods. During the year, the working group
+                                                               conducted four thematic analyses focused on compa-
+One of the key activities in combating money laund-            nies as tools for crime. One analysis aimed to streng-
+ering and terrorist financing is collaboration with other      then the ability to identify, at the earliest possible
+stakeholders. During 2025, FIU Sweden placed                   stage, patterns indicating that a corporate account is
+significant emphasis on developing various forms of            being or could be used to funnel proceeds from crimi-
+partnerships, both nationally and internationally, with        nal activity—a practice carried out systematically in
+public authorities as well as private sector entities.         certain criminal environments.
+Financial crime and money laundering are often
+characterized by high complexity, cross-border                 During the year, FIU Sweden led several collaborative
+structures, and rapid transaction flows. Information is        projects with both supervisory authorities and credit
+frequently fragmented, and no single actor holds a             institutions, in accordance with the provisions set out
+complete picture of financial flows or criminal setups.        in Chapter 4a of the Anti-Money Laundering Act.
+Collaboration with relevant partners and countries             Examples include the Swedish Inspectorate of Auditors
+reduces the risk of information silos and provides             and the County Administrative Boards. The cooper-
+means for effectively detecting, preventing, and               ation has, among other things, focused on suspected
+deterring money laundering and terrorist financing.            enablers of large-scale money laundering within sec-
+Through partnerships, both the operational and                 tors under these authorities’ supervision. Thanks to this
+strategic capacity to combat crime is strengthened.            collaboration, the supervisory authorities have been
+                                                               able to focus their activities and take concrete actions,
+Both operational and strategic impact                          such as issuing sanctions or revoking authorizations.
+
+Collaboration has enhanced FIU Sweden’s ability to                FIU Sweden collaborated with both supervisory
+identify, analyze, and respond to suspected financial             authorities and credit institutions in 2025.
+crime, contributing to both operational and strategic
+effect. When information from businesses, authorities,         FIU Sweden also led a larger collaborative case invol-
+and international partners is combined, it enables faster      ving multiple credit institutions, targeting criminal
+action. It also generates a more accurate understanding        networks that systematically use companies, corporate
+of risks and threats—such as sectors exploited for             accounts, and fraudulent identities as tools for large-
+criminal purposes or emerging modus operandi. This,            scale money laundering. Companies with established
+in turn, increases the ability to identify vulnerabilities     bank accounts and credit rating are suspected of being
+in the financial system and can serve as a foundation          acquired solely for criminal purposes. Funds have sub-
+for developing both strategic and operational work,            sequently been layered through numerous companies
+including national risk assessments, proposals for             across multiple tiers and transferred abroad. As a result
+regulatory changes, or the selection and prioritization        of the collaboration, credit institutions have closed
+of operational cases.                                          bank accounts and terminated customer relationships.
+
+Strategic collaboration with banks within Samlit               Criminal proceeds are moved quickly across borders
+Financial Crime Prevention aims to understand,
+prevent, and counter money laundering and terrorist            Money laundering is adaptive and cross-border, with
+financing by jointly mapping different phenomena and           criminal proceeds rapidly transferred between different
+
+                                                            9
+
+=== PDF page 10 ===
+FIU Sweden Annual Report 2025                                  Key activities
+
+jurisdictions. Cooperation with other countries imp-           Disseminating empowers others to act
+roves operational opportunities to trace international
+transaction flows, identify foreign criminal actors, and       A central part of an FIU is the dissemination of
+enables parallel actions in multiple countries.                information. Analysis results and intelligence reports
+                                                               are shared with other parts of the Swedish Police
+At the strategic level, international engagement has           Authority and other law enforcement agencies,
+continued. Within the framework of public-private              enabling them to take action to combat or prevent
+partnerships, FIU Sweden participated in the European          crime. During the year, FIU Sweden strengthened its
+Financial Intelligence Private Public Partnership              international efforts by automating parts of the process
+(EFIPPP) together with European private financial              for sharing information from the money laundering
+actors and law enforcement agencies. One collabor-             registry with financial intelligence units (FIUs) in other
+ation theme in 2025 was the development of techno-             countries. This has significantly increased international
+logy to address future threats.                                dissemination. FIU Sweden has also initiated several
+                                                               projects, in collaboration with other parts of the
+Several countries have expressed interest in learning          Swedish Police Authority, to improve system support
+from Sweden’s partnership model under Chapter 4a of            with a view to enhance the efficiency of information
+the Anti-Money Laundering Act, introduced in 2023,             sharing with domestic recipients.
+where Sweden is considered a frontrunner. Within the
+Egmont Group Platform, financial intelligence units               Dissemination in 2025
+(FIUs) around the world share information and experi-
+ences. During the year, Swedish representatives partici-          4,419
+pated in discussions to align understanding of the
+framework for the Sixth Anti-Money Laundering                       Dissemination to other domestic intelligence units
+Directive.
+                                                                  3,233
+In 2025, FIU Sweden also collaborated with financial
+intelligence units and investigative authorities in other           Dissemination to other countries
+countries—including Norway, Denmark, Ireland, and
+the Netherlands—on networks active in the Nordic                  272
+region within so-called underground banking. These
+networks have offered their services to violent criminal            Dissemination following requests from authorities*
+actors involved in large-scale drug trafficking, both
+within and outside Europe. The work focused, among                163
+other things, on money couriers transporting cash and
+other valuables from the Nordic region to final                     Dissemination to ongoing criminal investigations
+destinations outside Europe. The collaboration has
+contributed to a clearer understanding of the networks’              * Authorised government agencies may request access to infor-
+structures and methods, and has also led to the arrest of               mation held by FIU Sweden, according to Section 3 of the Act
+key individuals within these networks.                                  (2022:613) on Financial Information in Crime Prevention
+
+Money laundering linked to sanctions violations is             A dissemination is typically based on multiple reports,
+another area where FIU Sweden initiated new collabo-           which is why the number of dissemination instances is
+ration during the year. The cooperation involves both          lower than the number of suspicious activity report
+banks and other authorities and aims to counter money          submitted to FIU Sweden. The statistics capture only
+laundering related to transactions suspected of breach-        dissemination that is formally sent in writing to a
+ing EU or UN sanctions regulations.                            specific recipient.
+
+                                                           10
+
+=== PDF page 11 ===
+FIU Sweden Annual Report 2025                                                  Key activities
+
+FIU Sweden does not investigate crimes, but it can            Information sharing with other countries
+provide intelligence that may lead to the initiation of a     increased dramatically by automating parts of
+preliminary investigation or support ongoing cases            the dissemination process.
+with valuable information. During the year, FIU
+Sweden also filed 92 crime reports.                        Dissemination may also involve sharing intelligence or
+                                                           situational assessments to enable other collaboration
+Figure 2. Dissemination recipients in 2025                 partners to act proactively or operationally against
+                                                           organized crime. Examples include information shared
+  The Swedish                  Other government            with the Police National Operational Centre (NDC) or
+Police Authority               agency cooperation          in cooperation with supervisory authorities.
+
+International                    Other law                 Strategic collaboration within Samlit Financial Crime
+parthers                       enforcement                 Prevention also results in various forms of dissemi-
+                                                           nation. FIU Sweden presents threat assessments and
+                                 agencies                  publishes reports that can be shared both nationally and
+                                                           internationally (see illustration on the next page).
+
+Dissemination to a broader audience
+
+To reach a wider audience, FIU Sweden also shares
+information in formats beyond individual intelligence
+reports directed to specific recipients. This may include
+published reports and presentations of analyses in vari-
+ous forums. During the year, for example, FIU Sweden
+published an analysis on underground banking4 in
+Sweden and presented the findings at the Swedish Anti
+Money Laundering Institute (SIMPT).
+
+FIU Sweden also published an assessment on the topic
+of terrorist financing.5 The assessment is based on
+reporting to FIU Sweden and other available infor-
+mation within the Swedish Police Authority. It high-
+lights, among other things, key methods used and
+cross-border challenges. It also contains descriptions of
+actor types who facilitate transactions, for example
+through companies or non-profit organizations, with
+the purpose of financing terrorism.
+
+4 Finanspolisen informerar – Underground banking i Sverige, August 2025
+5 Finanspolisen informerar – Finansiering av terrorism, March 2025
+
+                                                                           11
+
+=== PDF page 12 ===
+FIU Sweden Annual Report 2025                                  Key activities
+
+Examples of information-sharing in the context of strategic collaboration
+
+   Problem assessment – open version
+
+   FIU Sweden analyses the issue that the project aims to counter, such as a specific modus operandi. The
+   assessment is based, among other things, on information from the money laundering reporting database. The
+   findings from the analysis are presented to the other participants in the collaboration.
+
+                                                                               Problem assessment – intelligence report
+
+                                                                                           A more detailed version of the problem assessment, including concrete
+                                                                                           operational examples, is shared with other intelligence functions.
+
+                                                                               Web seminar
+
+                                                                                           The joint analysis work within the project generates new insights, such as
+                                                                                           which vulnerabilities in the financial system are being exploited to carry out
+                                                                                           these criminal setups. The findings are shared more broadly with businesses
+                                                                                           and authorities through a web seminar.
+
+                                                                               Strategic report
+
+                                                                                           The conclusions of the analysis may also be disseminated in writing, for
+                                                                                           example in the form of a strategic report or an information brief.
+
+   Cross-border dissemination
+
+   Some of FIU Sweden’s reports are translated into English to enable dissemination to
+   recipients outside Sweden, such as financial intelligence units (FIUs) in other countries.
+
+Recovering proceeds of crime                                   The objective of FIU Sweden’s use of restraint orders
+                                                               is not measured by the number of orders or the total
+Restraint orders – freezing assets in time                     value restrained, but by ensuring that orders are direc-
+                                                               ted at the right targets and criminal relevant actors to
+During the year, FIU Sweden has continued to use               achieve the greatest possible impact. During the year,
+restraint orders as a key tool in the fight against money      FIU Sweden imposed a total of 133 restraint orders,
+laundering and terrorist financing. In combating crimi-        involving assets amounting to approximately 200
+nal finance, time is often a decisive factor. Money can        million SEK. FIU Sweden has also continuously
+be transferred across borders instantly and disappear          provided intelligence on potential asset seizures to
+into complex transaction flows just as quickly.                ongoing preliminary investigations.
+Restraint orders therefore provide critical means to
+temporarily freeze assets and prevent criminal proceeds           During the year, FIU Sweden has used restraint
+from being laundered, hidden, or moved. This is                   orders as a key tool in the fight against money
+especially important in cases with international                  laundering and terrorist financing.
+connections or involving complex corporate structures.
+
+                                                           12
+
+=== PDF page 13 ===
+FIU Sweden Annual Report 2025                                                  Key activities
+
+First full year of using independent forfeiture                                also strengthened the overall awareness of how crimi-
+                                                                               nal economies evolve and adapt.
+For the first time, independent forfeiture has been
+applied throughout an entire operational year.6 The                            A nationwide effort
+possibility to seize assets without having to link them
+to a specific crime or a criminal conviction has funda-                        The criminal economy knows no local or regional
+mentally changed the conditions for asset recovery                             boundaries, and efforts to combat it cannot be
+work. FIU Sweden has played an active role in this                             conducted in silos. During the year, FIU Sweden has
+development and strengthened its operational capacity.                         therefore focused on method development and
+                                                                               collaboration with other authorities, police regions, and
+Independent forfeiture is particularly effective against                       prosecution offices across the country.
+organized crime, where assets and ownership are often
+dispersed across corporate structures deliberately desi-                       Through strategic collaboration, joint operations, and
+gned to obscure the origins and control of property.                           support, FIU Sweden has worked to increase the
+Through intelligence work and financial analysis, FIU                          understanding of financial measures and confiscation
+Sweden has identified assets whose origins are suspect-                        processes. At the same time, working methods and
+ted to be unexplained or inconsistent with legitimate                          analytical techniques have been further developed to
+income.                                                                        address emerging crime methods and financial setups.
+                                                                               The result is a more cohesive and effective approach,
+In total, FIU Sweden has submitted intelligence supp-                          where financial tracing is increasingly used to target
+orting independent forfeiture involving assets worth a                         the core of criminal activity — the money.
+total of 47 million SEK. Intelligence has primarily
+concerned assets in the form of real estate and vehicles.
+
+Independent forfeiture is particularly
+effective against organized crime.
+
+Operations to disrupt criminal financial flows
+
+FIU Sweden has participated in a number of operations
+during the year, all with the shared objective of reduc-
+ing the possibility to benefit from illicit proceeds. The
+work has ranged from individual intelligence reports to
+broader, coordinated operations focusing on patterns,
+networks, and financial flows. Particular attention has
+been directed toward currency exchange services and
+fraud-related criminal actors.
+
+Through these efforts, FIU Sweden has helped to map
+how money moves between individuals, accounts,
+companies, and countries. In several cases, the oper-
+ations have led to the securing of assets and enabled
+investigative units within relevant authorities to act
+more quickly and with greater precision. The work has
+
+6 Chapter 36 of the Swedish Criminal Code
+                                                                           13
+
+=== PDF page 14 ===
+FIU Sweden Annual Report 2025                                                  Key activities
+
+Feedback to improve report quality                           During 2025, FIU Sweden conducted eight
+                                                             targeted feedback initiatives focused on
+FIU Sweden is required to provide feedback to                suspicious activity reporting.
+reporting entities, including obligated businesses and
+clearing institutions. The purpose of this feedback is    Increased automation
+twofold: to increase knowledge and awareness of
+money laundering and terrorist financing, and to ensure   High-quality reporting is essential for FIU Sweden’s
+the quality of suspicious activity reports so that the    operations, in terms of both data structure and content.
+information can be processed as effectively as possible.  The volume of reports is too large to be reviewed
+                                                          manually, which means that information must be
+During 2025, FIU Sweden conducted eight targeted          accurate and well-structured in order to be searchable
+feedback initiatives focused on suspicious activity       and linkable to other intelligence.
+reporting. These initiatives were directed at specific
+sectors as well as at individual, larger reporting        To improve reporting quality, parts of the review
+entities.                                                 process and feedback have been automated and are
+                                                          now provided directly at the time of submission. This
+Some of the key areas for improvement in reporting by     means that, in certain cases, the reporting entity recei-
+obligated entities, in general, include:                  ves immediate feedback on incorrect or incomplete
+                                                          information.
+• Missing basic counterparty information in many of
+    the reported transactions. Information may even be    One example is the reporting of account balances, a
+    missing for counterparties that are customers of the  data point that has become particularly important
+    reporting entity. Details such as account numbers,    following the introduction of new legislation enabling
+    names, personal identity numbers, or organisation     independent forfeiture. During 2025, reporting account
+    numbers are crucial for making effective use of the   balances became mandatory in certain types of
+    reported information.                                 submissions to FIU Sweden.
+
+• Long response times hinders the work of FIU             Clearing institutions subject to reporting obligations
+    Sweden and risk allowing criminal proceeds,
+    potentially recoverable, to be moved before action    Under new legislation introduced in 2025, clearing
+    can be taken. Reporting entities are required to      institutions are required to monitor transactions and
+    provide requested information without delay.          report suspicions of money laundering or terrorist
+                                                          financing.7 During the year, FIU Sweden supported
+• Incomplete description of suspicions may result in      these entities in their preparatory work ahead of the
+    valuable information being overlooked and links to    commencement of reporting.
+    other suspicious reports remaining undetected. In
+    some cases, the description is missing altogether.       Incomplete description of suspicions may result
+    At a minimum, the report should clearly state what       in valuable information being overlooked and
+    gave rise to the suspicion and who or what entities      links to other suspicious reports remaining
+    are the subject of it.                                   undetected.
+
+7 Act (2017:630) on measures against money laundering and terrorist financing
+                                                                           14
+
+=== PDF page 15 ===
+FIU Sweden Annual Report 2025                                                                                          Statistical annex
+
+Statistical annex
+
+Number of reports by industry sector, 2021–2025
+
+Accounting or auditing services (excluding approved accountants or                 9        33       67       140      139
+authorised public accountants and registered accounting firms)
+Art dealers                                                                              0        0        2       12       12
+Auditors (approved or authorised public accountant or registered accounting firm)       20       28       32       84       82
+Banking and financial institutions including credit market companies               27,801   33,665   39,246   45,477   52,468
+Company founders, trustees etc.                                                                                    13       15
+Consumer credit businesses                                                               0        1        3     389      519
+Crowd funding services                                                                138      224      340
+Crypto-asset service providers1                                                                                     1        1
+Currency exchange and deposit businesses                                                 0        0        0            8,621
+Electronic money institutions (including reports from agents)                                                  4,729
+Financial businesses with an obligation to report                                     325    1,275    5,306                 89
+Gambling service providers                                                                                       560      550
+Insurance intermediaries                                                                 4       41     301      660    1,068
+Investment funds2                                                                     383      454      434    3,715    4,652
+Investment funds - alternative investment funds                                     1,444    3,897    4,995
+Lawyers or associates at a law firm                                                                                 1        0
+Lawyers - other independent lawyers                                                      1        0        1        2       11
+Life insurance businesses                                                                         5        5        7
+Mortgage credit businesses                                                               2        1        3        2        1
+Pawn shops                                                                                        1        1        6        7
+Payment services – payment service providers3                                            1        5        8       68        7
+Payment services – payment institutions                                                  3       27       51        8     112
+Professional trade in goods                                                             33       30       19       37       23
+Real estate agents and real estate agencies                                              8       21       23        9       48
+Securities businesses                                                                   17        5        0   4,428        33
+Tax advisors                                                                                 4,943    4,723        69   6,604
+Supervisory authorities                                                             6,743      118      154        92       60
+Other authorities4                                                                               41       38       22       88
+TOTAL                                                                                 116         4       18        4       55
+                                                                                         6        2        0        9        0
+                                                                                         4        2        0     796        26
+                                                                                         0     290      366   61,340      807
+                                                                                         7  45,113   56,136            76,098
+
+                                                                                      463
+                                                                                   37,528
+
+1 Currency exchange and deposit businesses included Crypto-asset service providers (CASPs) up to and including 2024.
+2 Investment funds included the category Alternative investment funds up to and including 2021.
+3 As of 2022, Payment service providers and Payment institutions are reported separately.
+4 Cash declarations from Swedish Customs have been excluded from 2022 an onwards. The 2025 cash declarations are shown in figure 4 on
+
+  the following page.
+
+                                                                           15
+
+=== PDF page 16 ===
+FIU Sweden Annual Report 2025                                                                    Statistical annex
+
+          Breakdown by suspicious transaction report (STR) and suspicious activity report (SAR)
+
+80,000      2021                2022                2023                 2024    2025
+70,000     35,035              40,992              50,628               52,831  66,341
+60,000     2,072               4,010               5,513                8,509   9,757
+50,000
+40,000
+30,000
+20,000
+10,000
+
+       0
+
+      STR
+      SAR
+
+Figure 4a. Declared cash exports from Sweden by        Figure 4b. Declared cash imports into Sweden by
+receiving country. Total amount 26 million euros.      originating country. Total amount 3.6 million euros.
+
+ Türkiye           Other countries                     Other countries          Norway
+Lebanon
+Iraq
+
+United                         Norway                                                Türkiye
+states                                                                               1
+                                                                                  Switzerland
+                                                           Lebanon
+                                                                                Ukraine
+
+                                                   16
+
+=== PDF page 17 ===
+Published by: The Swedish Police Authority  Photo: Mostphotos
+polisen.se                                  Reference number: A043.812/2026

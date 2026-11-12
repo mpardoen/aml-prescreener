@@ -1,0 +1,30 @@
+{
+ "task_id": "09",
+ "status": "budget_exhausted",
+ "updated": "2026-10-13T20:30:00",
+ "calls_used": 30,
+ "done": [
+  "Santander NO 2019",
+  "Komplett NO 2019",
+  "SB1 Ostlandet NO 2025",
+  "AL Bank DK 2025",
+  "Danske Bank DK 2020 (two inspections)",
+  "Danske Bank DK Jan 2022",
+  "DK Danske 2022-10, 2024, 2025: no alert findings",
+  "DNB NO 2021 vedtak",
+  "S-Pankki FI 2025 (not AML - operational risk; per search summary only)",
+  "Spar Nord DK Dec 2023",
+  "AL Bank DK May 2023",
+  "Lunar DK 2025"
+ ],
+ "queue": [
+  "CBI Coinbase Europe primary notice",
+  "Bank of Lithuania Revolut 2025 resolution",
+  "BaFin N26 2024/2021, Solaris",
+  "Vestjysk, Nordfyn, Danske Andelskassers, Groenlandsbanken reports",
+  "FIN-FSA bank AML sanction list",
+  "Saxo/Nordea/Jyske FSA reports",
+  "DNB tilsynsrapport point 9"
+ ],
+ "resume_notes": "Budget used."
+}

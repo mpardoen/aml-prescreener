@@ -1,0 +1,198 @@
+# Research round 4: solutions for the legal knowledge base, beyond the five options of round 2.
+# Scope confirmed by the user 2026-10-14 (README.md, "Scope as confirmed"). Launch after the usage reset.
+# Same method as rounds 2 and 3: one Sonnet subagent per task, told to read brief.md and given its
+# `question` plus the common constraint and nothing else. Questions contain no expected answers.
+# `budget` = maximum web searches + fetches. `candidate` points to the row in README.md.
+
+execution:
+  model: sonnet
+  max_concurrent: 3
+  state_file: state.json
+
+# Appended verbatim to every question in waves 1-3:
+common_constraint: >
+  Context: one developer; about 40 documents today, a few hundred later, in English and Swedish,
+  roughly 2 million tokens (EU regulations, Swedish statutes and a government bill, supervisory
+  decisions, draft guidelines, authority reports); answers must cite a specific article, section,
+  or page and be correct for a stated date, including past dates; the main consumer is a program
+  that attaches legal grounds to short case narratives, the second is a person asking questions
+  that may contain confidential customer and financial details, so everything must be able to run
+  on the developer's own machine; retrieval should be fast and cheap per query.
+
+tasks:
+  # ---- Wave 1: solutions that avoid or minimise retrieval ----
+  - id: "01"
+    wave: 1
+    candidate: S1
+    title: Citing from a curated, closed set of provisions
+    budget: 30
+    question: >
+      What is documented about restricting a language model's legal citations to a curated,
+      pre-approved set of provisions (obligation registers, rule-to-provision mapping tables,
+      controlled libraries of legal grounds, citation whitelists) instead of retrieving from a full
+      corpus? Report where this is used, how the set is built and kept current when the law
+      changes, measured citation accuracy, and documented failure modes.
+
+  - id: "02"
+    wave: 1
+    candidate: S4
+    title: Graph retrieval combined with embeddings
+    budget: 30
+    question: >
+      What is documented about combining a graph (of documents, articles, definitions, references,
+      or entities) with embedding search for question answering over legal, regulatory, or other
+      cross-referenced reference texts? Cover graphs built from explicit document structure and
+      graphs extracted by a language model, the stores used (graph databases, graph extensions of
+      relational or embedded stores), cost of building and updating, query latency, and measured
+      results against embedding or hybrid search alone. Give each source's date and tier.
+
+  - id: "03"
+    wave: 1
+    candidate: S5
+    title: Retrieval that navigates document structure
+    budget: 30
+    question: >
+      What is documented about retrieval that navigates the structure of a document (table of
+      contents, chapter and article hierarchy, tree indexes, summaries per level) instead of
+      ranking text chunks by similarity? Report methods and tools with licence and latest release,
+      measured results on statutes, regulations, or other long structured documents, cost of
+      building and updating the index, and documented failure modes.
+
+  - id: "04"
+    wave: 1
+    candidate: S9
+    title: Answering from live official sources
+    budget: 30
+    question: >
+      Which programmatic interfaces, including Model Context Protocol servers, give a language
+      model live access to EU legislation (EUR-Lex, the Publications Office), Swedish law
+      (Riksdagen, Regeringskansliet, lagen.nu), and supervisory publications? For each: who
+      maintains it, licence, latest release, what it returns (article-level text, versions by
+      date, metadata), rate limits, and reported reliability. What is documented about answering
+      legal questions from live sources instead of a local copy?
+
+  - id: "05"
+    wave: 1
+    candidate: all
+    title: Verifying a citation after generation
+    budget: 25
+    question: >
+      What methods are documented for checking, after a language model has produced an answer,
+      that each cited legal provision exists, was in force on the relevant date, and supports the
+      statement it is attached to? Cover quote matching against the source, entailment models,
+      provider features that return citations with source spans, and rule-based checks. Report
+      measured error-detection rates and what each method misses.
+
+  # ---- Wave 2: retrieval stacks ----
+  - id: "06"
+    wave: 2
+    candidate: S4
+    title: Embedded stores with keyword, vector, and date filtering
+    budget: 30
+    question: >
+      Which embedded or single-node data stores support keyword search, vector search, and
+      filtering on metadata such as validity dates in one query (for example SQLite with FTS5 and
+      vector extensions, DuckDB, LanceDB, Qdrant, PostgreSQL with pgvector, Tantivy-based tools)?
+      For each: licence, latest release and maturity, how hybrid ranking and filters combine,
+      re-ranking support, resource needs, and reported operational problems.
+
+  - id: "07"
+    wave: 2
+    candidate: S4
+    title: Embedding and re-ranking models for Swedish and English legal text
+    budget: 30
+    question: >
+      Which embedding and re-ranking models have measured retrieval results on Swedish text and on
+      legal text, and which have both? Report benchmark, score, model size, licence, whether it
+      can run locally, input length limit, and price if hosted. Include multilingual general
+      models, Swedish models, and legal-domain models. Say where no measurement exists.
+
+  - id: "08"
+    wave: 2
+    candidate: base data
+    title: Structured legal sources and explicit cross-references
+    budget: 30
+    question: >
+      Which open tools and datasets turn EU acts (Formex, Akoma Ntoso, ELI) and Swedish statutes
+      into article-level units with machine-readable cross-references and validity dates? For
+      each: licence, latest release, coverage, and output format. What is documented about using
+      explicit cross-references (not references extracted by a language model) in retrieval or
+      question answering, with measured results?
+
+  - id: "09"
+    wave: 2
+    candidate: base data
+    title: Stores that model time
+    budget: 25
+    question: >
+      What is documented about storing versioned legal or regulatory text in systems that model
+      time explicitly (bitemporal databases, temporal knowledge-graph tools, versioned document
+      stores, git-based stores) and querying it as of a date? Report tools with licence and latest
+      release, measured results in question answering, cost of ingestion, and documented problems.
+
+  - id: "10"
+    wave: 2
+    candidate: S3
+    title: Agent search over files, evidence since mid-2026
+    budget: 25
+    question: >
+      What measured comparisons exist between a language-model agent searching files with tools
+      (search, read, list) and index-based retrieval, on long reference documents such as law,
+      standards, or technical documentation? Report task, corpus size, accuracy, tokens and time
+      per question, and the design of the file layout or tools where described. Separate
+      peer-reviewed results, preprints, and vendor reports, and give each source's date.
+
+  # ---- Wave 3: build less ----
+  - id: "11"
+    wave: 3
+    candidate: S7
+    title: Self-hosted retrieval applications and frameworks
+    budget: 30
+    question: >
+      Which open-source applications and frameworks provide question answering with citations over
+      a user's own documents and can be self-hosted on one Linux machine? For each: licence,
+      latest release, how it splits and indexes documents, whether a citation points to a page or
+      passage, whether metadata such as a validity date can filter retrieval, multilingual
+      support, programmatic interface, and reported problems or maintenance burden.
+
+  - id: "12"
+    wave: 3
+    candidate: all
+    title: Running the answering model locally
+    budget: 25
+    question: >
+      Which openly available language models that can run on one machine have measured results on
+      question answering with citations over legal or regulatory text, or on Swedish text? Report
+      benchmark, score, model size, hardware needed, licence, context length, and the serving
+      software used (with licence and latest release). Say where a hosted model was measured on
+      the same benchmark and how large the gap is.
+
+  - id: "13"
+    wave: 3
+    candidate: S10
+    title: Existing products and open datasets for EU and Nordic regulatory text
+    budget: 30
+    question: >
+      Which existing products, public tools, and open datasets offer searchable or
+      question-answering access to EU and Swedish financial regulation, including anti-money
+      laundering rules (regulatory-intelligence products, legal databases, official tools of the
+      EU institutions and authorities, open datasets)? For each: coverage, languages, whether past
+      versions are available, programmatic access, and price or licence. Say where a price is not
+      published.
+
+  # ---- Wave 4: check ----
+  - id: "14"
+    wave: 4
+    depends_on: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13"]
+    title: Sample re-check
+    budget: 40
+    question: >
+      `sample.jsonl` in your task directory contains findings, each with a claim, a quote, and a
+      source. For each, open the source and report whether the quote appears there as given and
+      whether it supports the claim. You are checking someone else's work; assume nothing.
+
+# ---- Part B, proposed after the desk research (README.md, "Part B") ----
+# Not research by subagents. The orchestrator builds a 30-question evaluation set from the
+# corpus already on disk (including questions whose answer differs before and after 2027-07-10
+# and before and after 2023-01-01 for 4 kap. 9 § PML), then runs the two or three shortlisted
+# candidates on it and scores "right provision", "right version for the date", and cost.

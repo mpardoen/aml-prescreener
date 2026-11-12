@@ -1,0 +1,16 @@
+{
+ "task_id": "08",
+ "status": "done",
+ "updated": "2026-10-13T19:20:00",
+ "calls_used": 13,
+ "done": [
+  "annex3",
+  "recital58",
+  "art113 mirror",
+  "omnibus PDF",
+  "https://www.dirittobancario.it/wp-content/uploads/2026/05/Draft-Guidelines-on-the-classification-of-high-risk-AI-Annex-III.pdf",
+  "commission library page"
+ ],
+ "queue": [],
+ "resume_notes": "Complete."
+}

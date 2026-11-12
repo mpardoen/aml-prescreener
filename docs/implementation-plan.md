@@ -38,7 +38,7 @@ person must be able to check how the numbers were made.
 | Id | Task | Depends on | Paid calls | Status |
 |---|---|---|---|---|
 | A1 | Commit pending work, clean `.gitignore` | - | no | done 2026-11-12 (`research/` stays untracked until A2) |
-| A2 | Put `research/` in git | A1 | no | todo |
+| A2 | Put `research/` in git | A1 | no | done 2026-11-12 |
 | A3 | Move the legal index build to `legal/` | A2 | no | todo |
 | A4 | Setup on any machine | A3 | no | todo |
 | A5 | Record the GO decision, fix the demo proposal | - | no | todo |

@@ -127,3 +127,6 @@ Research task E1 finished: `research/round5/local-models.md`. As reported by the
 
 ## 2026-11-12 A1 done
 Implementation plan task A1: committed dataset v1.3 and its code, then the documents (plan, demo proposal, status report, `CLAUDE.md` removal, `swedbank_fi_decision_translation.md` with a note that it is not an AML case), then `.gitignore` (Java/Maven/Gradle blocks removed; third-party PDFs in `aml_eu_sweden_transaction_monitoring/raw/` ignored). `datagen/build.py --check-repro` and `analyzer/test_offline.py` pass. `research/` is still untracked on purpose (task A2), so `git status` is clean except for that.
+
+## 2026-11-12 A2 done
+`research/` is now in git (263 text files, about 10.4 MB; PDFs, binaries, raw corpora and the partb venv/data are ignored via `research/.gitignore`). `research/SOURCES.md` lists the 141 ignored source files with SHA-256 and mtime; URLs were recoverable for the FI decisions, two FI documents, two Finanspolisen reports and the lagen.nu API, and are marked "not recorded" for 78 others. No credentials found (`round3-keys/`, `round4-keys/` kept as sampling keys).

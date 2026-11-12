@@ -1,0 +1,22 @@
+{
+ "task_id": "15",
+ "status": "done",
+ "updated": "2026-10-13T18:30:00",
+ "calls_used": 21,
+ "done": [
+  "https://arxiv.org/abs/2505.17267",
+  "https://arxiv.org/html/2605.23497",
+  "https://arxiv.org/html/2511.09545v1",
+  "https://arxiv.org/abs/2401.01301",
+  "https://arxiv.org/abs/2603.01710",
+  "https://arxiv.org/abs/2605.21071",
+  "https://arxiv.org/abs/2305.14627",
+  "https://arxiv.org/abs/2608.09393",
+  "https://arxiv.org/abs/2605.23497",
+  "https://vals.ai/industry-reports/vlair-10-14-25",
+  "https://arxiv.org/html/2408.10343v1",
+  "https://arxiv.org/pdf/2405.20362"
+ ],
+ "queue": [],
+ "resume_notes": "Finished; summary.md written."
+}

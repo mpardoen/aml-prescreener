@@ -1,0 +1,16 @@
+{
+ "task_id": "16",
+ "status": "done",
+ "updated": "2026-10-13T23:50:00",
+ "calls_used": 26,
+ "done": [
+  "see findings.jsonl"
+ ],
+ "queue": [
+  "HKMA primary circular",
+  "FATF AI horizon scan",
+  "EY paper",
+  "FI/EBA primary"
+ ],
+ "resume_notes": "Complete within budget; remaining items optional."
+}

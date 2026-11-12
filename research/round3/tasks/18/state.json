@@ -1,0 +1,9 @@
+{
+  "task_id": "18",
+  "status": "budget_exhausted",
+  "updated": "2026-10-13T23:30:00",
+  "calls_used": 30,
+  "done": ["data.riksdagen.se sfs-2017-630", "rkrattsbaser sfsr/sfst", "svenskforfattningssamling.se", "lagen.nu (pages, API versions)", "fi.se FFFS 2017:11 + consolidated PDF"],
+  "queue": ["Commercial services (Notisum, Karnov, Zeteo, Norstedts): one web search returned nothing useful; not tested", "data.riksdagen.se reuse terms", "beta.rkrattsbaser.gov.se features", "github.com/staffanm/sfs git history", "FFFS original fs1711.pdf and fs2137/fs1928 diff vs consolidated"],
+  "resume_notes": "Budget spent. Core test of 4 kap. 9 § at 2022-06-01 (2021:903 wording) and 2023-06-01 (2022:1537 wording) done."
+}
