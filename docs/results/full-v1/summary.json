@@ -1,0 +1,2435 @@
+{
+ "runs": [
+  "full-v1-r1",
+  "full-v1-r2",
+  "full-v1-r3"
+ ],
+ "ranking": [
+  {
+   "set": "unseen",
+   "source": "mean of 3 repeats",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.806,
+   "best": {
+    "average_precision": 0.41,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.481,
+    "share_reviewed_to_find_80pct": 0.481,
+    "crime_positions": [
+     2,
+     4,
+     13
+    ]
+   },
+   "worst": {
+    "average_precision": 0.321,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.481,
+    "share_reviewed_to_find_80pct": 0.481,
+    "crime_positions": [
+     3,
+     5,
+     13
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "mean of 3 repeats",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.909,
+   "best": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "mean of 3 repeats",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.829,
+   "best": {
+    "average_precision": 0.361,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.487,
+    "share_reviewed_to_find_80pct": 0.487,
+    "crime_positions": [
+     3,
+     5,
+     6,
+     19
+    ]
+   },
+   "worst": {
+    "average_precision": 0.322,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.487,
+    "share_reviewed_to_find_80pct": 0.487,
+    "crime_positions": [
+     4,
+     5,
+     7,
+     19
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r1",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.812,
+   "best": {
+    "average_precision": 0.472,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.444,
+    "share_reviewed_to_find_80pct": 0.444,
+    "crime_positions": [
+     2,
+     3,
+     12
+    ]
+   },
+   "worst": {
+    "average_precision": 0.294,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.481,
+    "share_reviewed_to_find_80pct": 0.481,
+    "crime_positions": [
+     4,
+     5,
+     13
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r1",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.864,
+   "best": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 0.333,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.25,
+    "share_reviewed_to_find_80pct": 0.25,
+    "crime_positions": [
+     3
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r1",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.821,
+   "best": {
+    "average_precision": 0.417,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.436,
+    "share_reviewed_to_find_80pct": 0.436,
+    "crime_positions": [
+     3,
+     4,
+     5,
+     17
+    ]
+   },
+   "worst": {
+    "average_precision": 0.259,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.487,
+    "share_reviewed_to_find_80pct": 0.487,
+    "crime_positions": [
+     6,
+     7,
+     8,
+     19
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r2",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.819,
+   "best": {
+    "average_precision": 0.646,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.407,
+    "share_reviewed_to_find_80pct": 0.407,
+    "crime_positions": [
+     1,
+     3,
+     11
+    ]
+   },
+   "worst": {
+    "average_precision": 0.324,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.444,
+    "share_reviewed_to_find_80pct": 0.444,
+    "crime_positions": [
+     2,
+     9,
+     12
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r2",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.818,
+   "best": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 0.25,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.333,
+    "share_reviewed_to_find_80pct": 0.333,
+    "crime_positions": [
+     4
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r2",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.829,
+   "best": {
+    "average_precision": 0.588,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.41,
+    "share_reviewed_to_find_80pct": 0.41,
+    "crime_positions": [
+     1,
+     4,
+     5,
+     16
+    ]
+   },
+   "worst": {
+    "average_precision": 0.245,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.436,
+    "share_reviewed_to_find_80pct": 0.436,
+    "crime_positions": [
+     3,
+     11,
+     13,
+     17
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r3",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.674,
+   "best": {
+    "average_precision": 0.279,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.593,
+    "share_reviewed_to_find_80pct": 0.593,
+    "crime_positions": [
+     4,
+     5,
+     16
+    ]
+   },
+   "worst": {
+    "average_precision": 0.184,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.704,
+    "share_reviewed_to_find_80pct": 0.704,
+    "crime_positions": [
+     7,
+     8,
+     19
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r3",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.955,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.083,
+    "share_reviewed_to_find_80pct": 0.083,
+    "crime_positions": [
+     1
+    ]
+   },
+   "worst": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "full-v1-r3",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.736,
+   "best": {
+    "average_precision": 0.484,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.59,
+    "share_reviewed_to_find_80pct": 0.59,
+    "crime_positions": [
+     1,
+     6,
+     7,
+     23
+    ]
+   },
+   "worst": {
+    "average_precision": 0.198,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.718,
+    "share_reviewed_to_find_80pct": 0.718,
+    "crime_positions": [
+     5,
+     10,
+     12,
+     28
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B0 rules only",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.597,
+   "best": {
+    "average_precision": 0.229,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.852,
+    "share_reviewed_to_find_80pct": 0.852,
+    "crime_positions": [
+     3,
+     9,
+     23
+    ]
+   },
+   "worst": {
+    "average_precision": 0.229,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 0.852,
+    "share_reviewed_to_find_80pct": 0.852,
+    "crime_positions": [
+     3,
+     9,
+     23
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B0 rules only",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.909,
+   "best": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 0.5,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.167,
+    "share_reviewed_to_find_80pct": 0.167,
+    "crime_positions": [
+     2
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B0 rules only",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.679,
+   "best": {
+    "average_precision": 0.25,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.846,
+    "share_reviewed_to_find_80pct": 0.846,
+    "crime_positions": [
+     4,
+     5,
+     13,
+     33
+    ]
+   },
+   "worst": {
+    "average_precision": 0.25,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.846,
+    "share_reviewed_to_find_80pct": 0.846,
+    "crime_positions": [
+     4,
+     5,
+     13,
+     33
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B1 declared fields",
+   "scope": "queue 1",
+   "alerts": 27,
+   "crimes": 3,
+   "auc": 0.569,
+   "best": {
+    "average_precision": 0.444,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 1.0,
+    "crime_positions": [
+     1,
+     9,
+     27
+    ]
+   },
+   "worst": {
+    "average_precision": 0.444,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 3,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 1.0,
+    "crime_positions": [
+     1,
+     9,
+     27
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B1 declared fields",
+   "scope": "queue 2",
+   "alerts": 12,
+   "crimes": 1,
+   "auc": 0.636,
+   "best": {
+    "average_precision": 0.2,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.417,
+    "share_reviewed_to_find_80pct": 0.417,
+    "crime_positions": [
+     5
+    ]
+   },
+   "worst": {
+    "average_precision": 0.2,
+    "crimes_in_top_decile": 0,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.417,
+    "share_reviewed_to_find_80pct": 0.417,
+    "crime_positions": [
+     5
+    ]
+   }
+  },
+  {
+   "set": "unseen",
+   "source": "B1 declared fields",
+   "scope": "pooled",
+   "alerts": 39,
+   "crimes": 4,
+   "auc": 0.586,
+   "best": {
+    "average_precision": 0.368,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 1.0,
+    "crime_positions": [
+     1,
+     13,
+     14,
+     39
+    ]
+   },
+   "worst": {
+    "average_precision": 0.239,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 1.0,
+    "crime_positions": [
+     2,
+     13,
+     15,
+     39
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "mean of 3 repeats",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "mean of 3 repeats",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "mean of 3 repeats",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r1",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r1",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r1",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r2",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r2",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r2",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r3",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 0.967,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.375,
+    "share_reviewed_to_find_80pct": 0.375,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   },
+   "worst": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.5,
+    "share_reviewed_to_find_80pct": 0.5,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r3",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "full-v1-r3",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 0.983,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.455,
+    "share_reviewed_to_find_80pct": 0.364,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   },
+   "worst": {
+    "average_precision": 0.927,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.545,
+    "share_reviewed_to_find_80pct": 0.455,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B0 rules only",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 0.933,
+   "best": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.5,
+    "share_reviewed_to_find_80pct": 0.5,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.5,
+    "share_reviewed_to_find_80pct": 0.5,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B0 rules only",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B0 rules only",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 0.933,
+   "best": {
+    "average_precision": 0.927,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.545,
+    "share_reviewed_to_find_80pct": 0.455,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   },
+   "worst": {
+    "average_precision": 0.927,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.545,
+    "share_reviewed_to_find_80pct": 0.455,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B1 declared fields",
+   "scope": "queue 1",
+   "alerts": 8,
+   "crimes": 3,
+   "auc": 0.867,
+   "best": {
+    "average_precision": 0.806,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.5,
+    "share_reviewed_to_find_80pct": 0.5,
+    "crime_positions": [
+     1,
+     3,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.806,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.5,
+    "share_reviewed_to_find_80pct": 0.5,
+    "crime_positions": [
+     1,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B1 declared fields",
+   "scope": "queue 2",
+   "alerts": 3,
+   "crimes": 2,
+   "auc": 1.0,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   },
+   "worst": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 1,
+    "share_reviewed_to_find_all_crimes": 0.667,
+    "share_reviewed_to_find_80pct": 0.667,
+    "crime_positions": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "set": "dev",
+   "source": "B1 declared fields",
+   "scope": "pooled",
+   "alerts": 11,
+   "crimes": 5,
+   "auc": 0.9,
+   "best": {
+    "average_precision": 0.877,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.545,
+    "share_reviewed_to_find_80pct": 0.455,
+    "crime_positions": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ]
+   },
+   "worst": {
+    "average_precision": 0.877,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.545,
+    "share_reviewed_to_find_80pct": 0.455,
+    "crime_positions": [
+     1,
+     2,
+     4,
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "mean of 3 repeats",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.828,
+   "best": {
+    "average_precision": 0.565,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.457,
+    "share_reviewed_to_find_80pct": 0.371,
+    "crime_positions": [
+     1,
+     3,
+     5,
+     11,
+     13,
+     16
+    ]
+   },
+   "worst": {
+    "average_precision": 0.432,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.457,
+    "share_reviewed_to_find_80pct": 0.371,
+    "crime_positions": [
+     2,
+     4,
+     6,
+     12,
+     13,
+     16
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "mean of 3 repeats",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.958,
+   "best": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.806,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "mean of 3 repeats",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.871,
+   "best": {
+    "average_precision": 0.673,
+    "crimes_in_top_decile": 4,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.46,
+    "share_reviewed_to_find_80pct": 0.38,
+    "crime_positions": [
+     1,
+     2,
+     4,
+     5,
+     7,
+     11,
+     16,
+     19,
+     23
+    ]
+   },
+   "worst": {
+    "average_precision": 0.494,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.46,
+    "share_reviewed_to_find_80pct": 0.38,
+    "crime_positions": [
+     2,
+     3,
+     6,
+     8,
+     9,
+     12,
+     17,
+     19,
+     23
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r1",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.865,
+   "best": {
+    "average_precision": 0.586,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.429,
+    "share_reviewed_to_find_80pct": 0.229,
+    "crime_positions": [
+     2,
+     3,
+     4,
+     7,
+     8,
+     15
+    ]
+   },
+   "worst": {
+    "average_precision": 0.412,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.457,
+    "share_reviewed_to_find_80pct": 0.286,
+    "crime_positions": [
+     4,
+     5,
+     6,
+     9,
+     10,
+     16
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r1",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.931,
+   "best": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.589,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.333,
+    "share_reviewed_to_find_80pct": 0.333,
+    "crime_positions": [
+     2,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r1",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.886,
+   "best": {
+    "average_precision": 0.709,
+    "crimes_in_top_decile": 4,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.42,
+    "share_reviewed_to_find_80pct": 0.24,
+    "crime_positions": [
+     1,
+     3,
+     4,
+     5,
+     6,
+     10,
+     11,
+     12,
+     21
+    ]
+   },
+   "worst": {
+    "average_precision": 0.434,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.46,
+    "share_reviewed_to_find_80pct": 0.3,
+    "crime_positions": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     13,
+     14,
+     15,
+     23
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r2",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.836,
+   "best": {
+    "average_precision": 0.66,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.4,
+    "share_reviewed_to_find_80pct": 0.343,
+    "crime_positions": [
+     1,
+     2,
+     4,
+     11,
+     12,
+     14
+    ]
+   },
+   "worst": {
+    "average_precision": 0.431,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.429,
+    "share_reviewed_to_find_80pct": 0.371,
+    "crime_positions": [
+     2,
+     3,
+     10,
+     12,
+     13,
+     15
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r2",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.931,
+   "best": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.722,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.4,
+    "share_reviewed_to_find_80pct": 0.4,
+    "crime_positions": [
+     1,
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r2",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.867,
+   "best": {
+    "average_precision": 0.726,
+    "crimes_in_top_decile": 4,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.4,
+    "share_reviewed_to_find_80pct": 0.34,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     5,
+     6,
+     11,
+     16,
+     17,
+     20
+    ]
+   },
+   "worst": {
+    "average_precision": 0.483,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.44,
+    "share_reviewed_to_find_80pct": 0.38,
+    "crime_positions": [
+     2,
+     3,
+     4,
+     8,
+     14,
+     17,
+     18,
+     19,
+     22
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r3",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.75,
+   "best": {
+    "average_precision": 0.489,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.6,
+    "share_reviewed_to_find_80pct": 0.371,
+    "crime_positions": [
+     1,
+     5,
+     6,
+     11,
+     13,
+     21
+    ]
+   },
+   "worst": {
+    "average_precision": 0.294,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.714,
+    "share_reviewed_to_find_80pct": 0.4,
+    "crime_positions": [
+     4,
+     8,
+     9,
+     12,
+     14,
+     25
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r3",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.958,
+   "best": {
+    "average_precision": 1.0,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.2,
+    "share_reviewed_to_find_80pct": 0.2,
+    "crime_positions": [
+     1,
+     2,
+     3
+    ]
+   },
+   "worst": {
+    "average_precision": 0.639,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "full-v1-r3",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.816,
+   "best": {
+    "average_precision": 0.625,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.6,
+    "share_reviewed_to_find_80pct": 0.38,
+    "crime_positions": [
+     1,
+     2,
+     5,
+     7,
+     8,
+     9,
+     16,
+     19,
+     30
+    ]
+   },
+   "worst": {
+    "average_precision": 0.357,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.72,
+    "share_reviewed_to_find_80pct": 0.4,
+    "crime_positions": [
+     5,
+     6,
+     8,
+     11,
+     12,
+     13,
+     17,
+     20,
+     36
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B0 rules only",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.713,
+   "best": {
+    "average_precision": 0.452,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.771,
+    "share_reviewed_to_find_80pct": 0.571,
+    "crime_positions": [
+     1,
+     4,
+     8,
+     11,
+     20,
+     27
+    ]
+   },
+   "worst": {
+    "average_precision": 0.452,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 0.771,
+    "share_reviewed_to_find_80pct": 0.571,
+    "crime_positions": [
+     1,
+     4,
+     8,
+     11,
+     20,
+     27
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B0 rules only",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.972,
+   "best": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   },
+   "worst": {
+    "average_precision": 0.917,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.267,
+    "share_reviewed_to_find_80pct": 0.267,
+    "crime_positions": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B0 rules only",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.794,
+   "best": {
+    "average_precision": 0.574,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.78,
+    "share_reviewed_to_find_80pct": 0.58,
+    "crime_positions": [
+     1,
+     2,
+     5,
+     6,
+     11,
+     12,
+     16,
+     29,
+     39
+    ]
+   },
+   "worst": {
+    "average_precision": 0.574,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 0.78,
+    "share_reviewed_to_find_80pct": 0.58,
+    "crime_positions": [
+     1,
+     2,
+     5,
+     6,
+     11,
+     12,
+     16,
+     29,
+     39
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B1 declared fields",
+   "scope": "queue 1",
+   "alerts": 35,
+   "crimes": 6,
+   "auc": 0.661,
+   "best": {
+    "average_precision": 0.507,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 0.543,
+    "crime_positions": [
+     1,
+     2,
+     11,
+     12,
+     19,
+     35
+    ]
+   },
+   "worst": {
+    "average_precision": 0.507,
+    "crimes_in_top_decile": 2,
+    "top_decile_size": 4,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 0.543,
+    "crime_positions": [
+     1,
+     2,
+     11,
+     12,
+     19,
+     35
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B1 declared fields",
+   "scope": "queue 2",
+   "alerts": 15,
+   "crimes": 3,
+   "auc": 0.778,
+   "best": {
+    "average_precision": 0.587,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.467,
+    "share_reviewed_to_find_80pct": 0.467,
+    "crime_positions": [
+     1,
+     6,
+     7
+    ]
+   },
+   "worst": {
+    "average_precision": 0.587,
+    "crimes_in_top_decile": 1,
+    "top_decile_size": 2,
+    "share_reviewed_to_find_all_crimes": 0.467,
+    "share_reviewed_to_find_80pct": 0.467,
+    "crime_positions": [
+     1,
+     6,
+     7
+    ]
+   }
+  },
+  {
+   "set": "all",
+   "source": "B1 declared fields",
+   "scope": "pooled",
+   "alerts": 50,
+   "crimes": 9,
+   "auc": 0.701,
+   "best": {
+    "average_precision": 0.521,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 0.54,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     16,
+     17,
+     18,
+     21,
+     27,
+     50
+    ]
+   },
+   "worst": {
+    "average_precision": 0.519,
+    "crimes_in_top_decile": 3,
+    "top_decile_size": 5,
+    "share_reviewed_to_find_all_crimes": 1.0,
+    "share_reviewed_to_find_80pct": 0.54,
+    "crime_positions": [
+     1,
+     2,
+     3,
+     16,
+     17,
+     18,
+     22,
+     27,
+     50
+    ]
+   }
+  }
+ ],
+ "ranking_repeat_range": [
+  {
+   "set": "all",
+   "scope": "pooled",
+   "auc": [
+    0.816,
+    0.886
+   ],
+   "average_precision": [
+    0.357,
+    0.726
+   ],
+   "crimes_in_top_decile": [
+    1,
+    4
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.44,
+    0.6
+   ]
+  },
+  {
+   "set": "all",
+   "scope": "queue 1",
+   "auc": [
+    0.75,
+    0.865
+   ],
+   "average_precision": [
+    0.294,
+    0.66
+   ],
+   "crimes_in_top_decile": [
+    1,
+    3
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.429,
+    0.6
+   ]
+  },
+  {
+   "set": "all",
+   "scope": "queue 2",
+   "auc": [
+    0.931,
+    0.958
+   ],
+   "average_precision": [
+    0.589,
+    1.0
+   ],
+   "crimes_in_top_decile": [
+    1,
+    2
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.267,
+    0.267
+   ]
+  },
+  {
+   "set": "dev",
+   "scope": "pooled",
+   "auc": [
+    0.983,
+    1.0
+   ],
+   "average_precision": [
+    0.927,
+    1.0
+   ],
+   "crimes_in_top_decile": [
+    2,
+    2
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.455,
+    0.455
+   ]
+  },
+  {
+   "set": "dev",
+   "scope": "queue 1",
+   "auc": [
+    0.967,
+    1.0
+   ],
+   "average_precision": [
+    0.917,
+    1.0
+   ],
+   "crimes_in_top_decile": [
+    1,
+    1
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.375,
+    0.375
+   ]
+  },
+  {
+   "set": "dev",
+   "scope": "queue 2",
+   "auc": [
+    1.0,
+    1.0
+   ],
+   "average_precision": [
+    1.0,
+    1.0
+   ],
+   "crimes_in_top_decile": [
+    1,
+    1
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.667,
+    0.667
+   ]
+  },
+  {
+   "set": "unseen",
+   "scope": "pooled",
+   "auc": [
+    0.736,
+    0.829
+   ],
+   "average_precision": [
+    0.198,
+    0.588
+   ],
+   "crimes_in_top_decile": [
+    0,
+    2
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.436,
+    0.59
+   ]
+  },
+  {
+   "set": "unseen",
+   "scope": "queue 1",
+   "auc": [
+    0.674,
+    0.819
+   ],
+   "average_precision": [
+    0.184,
+    0.646
+   ],
+   "crimes_in_top_decile": [
+    0,
+    2
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.444,
+    0.593
+   ]
+  },
+  {
+   "set": "unseen",
+   "scope": "queue 2",
+   "auc": [
+    0.818,
+    0.955
+   ],
+   "average_precision": [
+    0.25,
+    1.0
+   ],
+   "crimes_in_top_decile": [
+    0,
+    1
+   ],
+   "share_reviewed_to_find_all_crimes": [
+    0.167,
+    0.167
+   ]
+  }
+ ],
+ "escalation": {
+  "unseen": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "crimes": 4,
+     "crimes_escalated": 4,
+     "others": 35,
+     "others_escalated": 19
+    },
+    "full-v1-r2": {
+     "crimes": 4,
+     "crimes_escalated": 4,
+     "others": 35,
+     "others_escalated": 15
+    },
+    "full-v1-r3": {
+     "crimes": 4,
+     "crimes_escalated": 3,
+     "others": 35,
+     "others_escalated": 15
+    }
+   },
+   "majority": {
+    "crimes": 4,
+    "crimes_escalated": 4,
+    "others": 35,
+    "others_escalated": 16
+   }
+  },
+  "dev": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "crimes": 5,
+     "crimes_escalated": 5,
+     "others": 6,
+     "others_escalated": 0
+    },
+    "full-v1-r2": {
+     "crimes": 5,
+     "crimes_escalated": 5,
+     "others": 6,
+     "others_escalated": 0
+    },
+    "full-v1-r3": {
+     "crimes": 5,
+     "crimes_escalated": 5,
+     "others": 6,
+     "others_escalated": 1
+    }
+   },
+   "majority": {
+    "crimes": 5,
+    "crimes_escalated": 5,
+    "others": 6,
+    "others_escalated": 0
+   }
+  },
+  "all": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "crimes": 9,
+     "crimes_escalated": 9,
+     "others": 41,
+     "others_escalated": 19
+    },
+    "full-v1-r2": {
+     "crimes": 9,
+     "crimes_escalated": 9,
+     "others": 41,
+     "others_escalated": 15
+    },
+    "full-v1-r3": {
+     "crimes": 9,
+     "crimes_escalated": 8,
+     "others": 41,
+     "others_escalated": 16
+    }
+   },
+   "majority": {
+    "crimes": 9,
+    "crimes_escalated": 9,
+    "others": 41,
+    "others_escalated": 16
+   }
+  }
+ },
+ "flips": [
+  {
+   "alert": "AL-25VSGIENG2",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 60,
+    "full-v1-r2": 45,
+    "full-v1-r3": 40
+   }
+  },
+  {
+   "alert": "AL-4VUPWTWWNF",
+   "label": "legitimate",
+   "set": "dev",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "explained",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "escalate"
+   },
+   "risk": {
+    "full-v1-r1": 60,
+    "full-v1-r2": 45,
+    "full-v1-r3": 72
+   }
+  },
+  {
+   "alert": "AL-C4QJTLKLDC",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "escalate"
+   },
+   "risk": {
+    "full-v1-r1": 70,
+    "full-v1-r2": 45,
+    "full-v1-r3": 70
+   }
+  },
+  {
+   "alert": "AL-ELNGXL76GA",
+   "label": "crime",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "escalate",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 72,
+    "full-v1-r2": 72,
+    "full-v1-r3": 45
+   }
+  },
+  {
+   "alert": "AL-F56N2B6VE2",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "explained",
+    "full-v1-r2": "escalate",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 45,
+    "full-v1-r2": 70,
+    "full-v1-r3": 45
+   }
+  },
+  {
+   "alert": "AL-IVRKA75MZH",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 70,
+    "full-v1-r2": 45,
+    "full-v1-r3": 35
+   }
+  },
+  {
+   "alert": "AL-MAXVJE46WD",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "kyc_review",
+    "full-v1-r3": "kyc_review"
+   },
+   "risk": {
+    "full-v1-r1": 88,
+    "full-v1-r2": 72,
+    "full-v1-r3": 70
+   }
+  },
+  {
+   "alert": "AL-OFWNMSKUOF",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "escalate",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 72,
+    "full-v1-r2": 75,
+    "full-v1-r3": 40
+   }
+  },
+  {
+   "alert": "AL-OR7H3YTBWI",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "explained",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "escalate"
+   },
+   "risk": {
+    "full-v1-r1": 40,
+    "full-v1-r2": 35,
+    "full-v1-r3": 70
+   }
+  },
+  {
+   "alert": "AL-QQ6MHBBCTZ",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 2,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "escalate",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 70,
+    "full-v1-r2": 70,
+    "full-v1-r3": 55
+   }
+  },
+  {
+   "alert": "AL-QVLFJYVLQM",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 1,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "escalate"
+   },
+   "risk": {
+    "full-v1-r1": 75,
+    "full-v1-r2": 40,
+    "full-v1-r3": 80
+   }
+  },
+  {
+   "alert": "AL-U46FWXUJE2",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 2,
+   "recommendation": {
+    "full-v1-r1": "explained",
+    "full-v1-r2": "escalate",
+    "full-v1-r3": "explained"
+   },
+   "risk": {
+    "full-v1-r1": 45,
+    "full-v1-r2": 70,
+    "full-v1-r3": 45
+   }
+  },
+  {
+   "alert": "AL-WJ7I7LEC5H",
+   "label": "legitimate",
+   "set": "unseen",
+   "queue": 2,
+   "recommendation": {
+    "full-v1-r1": "escalate",
+    "full-v1-r2": "explained",
+    "full-v1-r3": "escalate"
+   },
+   "risk": {
+    "full-v1-r1": 75,
+    "full-v1-r2": 35,
+    "full-v1-r3": 65
+   }
+  }
+ ],
+ "faithfulness": {
+  "unseen": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "claims": 1446,
+     "supported": 1171,
+     "contradicted": 73,
+     "uncheckable": 202
+    },
+    "full-v1-r2": {
+     "claims": 1391,
+     "supported": 1170,
+     "contradicted": 80,
+     "uncheckable": 141
+    },
+    "full-v1-r3": {
+     "claims": 1440,
+     "supported": 1187,
+     "contradicted": 80,
+     "uncheckable": 173
+    }
+   },
+   "pooled": {
+    "claims": 4277,
+    "supported": 3528,
+    "contradicted": 233,
+    "uncheckable": 516
+   }
+  },
+  "dev": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "claims": 414,
+     "supported": 357,
+     "contradicted": 7,
+     "uncheckable": 50
+    },
+    "full-v1-r2": {
+     "claims": 417,
+     "supported": 350,
+     "contradicted": 8,
+     "uncheckable": 59
+    },
+    "full-v1-r3": {
+     "claims": 379,
+     "supported": 337,
+     "contradicted": 7,
+     "uncheckable": 35
+    }
+   },
+   "pooled": {
+    "claims": 1210,
+    "supported": 1044,
+    "contradicted": 22,
+    "uncheckable": 144
+   }
+  },
+  "all": {
+   "per_repeat": {
+    "full-v1-r1": {
+     "claims": 1860,
+     "supported": 1528,
+     "contradicted": 80,
+     "uncheckable": 252
+    },
+    "full-v1-r2": {
+     "claims": 1808,
+     "supported": 1520,
+     "contradicted": 88,
+     "uncheckable": 200
+    },
+    "full-v1-r3": {
+     "claims": 1819,
+     "supported": 1524,
+     "contradicted": 87,
+     "uncheckable": 208
+    }
+   },
+   "pooled": {
+    "claims": 5487,
+    "supported": 4572,
+    "contradicted": 255,
+    "uncheckable": 660
+   }
+  }
+ },
+ "citations": {
+  "unseen": {
+   "cited_ids": 562,
+   "resolved": 562,
+   "in_force": 562
+  },
+  "dev": {
+   "cited_ids": 168,
+   "resolved": 168,
+   "in_force": 168
+  },
+  "all": {
+   "cited_ids": 730,
+   "resolved": 730,
+   "in_force": 730
+  },
+  "gold": {
+   "required": 69,
+   "required_cited": 61,
+   "required_offered": 69,
+   "cited": 168,
+   "cited_correct": 151,
+   "unknown_ids": 0
+  }
+ },
+ "failures": []
+}

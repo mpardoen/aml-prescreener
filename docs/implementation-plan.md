@@ -45,7 +45,7 @@ person must be able to check how the numbers were made.
 | B1 | `run.py`: whole queues, repeats, resume | A1 | no | done 2026-11-12 (not committed) |
 | B2 | Write the evaluation protocol before the run | - | no | written 2026-11-12 (`docs/eval-protocol.md`), waiting for the user to read it; commit before B4 |
 | B3 | Ranking and multi-run scoring | B1, B2 | no | done 2026-11-12 (not committed) |
-| B4 | Full-queue run, 50 alerts x 3 | B1-B3 | **yes, approved** | todo |
+| B4 | Full-queue run, 50 alerts x 3 | B1-B3 | **yes, approved** | done 2026-11-12: 150 drafts, 0 errors; results in `docs/results/full-v1/` |
 | B5 | Results write-up and failure list | B4 | no | todo |
 | C1 | Audit of contradicted and uncheckable claims | B4 | no | todo |
 | C2 | Scorer and extractor fixes, with tests | C1 | small, approved with B4 | todo |
