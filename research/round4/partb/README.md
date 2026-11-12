@@ -57,3 +57,7 @@ ollama pull bge-m3 && ollama pull qwen3-embedding:4b
 ```
 
 `raw/`, `data/` and `.venv/` are rebuilt by these scripts and are not meant to be committed.
+
+**Note (2026-11-12):** the scripts, catalogue and questions are now maintained as `legal/` at the
+repository root (paths via `LEGAL_CORPUS`, `LEGAL_RAW`; Qwen only unless `--bge`). This folder is
+kept unchanged as the research record.

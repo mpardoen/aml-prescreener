@@ -130,3 +130,27 @@ Implementation plan task A1: committed dataset v1.3 and its code, then the docum
 
 ## 2026-11-12 A2 done
 `research/` is now in git (263 text files, about 10.4 MB; PDFs, binaries, raw corpora and the partb venv/data are ignored via `research/.gitignore`). `research/SOURCES.md` lists the 141 ignored source files with SHA-256 and mtime; URLs were recoverable for the FI decisions, two FI documents, two Finanspolisen reports and the lagen.nu API, and are marked "not recorded" for 78 others. No credentials found (`round3-keys/`, `round4-keys/` kept as sampling keys).
+
+## 2026-11-12 A3 built, acceptance (b) differs
+Implementation plan task A3: new top-level `legal/` (fetch, build_units, index, evaluate, lanes, catalogue, questions, README, requirements; Qwen only unless `--bge`); `analyzer/config.py` `LEGAL_INDEX` now defaults to `legal/data/lancedb`. Rebuilt the index from the corpus. (a) passes (27/32 on Q01-Q32). (b) fails: source lists differ from `showcases-v6a` in all 11 alerts, and the October index differs too, because the embedding build behind the October vectors is no longer the one running (cosine 0.9992). Stopped per the plan; decision needed, details under A3 in `docs/implementation-plan.md`. Not committed.
+
+## 2026-11-12 A4 written
+`docs/setup.md` (clone to `check.py`, env-variable table, CPU query-embedding timing 0.14 s warm) and env overrides `DATASET`, `RUNS`, `OLLAMA_EMBED` in `analyzer/config.py`. `check.py` passes on the desktop; the Linux run is for the user.
+
+## 2026-11-12 A5 edits made
+`docs/aml-triage-go-no-go-onepager.md`: new "Decision" section (GO, criteria a-c with file references and the caveat that showcases are tuned, not measured), section 6 no longer mentions the simulated analyst decision. `docs/demo-proposal.md`: comparison is against injected ground truth and later human reviewer decisions; audience named. Waiting for the user to accept the diff.
+
+## 2026-11-12 B2 written
+`docs/eval-protocol.md`: frozen versions, dev (11) / unseen (39) sets with counts checked against the data (unseen: 4 crime, 1 review needed, 34 legitimate), ranking on mean risk over 3 repeats with best/worst tie order, escalation, faithfulness, citations, small-sample statement, what will not be done. One reading of the plan is flagged for the user: headline ranking is on the unseen alerts ranked among themselves. Not committed until the user has read it.
+
+## 2026-11-12 B1 done
+`analyzer/run.py` rewritten into functions: `--queue 1|2|all`, `--repeat N` (names `NAME-r1..rN`), resume (skip a record holding a draft, retry errors, a dry run never overwrites a draft), `--workers K` (parallel drafts, sequential legal search), `run.json` per run folder (tokens, errors, wall-clock). `draft.py`, `evidence.py`, `legal.py` untouched. `analyzer/test_offline.py` extended (queue selection 35+15, repeat names, resume, parallel) with the mocked client; passes. `run.py --queue all --dry-run --name b1-check` writes 50 records (35 + 15), 0 errors in 32 s; the showcase dry run gives source lists identical to the pre-refactor one. Not committed.
+
+## 2026-11-12 B3 done
+New `analyzer/ranking.py` (tie-aware ranking: best/worst case for crimes within score ties, pooled within-queue ranks, dev/unseen split) and `analyzer/score_runs.py` (repeats: mean-risk ranking, per-repeat range, majority escalation, flips, pooled faithfulness, citation checks; writes `summary.md` and `summary.json`, layout in its docstring). `analyzer/score_run.py` gains a "By set" and a "Ranking" section (only when the run holds both sets or a whole queue) and a helper `aggregate()`; `showcases-v6a` rescored with `--no-extract` gives a byte-identical `report.md`. `analyzer/test_scoring.py`: made-up scores for ties, pooled ranking, the split on the real dataset (11 + 39 alerts, 5 + 4 crimes) and a fake 3-repeat whole-queue run through both scripts; agrees with `datagen/scoring.ranking()` when there are no ties; B0/B1 reproduce the review figures (AUC 0.713/0.972 and 0.661/0.778). `datagen/scoring.py` unchanged. Not committed.
+
+## 2026-11-12 User decisions on A3, A5; B2 and A4 still open
+A3: the user chose the rebuilt index (`legal/data/lancedb`) as the reference; the October index copy is not kept as reference, and B4 will use the rebuilt one for all repeats. A3 is closed. A5: the user accepted the diff of the one-pager and demo proposal. B2 (`docs/eval-protocol.md`, including the unseen-headline reading) and A4 (Linux run of `docs/setup.md`) cannot be checked by the user at the moment and stay open. Commit of the pending work waits until A and B are settled; B4 does not start before B2 is accepted and committed. Nothing committed, no paid calls.
+
+## 2026-11-12 B2 amended after the user's review
+The user accepted the protocol overall and pointed out that legally every alert needs a human review, before reporting a crime and also before closing an alert as legitimate; the analyzer only documents and assesses. `docs/eval-protocol.md` now says so in section 1 (no figure means "skip review"; ranking = suggested review order; a missed crime is a prioritisation failure, not a saved review), and the metric "share reviewed to find all crimes" and the escalation section are reworded accordingly. The metric itself and `ranking.py` are unchanged (the column name "share reviewed" in reports is kept; B5 explains it). Still not committed.

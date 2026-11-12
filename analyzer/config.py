@@ -3,9 +3,9 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-DATASET = os.path.join(ROOT, "data", "synthetic", "v1.3")
+DATASET = os.environ.get("DATASET", os.path.join(ROOT, "data", "synthetic", "v1.3"))
 DATAGEN = os.path.join(ROOT, "datagen")
-RUNS = os.path.join(HERE, "runs")
+RUNS = os.environ.get("RUNS", os.path.join(HERE, "runs"))
 
 # A small model on purpose: its output should resemble what a locally run model would give
 # (the answering model must eventually run locally, docs/history.md 2026-10-18).
@@ -13,10 +13,10 @@ MODEL = "claude-haiku-5-5"
 EFFORT = "medium"
 MAX_TOKENS = 16000
 
-# The legal index built in research round 4 part B (LanceDB, local, not in git), and the
-# Ollama embedding model it was built with.
-LEGAL_INDEX = os.environ.get("LEGAL_INDEX", os.path.join(ROOT, "research", "round4", "partb", "data", "lancedb"))
-OLLAMA_EMBED = "http://127.0.0.1:11434/api/embed"  # "localhost" tries IPv6 first on Windows
+# The legal index built by legal/index.py (LanceDB, local, not in git), and the Ollama
+# embedding model it was built with.
+LEGAL_INDEX = os.environ.get("LEGAL_INDEX", os.path.join(ROOT, "legal", "data", "lancedb"))
+OLLAMA_EMBED = os.environ.get("OLLAMA_EMBED", "http://127.0.0.1:11434/api/embed")  # "localhost" tries IPv6 first on Windows
 EMBED_MODEL = "qwen3-embedding:4b"
 LAW_PER_QUERY = 5  # binding texts and guidance per legal question
 MATERIAL_PER_QUERY = 3  # decisions and preparatory works per legal question

@@ -5,6 +5,24 @@ is doable, before committing further build time. Each section below is a
 question the spike must answer. Stalling on a section tells you exactly
 where the real risk is.
 
+## Decision
+
+**GO**, recorded 2026-11-12. The three criteria of the Decision Rule below are met, in a larger
+form than the spike asked for:
+
+- (a) synthetic data: Fiktivbanken dataset v1.3, 327,004 transactions for 500 customers, 56 cases
+  including 15 crimes of five injected typologies (T1, T2, T2b, T3, T4), reproducible from seed
+  20261019 (`data/synthetic/v1.3/README.md`, `datagen/build.py --check-repro`).
+- (b) rules producing alerts: six rules (`data/synthetic/v1.3/rules.csv`, `datagen/rules.py`)
+  produce 50 queued alerts in two queues (35 under the Swedish act, 15 under the EU AMLR).
+- (c) an LLM narrative that reads as plausible: the analyzer drafts a narrative, risk score and
+  citations per alert (`analyzer/draft.py`); on the 11 queued showcases it escalated 5 of 5
+  crimes and cited all 23 required provisions (`analyzer/runs/showcases-v6a/report.md`). These are
+  tuned showcases, not a measured result; the 50-alert measurement is plan task B4.
+
+What "GO" does not say: nothing here is measured on unseen alerts yet, and the analyzer never
+closes or decides an alert. Next steps are in `docs/implementation-plan.md`.
+
 ## 1. The 90-Second Demo
 
 Write the demo script *first*, before any code:
@@ -77,9 +95,9 @@ Three numbers the write-up should report:
   claim made?
 
 Definitions supported by research round 3 (`research/round3/build-inputs.md`,
-section 5): ranking quality against the injected truth and, separately,
-against the simulated analyst decision, which the literature treats as a
-noisy proxy; faithfulness as the share of extracted claims (amounts, dates,
+section 5): ranking quality against the injected truth (a simulated analyst decision was
+dropped on 2026-10-19; decisions by human reviewers, plan task F2, will be a
+second, noisier reference once collected); faithfulness as the share of extracted claims (amounts, dates,
 counts, counterparties) that match the data, checked deterministically;
 citation accuracy including whether the cited provision was in force on the
 alert's date.

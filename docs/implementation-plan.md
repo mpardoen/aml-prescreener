@@ -39,12 +39,12 @@ person must be able to check how the numbers were made.
 |---|---|---|---|---|
 | A1 | Commit pending work, clean `.gitignore` | - | no | done 2026-11-12 (`research/` stays untracked until A2) |
 | A2 | Put `research/` in git | A1 | no | done 2026-11-12 |
-| A3 | Move the legal index build to `legal/` | A2 | no | todo |
-| A4 | Setup on any machine | A3 | no | todo |
-| A5 | Record the GO decision, fix the demo proposal | - | no | todo |
-| B1 | `run.py`: whole queues, repeats, resume | A1 | no | todo |
-| B2 | Write the evaluation protocol before the run | - | no | todo |
-| B3 | Ranking and multi-run scoring | B1, B2 | no | todo |
+| A3 | Move the legal index build to `legal/` | A2 | no | done 2026-11-12 (not committed): (a) passes; (b) differs; user decided to use the rebuilt index as the reference |
+| A4 | Setup on any machine | A3 | no | written 2026-11-12; waiting for the Linux run by the user (see task) |
+| A5 | Record the GO decision, fix the demo proposal | - | no | done 2026-11-12 (not committed): diff accepted by the user |
+| B1 | `run.py`: whole queues, repeats, resume | A1 | no | done 2026-11-12 (not committed) |
+| B2 | Write the evaluation protocol before the run | - | no | written 2026-11-12 (`docs/eval-protocol.md`), waiting for the user to read it; commit before B4 |
+| B3 | Ranking and multi-run scoring | B1, B2 | no | done 2026-11-12 (not committed) |
 | B4 | Full-queue run, 50 alerts x 3 | B1-B3 | **yes, approved** | todo |
 | B5 | Results write-up and failure list | B4 | no | todo |
 | C1 | Audit of contradicted and uncheckable claims | B4 | no | todo |
@@ -138,6 +138,27 @@ Acceptance (regression, free): rebuild the index from the corpus into `legal/dat
 exactly the same `(doc, ref, version)` list in the same order as `analyzer/runs/showcases-v6a`.
 If (b) differs, stop and report the difference; do not adjust the gold or the questions.
 
+**Status 2026-11-12 (in progress, not committed).** Done: `legal/` (scripts, catalogue, questions,
+`README.md` with the simplifications section verbatim and the 1,678 vs 1,588 answer,
+`requirements.txt`), `analyzer/config.py` default `LEGAL_INDEX`, note in `research/round4/partb/README.md`.
+`legal/data/units.jsonl` is byte-identical to the research build. The index was rebuilt from scratch
+(Qwen only, 187 s on the GPU).
+- (a) passes: on Q01-Q32 Qwen + date finds 27/32 at hit@10 (research: 27/32); the two-lane arm finds
+  27/32 in its lane with the same five misses (Q03 Q04 Q08 Q15 Q21). Q33-Q35 separately: 2 of 3 in the
+  two-lane arm (Q35 missed); Qwen + date 2/3 at hit@10. Smaller figures moved: hybrid Qwen + date
+  hit@5 23 (research 24), Qwen + date hit@5 23 (22), two-lane hit@1 19 (20).
+- (b) differs: 0 of 11 alerts get the same ordered `(doc, ref, version)` list as `showcases-v6a`;
+  per alert 36-44 sources, 32-42 shared with v6a, 3-8 positions differ, mostly in the tail. The
+  cause is not the rebuild: the original October index also gives only 4 of 11 identical lists
+  (differences of 2-3 positions, at most one source). Query embeddings are deterministic today
+  (cosine 1.0 on repeats), but a fresh embedding of a unit has cosine 0.9992 against the October
+  cache (new cache: 1.0; whole-cache cosine min 0.9971, median 0.9992), so the Ollama/model build
+  that produced the October vectors is not the one running now. Dry-run folders:
+  `analyzer/runs/a3-check` (new index) and `analyzer/runs/a3-check-oldindex`.
+- Open decision for the user: accept the rebuilt index as the reference from now on (B4 then uses
+  it for every run, so runs are comparable among themselves, but not with v6a/v7 at the source
+  level), or keep the October index copy as the reference. Nothing in gold or questions was changed.
+
 ### A4. Setup on any machine
 - `docs/setup.md`: clone, create `.venv`, install `datagen/`, `analyzer/` and `legal/`
   requirements, Ollama and `qwen3-embedding:4b`, fetch the corpus (`research/SOURCES.md`), build
@@ -151,6 +172,13 @@ If (b) differs, stop and report the difference; do not adjust the gold or the qu
 
 Acceptance: `analyzer/check.py` passes after following `setup.md` from a fresh clone on the Linux
 laptop or server (the user runs this; list the exact commands for them).
+
+**Status 2026-11-12.** `docs/setup.md` written; `analyzer/config.py` takes `DATASET`, `RUNS` and
+`OLLAMA_EMBED` from the environment. `analyzer/check.py` passes on the desktop. One query embedding
+on CPU: 0.14 s warm, 3.3 s on the first call (Ryzen 7 9700X, `num_gpu: 0`). Still open: the user runs
+`docs/setup.md` on the Linux laptop or server and reports whether `analyzer/check.py` passes. Exact
+commands for that run: steps 1-6 of `docs/setup.md`; it needs `legal/data/lancedb` copied from the
+desktop (or a rebuild) and `research/round3/corpus/raw/amlr-2024-1624.xhtml` copied over.
 
 ### A5. Record the GO decision, fix the demo proposal
 - `docs/aml-triage-go-no-go-onepager.md`: add a short "Decision" section at the top: GO, date, and
