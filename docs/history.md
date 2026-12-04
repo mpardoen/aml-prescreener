@@ -160,3 +160,6 @@ The user accepted the protocol overall and pointed out that legally every alert 
 
 ## 2026-11-12 B5 written
 `docs/results/full-v1/README.md`: results of full-v1 following the protocol: headline on the 39 unseen alerts (pooled AUC 0.83 on mean score, single repeats 0.74-0.83, B0 0.68, B1 0.59; 4 crimes only), dev separately (1.0), escalation 9/9 crimes and 16/41 other alerts by majority (all 16 are look-alike legitimate cases: L3 4/4, L4 5/6, L4b 5/6, L2 1/5, L1b 1/5), one crime (AL-ELNGXL76GA, T2b) rated "explained" in repeat 3, 13 alerts flipping between repeats, faithfulness 83.3% supported / 4.6% contradicted / 12.0% uncheckable (extractor not audited), citations 730/730 resolved and in force, and the limits. The text says that every alert needs human review. Rule 6 (freeze) is NOT lifted until the user has read it; the `docs/status-report.html` decision is open. Not committed.
+
+## 2026-12-04 legal/README.md brought up to date
+Added the reference-index section (rebuilt index is the reference since the A3 decision; identity: 1,678 rows, units.jsonl hash; embedding drift versus the October index; retrieval figures on the rebuild; consequences for comparing with older runs) and rows for `requirements.txt` and `results/` in the file table. Simplifications and units-vs-summaries sections unchanged.

@@ -15,6 +15,8 @@ Tracked, rebuildable copy of the index built in research round 4 part B
 | `questions.jsonl` | 32 original test questions (Q1-Q32) plus Q33-Q35, with answer keys |
 | `evaluate.py` | Runs the retrieval arms on every question and writes `results/`. Without `--bge` only the keyword and Qwen arms run |
 | `lanes.py` | Scores the two-lane arms per lane |
+| `requirements.txt` | Pinned packages (lancedb, numpy, pandas, pyarrow, tzdata); same versions as `analyzer/requirements.txt` |
+| `results/` | Output of `evaluate.py` on the rebuilt index: `summary.md` (arm tables, per-question ranks) and `runs.jsonl`. Tracked |
 
 ## Rebuild
 
@@ -31,6 +33,29 @@ On Linux use `.venv/bin/python`. Environment variables: `LEGAL_CORPUS` (extracte
 `raw/amlr-2024-1624.xhtml`; default `research/round3/corpus`), `LEGAL_RAW` (lagen.nu JSON),
 `LEGAL_INDEX` (read by the analyzer). The corpus downloads are listed in `research/SOURCES.md`.
 `data/` is ignored; the built `data/lancedb` folder can be copied between machines instead of rebuilt.
+
+## The reference index
+
+The index built here (rebuilt 2026-11-12, task A3) is the **reference index** from now on. The
+analyzer's 50-alert run `full-v1` (task B4) used it for all three repeats. Its identity:
+
+- table `units`: 1,678 rows; `data/units.jsonl`: 1,678 lines, SHA-256 `62b442fd739a58d912773b54df1cff838e49e55924429259560bb8c89069a58d`
+  (byte-identical to the research build in `research/round4/partb/`);
+- embeddings: `qwen3-embedding:4b` through Ollama (Qwen only; bge-m3 is not built by default);
+- retrieval as in `analyzer/legal.py`: hybrid keyword + vector, date filter, two lanes.
+
+**It does not reproduce the October index exactly.** Embeddings computed today differ slightly from
+those cached in October (cosine about 0.9992 per unit, at least 0.9971), although the same text and
+model give the same embedding on repeated runs today. The ordered source lists of the 11 showcases
+therefore differ from the October run `showcases-v6a` for all 11 alerts (the October index copy
+itself reproduces that run for only 4 of 11). Retrieval quality is unchanged within noise: on
+Q01-Q32 `qwen3-4b + date` finds 27/32 at hit@10, and the two-lane arm finds 27/32 in its lane with the same five
+misses (Q03, Q04, Q08, Q15, Q21); on Q33-Q35 the two-lane arm finds 2 of 3 (Q35 missed). Smaller figures such
+as hit@1 and hit@5 moved by one or two questions. The tables in `results/summary.md` are from the rebuild
+and replace the research-round figures. The gold answers and questions were not changed.
+Consequence: results from before 2026-11-12 (`showcases-v6a/b`) and from `full-v1` are not directly
+comparable at the level of source lists. After any rebuild, an analyzer run must use one index for all
+its repeats. A change of the index, the questions or the source counts belongs to phase G.
 
 ## Simplifications to know about
 
