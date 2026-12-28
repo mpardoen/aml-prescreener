@@ -137,7 +137,7 @@ def main():
     show = {r["alert_id"]: r for r in read_csv("showcase.csv") if r["alert_id"]}
     client = None
     recs = [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob(os.path.join(run_dir, "AL-*.json")))]
-    rows, all_claims = [], []
+    rows, all_claims, claim_versions = [], [], set()
     for rec in recs:
         aid = rec["alert_id"]
         if "draft" not in rec:
@@ -146,6 +146,7 @@ def main():
         cache = os.path.join(run_dir, f"claims_{aid}.json")
         if os.path.exists(cache):
             cl = json.load(open(cache, encoding="utf-8"))
+            claim_versions.add(cl.get("prompt_version", "claims-v2"))
         elif args.no_extract:
             cl = None
         else:
@@ -154,6 +155,7 @@ def main():
             kinds = {k: v[1] for k, v in facts[aid].items()}
             extracted, meta = CL.extract(client, checked_text(rec["draft"]), kinds, counterparty_labels(facts[aid]))
             cl = {"prompt_version": CL.PROMPT_VERSION, "model": CL.EXTRACTOR_MODEL, "claims": extracted, "meta": meta}
+            claim_versions.add(CL.PROMPT_VERSION)
             with open(cache, "w", encoding="utf-8", newline="\n") as f:
                 json.dump(cl, f, indent=1, ensure_ascii=False)
         row = {"alert": aid, "showcase": show[aid]["showcase_id"] if aid in show else "", "label": labels.get(aid, ""),
@@ -174,7 +176,8 @@ def main():
         rows.append(row)
     lines = [f"# Run {os.path.basename(run_dir)}", "",
              f"Model {recs[0].get('model')} (effort {recs[0].get('effort')}), prompt {recs[0].get('prompt_version')}; "
-             f"claims extracted by {CL.EXTRACTOR_MODEL} ({CL.PROMPT_VERSION}).", "",
+             f"claims extracted by {CL.EXTRACTOR_MODEL} ({', '.join(sorted(claim_versions)) or CL.PROMPT_VERSION}), "
+             f"scored by {S.SCORER_VERSION}.", "",
              "| Alert | Showcase | Label | Recommendation | Risk | KYC action | Claims | Supported | Contradicted | Uncheckable | Required citations | Citations correct |",
              "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:

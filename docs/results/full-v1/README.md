@@ -26,8 +26,9 @@ is a prioritisation and documentation failure that a person would still have to 
 - Every citation points to a source that was offered and was in force on the alert's date (730/730).
   Whether the cited provision supports the claim was not measured on the unseen alerts.
 - 83% of the facts stated in the narratives were confirmed by the data, 4.6% were scored as
-  contradicted and 12% could not be checked. The "contradicted" figure is likely too high because
-  of checker artefacts; task C1 audits it.
+  contradicted and 12% could not be checked. Task C1 audited the contradicted claims: only 28 of the
+  255 (0.5% of all claims) were errors of the drafter, the rest were checker artefacts
+  (`docs/results/claim-audit.md`). After the checker fixes of task C2, 4.6% became 1.2% (section 6a).
 
 ## 2. Sets
 
@@ -125,6 +126,34 @@ Limits: the checker is the same small model as the drafter, and earlier reviews 
 contradicted share on unseen alerts (5.4% against 1.8%) may reflect such artefacts on fact types the
 tuning did not cover. Task C1 audits them; any scorer fix gets a version and earlier runs are
 rescored.
+
+## 6a. Faithfulness after the checker fixes (tasks C1 and C2)
+
+The same 150 drafts were checked again with a new claim extractor (claims-v3: one-line descriptions
+next to the fact names that were misread, and "none" for a figure that covers only part of the
+alert) and a new scorer (scorer-v2: diacritics, plurals, year-only dates, whole numbers for
+ratios; `datagen/test_scoring.py` holds a case that must still fail for each relaxation). The drafts
+are unchanged. Claims are counted over all 50 alerts and 3 repeats.
+
+| Check | Claims | Supported | Contradicted | Uncheckable |
+|---|---|---|---|---|
+| claims-v2, scorer-v1 (section 6) | 5,487 | 83.3% | 4.6% (255) | 12.0% (660) |
+| claims-v2, scorer-v2 (same claims) | 5,487 | 83.8% | 4.1% | 12.0% |
+| claims-v3, scorer-v2 | 5,047 | 88.0% | 1.2% (59) | 10.9% (549) |
+
+Unseen alerts only, pooled: contradicted 5.4% (v2/v1) and 4.9% (v2 claims, scorer-v2) become 1.3%
+(claims-v3). The scorer change alone explains little; the extractor change explains most.
+
+What is left of the 59 contradicted claims, read from the list, not yet classified one by one: 24
+are the "balance rose from X" error of the drafter (X is the balance after the first deposit; see
+the audit, finding 2); a handful more are drafter errors (a count of 10 senders where the rule says
+9, "surname and birth year" where the pack says "name + birth year"); about 30 are the scope
+problem on the three high-value alerts AL-OL7YIY, AL-V7CKGV and AL-N2B6B4, where the facts cover an
+earlier transaction from 2026-03-25 that the narrative does not count in the pattern. The plan's
+acceptance (every remaining contradicted claim is, by a second read, a drafter error) is therefore
+**not met**: about half are. Closing the gap needs facts for the rule-computed values and for the
+cluster (a dataset change, v1.4, which waits for a decision). The extractor also finds fewer
+claims (5,047 against 5,487), so the shares are not over identical claim sets.
 
 ## 7. Citations
 

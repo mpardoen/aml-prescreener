@@ -215,7 +215,8 @@ def markdown(s):
         L.append("None.")
     L += ["", "## Faithfulness", ""]
     if s["faithfulness"]:
-        L += ["Claims are extracted by the same small model as the drafter; task C1 audits the contradicted ones.", "",
+        L += [f"Claims are extracted by the same small model as the drafter and scored by {S.SCORER_VERSION}; "
+              "`docs/results/claim-audit.md` (task C1) audits the contradicted ones.", "",
               "| Set | Repeat | Claims | Supported | Contradicted | Uncheckable |", "|---|---|---|---|---|---|"]
         for st in SETS:
             rows = list(s["faithfulness"][st]["per_repeat"].items()) + [("**pooled**", s["faithfulness"][st]["pooled"])]
