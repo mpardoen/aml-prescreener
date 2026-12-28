@@ -1,0 +1,40 @@
+name: Feature or task
+description: A change to the analyzer, data, evaluation or docs. Every change starts as one of these.
+labels: ["feature"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What should be true after this is done, and why. One short paragraph.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance checks
+      description: Checkable statements, as a task list. A reviewer must be able to tick each one from the PR alone.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [analyzer, datagen, legal, eval, docs, repo]
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints (docs/implementation-plan.md, "Rules for agents")
+      options:
+        - label: Touches frozen files (draft.py, evidence.py, claims.py prompts, legal questions, gold citations). Needs the freeze lifted first.
+        - label: Needs paid model calls. Approval and budget are stated above.
+        - label: Changes a measuring tool (scorer or extractor). Needs a version bump, a test and a side-by-side rescore.
+  - type: textarea
+    id: open
+    attributes:
+      label: Open decisions
+      description: Anything the owner must decide before work starts. Leave empty if none.
