@@ -175,3 +175,6 @@ Scorer-v2 (`datagen/scoring.py`, `SCORER_VERSION`, tests in `datagen/test_scorin
 
 ## 2026-12-28 12:00
 Set up the GitHub-centred lifecycle (uncommitted): Issue forms and PR template in `.github/`, CI in `.github/workflows/ci.yml` (scoring and offline tests, dataset repro, frozen-file guard), `CONTRIBUTING.md` with the workflow, and `scripts/github-setup.sh` for labels, milestones and the `main` ruleset. `gh` is not installed on this machine, so nothing was applied to GitHub yet.
+
+## 2026-12-28 13:00
+GitHub set up and PR #1 (`dataset-v1` -> `main`) opened with 21 Issues (#2-#22) from the plan. Fixed CI: `.github/workflows/ci.yml` now also runs on `labeled`/`unlabeled` so `freeze-lifted` is seen, and `frozen-files` was added to the required checks in the `main` ruleset (and in `scripts/github-setup.sh`).

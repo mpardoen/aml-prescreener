@@ -32,7 +32,7 @@ gh api "repos/$repo/rulesets" --input - >/dev/null <<JSON
       "dismiss_stale_reviews_on_push": false, "require_code_owner_review": false,
       "require_last_push_approval": false, "required_review_thread_resolution": false}},
     {"type": "required_status_checks", "parameters": {"strict_required_status_checks_policy": true,
-      "required_status_checks": [{"context": "tests"}, {"context": "dataset-repro"}]}},
+      "required_status_checks": [{"context": "tests"}, {"context": "dataset-repro"}, {"context": "frozen-files"}]}},
     {"type": "non_fast_forward"},
     {"type": "deletion"}
   ]
