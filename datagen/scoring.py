@@ -12,6 +12,7 @@ import math
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -134,12 +135,50 @@ COUNTRIES = {"belgium": "be", "germany": "de", "iraq": "iq", "lithuania": "lt", 
 FILLER = {"customer", "the", "a", "an"}  # "private customer" states the type "private"
 
 
+SCORER_VERSION = "scorer-v2"  # v1: the scorer of the first full-v1 report; v2: task C2 (see CHANGES below)
+# v2: words are compared without diacritics (Insättning = Insattning) and without a plural s
+# (deposit machines = deposit machine); a set item matches a data item when the words of one are
+# part of the words of the other (never an item that matches nothing); a year alone matches a
+# date in that year; a month written out matches YYYY-MM; an approximate whole number matches a
+# ratio it is the integer part of.
+
+MONTHS = {m: i + 1 for i, m in enumerate(
+    "january february march april may june july august september october november december".split())}
+
+
+def _fold(t):
+    """Lower-case without diacritics: ä -> a, ö -> o, å -> a, é -> e."""
+    return "".join(c for c in unicodedata.normalize("NFKD", str(t).lower()) if not unicodedata.combining(c))
+
+
 def _words(x):
-    """Lower-case words without punctuation, filler words dropped, country names as codes."""
-    t = re.sub(r"[^\w\s]|_", " ", str(x).lower())
+    """Lower-case words without diacritics and punctuation, filler words dropped, a plural s
+    dropped, country names as codes."""
+    t = re.sub(r"[^\w\s]|_", " ", _fold(x))
     for name, code in COUNTRIES.items():
-        t = re.sub(rf"\b{name}\b", code, t)
-    return [w for w in t.split() if w not in FILLER]
+        t = re.sub(rf"\b{_fold(name)}\b", code, t)
+    words = [w for w in t.split() if w not in FILLER]
+    return [w[:-1] if len(w) > 3 and w.endswith("s") and not w.endswith("ss") else w for w in words]
+
+
+def _item_match(a, b):
+    """Two items match when their word lists are equal or one is part of the other."""
+    return bool(a) and bool(b) and (a == b or set(a) <= set(b) or set(b) <= set(a))
+
+
+def _month_match(claim, value):
+    """"April 2025" or "2025-04" against the value 2025-04; also "same month a year earlier",
+    which restates what the fact is."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})", str(value).strip())
+    if not m:
+        return False
+    c = _fold(claim).strip()
+    if re.fullmatch(r"same month (a year earlier|last year|the year before)", c):
+        return True
+    for name, i in MONTHS.items():
+        if re.fullmatch(rf"{name}\s+{m.group(1)}", c):
+            return i == int(m.group(2))
+    return False
 
 
 def _text_match(claim, value):
@@ -149,7 +188,7 @@ def _text_match(claim, value):
     a, b = _words(claim), _words(value)
     if not a or not b:
         return a == b
-    return a == b or set(a) <= set(b) or set(b) <= set(a)
+    return _item_match(a, b)
 
 
 def verdict(fact, claim_value, approx=False):
@@ -164,9 +203,14 @@ def verdict(fact, claim_value, approx=False):
         tol = {"money": 0.005, "number": 1e-9, "share": 0.005}[kind]
         if approx:
             tol = max(tol, abs(b) * 0.02)
+        if kind == "share" and a == int(a) and int(a) in (math.floor(b), round(b)) and b >= 1:
+            return "supported"  # "13 years" for 13.86, "about 19 times" for 19.69
         return "supported" if abs(a - b) <= tol else "contradicted"
     if kind == "date":
-        return "supported" if str(claim_value)[:10] == value[:10] else "contradicted"
+        c = str(claim_value).strip()
+        if re.fullmatch(r"\d{4}", c):  # a year alone
+            return "supported" if c == value[:4] else "contradicted"
+        return "supported" if c[:10] == value[:10] else "contradicted"
     if kind == "timestamp":
         # a claim may give the date only, or the time with a space instead of T
         c = str(claim_value).strip().replace(" ", "T", 1)
@@ -174,11 +218,13 @@ def verdict(fact, claim_value, approx=False):
         return "supported" if c[:n] == value[:n] else "contradicted"
     if kind == "set":
         items = claim_value if isinstance(claim_value, list) else str(claim_value).split(";")
-        got = {" ".join(_words(x)) for x in items if _words(x)}
-        have = {" ".join(_words(x)) for x in value.split(";") if _words(x)}
+        got = [_words(x) for x in items if _words(x)]
+        have = [_words(x) for x in value.split(";") if _words(x)]
         if not have:  # an empty set: only a claim of none matches
             return "supported" if not got else "contradicted"
-        return "supported" if got and got <= have else "contradicted"
+        return "supported" if got and all(any(_item_match(g, h) for h in have) for g in got) else "contradicted"
+    if _month_match(claim_value, value):
+        return "supported"
     return "supported" if _text_match(claim_value, value) else "contradicted"
 
 
