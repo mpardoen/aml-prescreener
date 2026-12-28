@@ -1,0 +1,1184 @@
+
+=== PDF page 1 ===
+Finanspolisens
+årsrapport 2023
+
+Polismyndigheten
+
+Mars 2024
+
+=== PDF page 2 ===
+Förord                                                                3
+
+Finanspolisens uppdrag och verksamhet                                 4
+
+Så här arbetar finanspolisen                                          4
+
+Ökning av dispositionsförbud                                          6
+
+Rapporteringen till finanspolisen                                     8
+
+Penningtvätt                                                          12
+
+Professionella penningtvättsaktörer                                   12
+
+Internationella flöden av kontanter                                   13
+
+Hawala – transaktioner utanför de reguljära betalningssystemen        14
+
+Pengar tvättas via kryptovaluta                                       14
+
+Penningtvätt via företag                                              15
+
+Finanspolisens operativa arbete                                       16
+
+Finansiering av terrorism                                             18
+
+Våldsbejakande extremister                                            18
+
+Operativt arbete                                                      19
+
+Återkoppling till verksamhetsutövare                                  20
+
+Strategisk och operativ samverkan                                     22
+
+Myndighetsgemensamma ärenden                                          22
+
+Samordningsfunktionen mot penningtvätt och finansiering av terrorism  22
+
+Samverkan med tillsynsmyndigheter och kreditinstitut                  23
+
+Internationell samverkan                                              24
+
+Ny lagstiftning                                                       26
+
+Fortsatt förhandling om AML-paketet                                   26
+
+Pågående utredningar                                                  26
+
+Behov av ny lagstiftning                                              26
+
+Vanliga frågor till finanspolisen                                     28
+
+=== PDF page 3 ===
+                                                                                                                                                                 Förord﻿
+
+Finanspolisens verksamhet har under 2023 präglats av de kriminella nätverken som utövar
+det dödliga våldet, en alltmer internationell organiserad brottslighet och den höjda terrorhot-
+nivån. Inom den organiserade brottsligheten är det ekonomisk vinning som är den främsta
+drivkraften, och finanspolisen kan konstatera att de kriminella nätverken i allt högre grad
+lägger ut penningtvätten på entreprenad. De professionella penningtvättarna, så kallade
+PML-aktörer, bistår genom sin yrkesroll eller specialistkunskap med penningtvätt och andra
+brottsupplägg. På så sätt hjälper de till att finansiera den pågående våldsspiralen. Eftersom
+många PML-aktörer tillhör en funktion som annars är till för att skydda det finansiella
+systemet, exempelvis en bank eller en revisorsbyrå, är denna brottslighet uppenbart samhälls-
+hotande. Det finns även exempel på att advokater, som har en tydlig förtroenderoll inom rätts-
+systemet, möjliggör penningtvätt för kriminella nätverk – något som i sig är systemhotande.
+
+   Illegala kryptoväxlare, penningtvätt via företag och omfattande illegal utförsel av
+svenska kontanter är andra framträdande delar av den ekonomiska brottsligheten.
+Kryptohandelns globala omfattning gör det lätt för de kriminella penningflödena att nå
+internationella brottsarenor, i en tid då efterfrågan på snabba och gränsöverskridande
+transaktioner för penningtvätt och finansiering av grov brottslighet ökar. Samtidigt trans-
+porteras svenska kontanter i miljardbelopp ut ur Sverige varje år – pengar som troligen
+utgör ett led i internationella penningtvättsupplägg. Inom Sverige kan ett penningtvätts-
+upplägg innehålla ett eller flera företag som tillskansar sig pengar på illegala grunder, både
+genom åtkomst till välfärdssystemet och genom exempelvis falska fakturor och fabricerade
+lån. Dessa fenomen och modus behöver upptäckas och förhindras, både med hjälp av lag-
+stiftare, myndigheter och verksamhetsutövare.
+
+   För att bekämpa den ekonomiska brottsligheten är samarbeten en viktig del, och under
+2023 blev en ny typ av samverkan möjlig. Den nya typen av samverkan innebär att brotts-
+bekämpande myndigheter, kreditinstitut och tillsynsmyndigheter nu kan dela information
+med varandra i specifika fall, i och med det har arbetet mot penningtvätt och finansiering
+av terrorism vidgats och effektiviserats. Finanspolisen ser att en möjlighet att samverka på
+samma sätt även med andra typer av verksamhetsutövare ytterligare skulle öka samhällets
+förmåga att bekämpa allvarlig penningtvätt och finansiering av terrorism.
+
+   Verksamhetsutövarnas arbete mot penningtvätt och finansiering av terrorism utgör en
+betydande del av samhällets totala förmåga att förebygga och förhindra den allvarliga
+brottsligheten. Det är hos verksamhetsutövarna som transaktionerna sker, och det är där
+många av de förebyggande verktygen finns för att förhindra att brottsvinster placeras och
+flyttar vidare i det finansiella systemet. Inrapporteringen från verksamhetsutövare till
+finanspolisen ökar stadigt, och det är tydligt att medvetenheten har ökat i flera branscher
+under 2023. Det arbetet håller en stabil kvalitet, men det finns utrymme för en ambitions-
+höjning från verksamhetsutövarnas sida när det gäller både åtgärder och rapportering.
+Specifika uppgifter om kunder eller transaktioner kan vara avgörande för att de brotts-
+bekämpande myndigheterna ska kunna arbeta vidare med informationen.
+
+   Om fler verksamhetsutövare ökar sin brottsförebyggande förmåga och tar ett tydligare
+ansvar i penningtvättsregimen, som är satt att skydda det finansiella systemet, ser finans-
+polisen stora möjligheter att bekämpa den kriminella ekonomin.
+
+Johan Olsson
+Chef för Nationella operativa avdelningen
+
+=== PDF page 4 ===
+Finanspolisens årsrapport 2023
+
+Finanspolisens uppdrag
+och verksamhet
+
+Finanspolissektionen, fortsatt benämnd finans-                                            Så här arbetar finanspolisen
+polisen, är en del av underrättelseenheten på Polis-
+myndighetens nationella operativa avdelning (Noa).                                        Finanspolisen omhändertar information från flera
+Finanspolisen är även Sveriges FIU (Financial                                             olika källor. Utöver att ta emot rapporter om miss-
+Intelligence Unit), en funktion som finns i flertalet                                     tänkta transaktioner eller aktiviteter från verk-
+länder i världen.                                                                         samhetsutövare (så kallade misstankerapporter),
+                                                                                          inhämtar finanspolisen också aktivt information från
+   Inom EU finns ett krav på att medlemsstaterna                                          bland annat verksamhetsutövare och andra FIU:er.
+ska inrätta en FIU för att förebygga, upptäcka och
+effektivt bekämpa penningtvätt och finansiering av                                           Informationen bearbetas och analyseras och kan
+terrorism.1 Varje FIU ska vara operativt oberoende                                        resultera i att finanspolisen vidtar olika åtgärder, till
+och självständig, vilket innebär att FIU ska ha                                           exempel skriver ett underrättelseuppslag, upprättar
+behörighet och kapacitet att utföra sina uppgifter                                        en brottsanmälan, fattar beslut om dispositions-
+fritt, inklusive att kunna fatta självständiga beslut                                     förbud eller startar ett strategiskt analysärende.
+om att analysera, begära och sprida specifik infor-                                       Resultatet av de strategiska analyserna presenteras
+mation.2 I egenskap av FIU följs finanspolisens                                           i bland annat vägledningar, informationsblad och
+verksamhet upp och utvärderas av FATF (Financial                                          underrättelserapporter som stöd till såväl myndig-
+Action Task Force)3, vilket utmynnar i ett antal                                          heter som verksamhetsutövare i arbetet mot penning-
+prioriterade åtgärdsförslag som påverkar inrikt-                                          tvätt och finansiering av terrorism.
+ningar och prioriteringar i verksamheten.
+                                                                                             Finanspolisen delger även information för
+   En del av den information som ligger till grund                                        andra att agera vidare på. Mottagarna är oftast
+för finanspolisens arbete kommer från verksamhets-                                        andra delar av Polismyndigheten eller andra
+utövare som enligt penningtvättslagen4 är rappor-                                         brottsbekämpande myndigheter men kan också
+teringspliktiga, till exempel banker, spelbolag eller                                     vara tillsynsmyndigheter eller privata aktörer som
+betaltjänstverksamheter. Det är endast anställda                                          Polismyndigheten har avtal om samverkan med.
+vid finanspolisen som har tillgång till det register,
+penningtvättsregistret, där denna information                                                Inom brottsbekämpningen kan informationen
+behandlas. Under 2023 arbetade cirka 65 personer                                          exempelvis berika en pågående förundersökning
+på finanspolisen.                                                                         eller resultera i att mottagaren upprättar en brotts-
+                                                                                          anmälan. Tillsynsmyndigheter kan få underlag för
+                                                                                          att vidta administrativa åtgärder och kreditinstitut
+                                                                                          kan granska transaktioner hos kunder som miss-
+                                                                                          tänks hantera pengar från brottslig verksamhet.
+
+1 Artikel 32.1 Europaparlamentets och rådets direktiv (EU) 2015/849 av den
+      20 maj 2015 om åtgärder för att förhindra att det finansiella systemet används för
+      penningtvätt eller finansiering av terrorism (fjärde penningtvättsdirektivet).
+
+2 Artikel 32.3 fjärde penningtvättsdirektivet.
+3 FATF är ett mellanstatligt organ som arbetar globalt mot penningtvätt och
+
+      finansiering av terrorism. För mer information, se faktaruta under avsnittet
+      internationell samverkan.
+4 Lag (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism,
+      kallad penningtvättslagen.
+
+4
+
+=== PDF page 5 ===
+                                                        Finanspolisens uppdrag och verksamhet
+
+Det är värt att notera att det sällan går att koppla    slutsatser. Finanspolisen får heller inte automatiskt
+en enskild misstankerapport till en specifik åtgärd.    information om de åtgärder som vidtagits av motta-
+Ofta är det information från flera källor som analyse-  garna, till exempel om någon har häktats misstänkt
+ras i ett sammanhang för att stärka misstankar eller    för penningtvätt.
+
+Schematisk bild över ﬁnanspolisens process
+
+INFORMATION      REGISTRERING     PRIORITERING          HANDLÄGGNING       ÅTGÄRD
+
+Finanspolisen    Informationen    Ett prioriterat       Informationen      Beroende på
+tar emot         registreras i    urval av              i underrättelse-   ärendets art
+information      penningtvätts-   informationen         ärendena berikas   vidtas olika
+från verksam-    registret. Den   bearbetas             ytterligare med    åtgärder.
+hetsutövare,     blir därmed      vidare och kan        inhämtning och     Exempelvis
+tillsynsmyndig-  tillgänglig för  kompletteras          analys.            delgivning av
+heter, andra     sökning och      med data från                            underrättelse-
+FIU:er och       kan kopplas      andra källor.         Det kan leda till  information eller
+andra källor.    ihop med         Underrättelse-        att nya under-     dispositionsför-
+                 redan befintlig  ärenden               rättelseärenden    bud, vilket kan
+                 information      upprättas.            initieras.         leda till andra
+                 i registret.                                              former av
+                                                                           åtgärder hos
+                                                                           mottagarna.
+
+                 STRATEGISKT ARBETE
+
+                 Parallellt med det operativa arbetet pågår även ett strategiskt arbete. Det strategiska arbetet
+                 innefattar bland annat samverkan i olika forum och analyser av trender eller tillvägagångssätt.
+
+                                                                                                                  5
+
+=== PDF page 6 ===
+Finanspolisens årsrapport 2023
+
+Ökning av dispositionsförbud                                                 Diagram 1. Finanspolisens dispositionsförbud
+
+Ett dispositionsförbud är ett temporärt förbud                               350                                              335
+att flytta eller på annat sätt disponera egendom
+som misstänks vara föremål för penningtvätt                                  300
+eller avsedd för finansiering av terrorism. Finans-
+polisen har möjlighet att fatta ett sådant beslut                            250            246
+enligt penningtvättslagen5. En åklagare ska alltid                           200 179                    216
+pröva om åtgärden ska bestå, vilket betyder att varje                        150 168
+dispositionsförbud inte alltid leder till ett penning-                       100        189
+beslag och en brottsanmälan. Både finanspolisen
+och verksamhetsutövare kan upptäcka omständig-                                50                68            67            117
+heter som kan leda till ett beslut om dispositionsför-                          0 2019                                     2023
+bud. Verksamhetsutövare ska alltid ange en särskild                                     2020    2021             27
+riskindikator i misstankerapporten eller kontakta                                                            2022
+finanspolisen direkt om de bedömer att det finns
+förutsättningar för ett beslut om dispositionsförbud.                             Antal beslut      Belopp (miljoner kronor)
+Dispositionsförbuden gäller oftast egendom i form
+av medel på ett konto men under 2023 fattades även                              Antalet beslut och det sammantagna
+beslut om förbud att disponera egendom i form av                                beloppet har ökat markant jämfört med
+kontanter, kryptovaluta och värdepapper.                                        året innan, dels till följd av förändringar
+                                                                                i arbetsmetodik med ett riktat fokus mot
+   Ett dispositionsförbud är ett temporärt                                      brottsvinster på en mer aggregerad nivå,
+   förbud att flytta eller på annat sätt                                        dels till följd av ett närmare internationellt
+   disponera egendom som misstänks vara                                         samarbete.
+   föremål för penningtvätt eller avsedd
+   för finansiering av terrorism.                                            Samtidigt som dispositionsförbuden ökade var det
+                                                                             också en högre andel av besluten som bestod och
+Under 2023 fattade finanspolisen totalt 117 beslut                           övergick i penningbeslag. Totalt för 2023 hävdes
+om dispositionsförbud till ett totalt värde om drygt                         cirka 10 procent av det totala antalet beslut om
+335 miljoner kronor.                                                         dispositionsförbud. Motsvarande andel 2022 var
+                                                                             cirka 16 procent.
+   Antalet beslut och det sammantagna beloppet
+har ökat markant jämfört med året innan, dels till                              Förutom att fatta egna beslut om dispositionsför-
+följd av förändringar i arbetsmetodik med ett riktat                         bud kan finanspolisen också förmedla information
+fokus mot brottsvinster på en mer aggregerad nivå,                           vidare som kan resultera i att kriminellas tillgångar
+dels till följd av ett närmare internationellt sam-                          görs indisponibla. Informationen kan delges en
+arbete. Finanspolisen har även haft ett mer riktat                           pågående förundersökning eller en annan myndig-
+fokus mot dispositionsförbud i ärenden kopplade                              het som har möjlighet att återta brottsvinster, exem-
+till den organiserade brottsligheten.                                        pelvis Kronofogdemyndigheten. Under 2023 gjordes
+                                                                             165 sådana delgivningar, vilket är en ökning med
+                                                                             cirka 34 procent från året innan. Den totala summan
+                                                                             av tillgångarna i delgivningarna var cirka 27 miljoner
+                                                                             kronor, vilket är i nivå med föregående år.
+
+5 4 kap.11 § lagen (2017:630) om åtgärder mot penningtvätt och finansiering
+      av terrorism.
+
+6
+
+=== PDF page 7 ===
+Finanspolisens uppdrag och verksamhet
+                                              7
+
+=== PDF page 8 ===
+Finanspolisens årsrapport 2023
+
+Rapporteringen till finanspolisen
+
+En av finanspolisens viktigaste uppgifter är att        ningen av penningtvättsbrott ökat i motsvarande
+ta emot och behandla information om misstänkt           grad. Finanspolisens bedömning är att ökningen
+penningtvätt eller finansiering av terrorism. En        beror på en kombination av faktorer såsom ökad
+del av informationen kommer från andra delar av         förmåga hos verksamhetsutövare att upptäcka och
+Polismyndigheten, från andra brottsbekämpande           stoppa misstänkta transaktioner eller beteenden
+myndigheter och från FIU:er i andra länder. Den         samt att rapporteringsplikten gradvis utökats till att
+största delen av informationen kommer dock från         omfatta fler branscher.
+misstankerapporter om transaktioner eller omstän-
+digheter som misstänkts utgöra ett led i penningtvätt      Rapporteringen bedöms också i viss mån ha
+eller finansiering av terrorism. Dessa är inskickade    påverkats av att ett nytt kapitel i penningtvättslagen
+av verksamhetsutövare som är rapporteringsplik-         trädde i kraft under 2023, som möjliggör samverkan
+tiga enligt penningtvättslagen. Verksamhetsutövare      mellan brottsbekämpande myndigheter, tillsyns-
+utgörs exempelvis av banker och finansinstitut,         myndigheter och kreditinstitut.
+spelföretag, försäkringsbolag, revisorer, jurister och
+konsthandlare som i sin verksamhet kan upptäcka         Diagram 3. Andel av antal misstankerapporter
+riskbeteenden och misstänkta transaktionsmönster.       från respektive bransch 2023
+Även myndigheter kan rapportera till finanspolisen.
+                                                                                        Övrig icke-finansiell sektor <1 %
+
+                                                              Spelverksamhet 9 % Myndighet < 1 %
+
+Diagram 2. Antal inkomna misstankerapporter
+
+60 000                                                  Övrig finansiell  Bank 70 %
+50 000                                                  sektor 20 %
+40 000                                          56 136
+30 000    21 709  24 505        37 528  45 113  2023
+20 000    2019    2020          2021    2022
+10 000
+
+       0
+
+Under 2023 tog finanspolisen emot 56 136 misstanke-     Samtliga branscher har skickat in fler misstanke-
+rapporter, vilket är en ökning med 24 procent jämfört   rapporter 2023 jämfört med året innan. Majoriteten
+med året innan. Det höga antalet rapporter speglar      av rapporterna, 70 procent, skickades in av bankerna.
+en långsiktig trend där antalet rapporter stigit över   Övriga företag inom den finansiella sektorn svarade
+tid (se diagram 2). Det ökande antalet inkomna          för 20 procent och spelbranschen för 9 procent av
+misstankerapporter behöver inte betyda att omfatt-      det totala antalet inkomna misstankerapporter.
+                                                        Rapporteringspliktiga myndigheter och rapportörer
+                                                        inom den icke-finansiella sektorn stod för några
+
+8
+
+=== PDF page 9 ===
+                                                          Rapporteringen till finanspolisen
+
+hundra rapporter, motsvarande drygt 1 procent             anmälan. Under 2023 upprättades 115 brottsanmäl-
+(se diagram 3).                                           ningar, en minskning jämfört med föregående år.
+                                                          Det lägre antalet beror till viss del på att BEC-
+   Allt fler registrerar sig i rapporteringssystemet,     bedrägerierna6 minskat samt förändrade arbets-
+vilket är en förutsättning för att kunna skicka in        metoder inom finanspolisen med större fokus på
+misstankerapporter. Antalet registrerade verksam-         mer förebyggande arbete. Det har frigjort resurser
+hetsutövare ökade med 30 procent under 2023.              för att delge information till andra delar av Polis-
+                                                          myndigheten, andra brottsbekämpande myndig-
+   Antalet verksamhetsutövare som rapporterade            heter, till internationella samarbetsparter eller inom
+till finanspolisen ökade också, till 363 jämfört          ramen för annan myndighetssamverkan. Hur del-
+med 322 föregående år. I kategorin Bokföring eller        givningarna fördelades 2023 framgår av diagram 4.
+revisionstjänst fördubblades antalet verksamhets-
+utövare som hade rapporterat.                             Diagram 4. Mottagare av delgivningar 2023
+
+   Våren 2020 infördes det nuvarande rapporterings-       Internationella samarbetsparter 6 %  Andra brotts-
+systemet, goAML, som ökat finanspolisens analys-                                               bekämpande
+förmåga. Systemet ställer samtidigt högre krav på att     Övrig myndighets-                    myndigheter 55 %
+rapportörerna ska skicka in informationen enligt en       samverkan 9 %
+fast struktur. Inkomna misstankerapporter granskas                                                                                                Internatio
+och rapporter som inte lever upp till kraven avvisas.     Polismyndigheten                                                                        Övrig
+Rapportören måste då komplettera rapporten och                            30 %                                                                    Polismyn
+skicka in den igen. Under 2023 avvisades drygt 2 500                                                                                              Andra bro
+misstankerapporter, vilket är en minskning från
+föregående år. De vanligaste avvisningsskälen var            Vad är goAML?
+att grundläggande information om transaktioner
+saknades eller att rapportören inte tillräckligt tydligt      • System utformat för misstankerapportering av
+angivit varför transaktionen eller beteendet ansågs               penningtvätt och finansiering av terrorism.
+vara misstänkt.
+                                                              • Utvecklat av en organisation vid FN.
+   Det bör noteras att misstankerapporter inte är             • Infördes i Sverige under våren 2020.
+detsamma som brottsanmälningar. Misstankegraden               • Används av drygt 60 FIU:er världen över.
+som krävs för att skicka en rapport till penning-
+tvättsregistret är lägre än vid en brottsanmälan.         6 BEC (Business Email Compromise). Företaget får e-post om att göra en utbetalning,
+Finanspolisen bearbetar informationen genom att                 som är felaktig, till ett konto som kontrolleras av en bedragare.
+exempelvis berika den med underlag från andra
+källor. Informationen bedöms och lämplig åtgärd
+vidtas därefter.
+
+   I vissa fall gör finanspolisen bedömningen att det
+föreligger tillräckligt stark misstanke för att inleda
+en förundersökning och upprättar då en brotts-
+
+                                                                                                                                               9
+
+=== PDF page 10 ===
+Finanspolisens årsrapport 2023
+
+Tabell 1. Antalet inkomna misstankerapporter per bransch, 2019–2023
+
+                                                                                                                   2019     2020      2021      2022      2023
+                                                                                                                                 1         1         1         1
+Advokat eller biträdande jurist på advokatbyrå                                                                     6
+                                                                                                                              163       383       454       434
+Anmälningspliktig finansiell verksamhet                                                                            493    18 342    27 801    33 665    39 246
+
+Bank- och finansieringsrörelse inklusive kreditmarknadsbolag                    16 831                                     4 032     6 743           5         0
+                                                                                                                                               4 943     4 723
+Betaltjänstverksamhet – betaltjänstföretag *1                                                                      3 045         6         9
+Betaltjänstverksamhet – betalningsinstitut                                                                                       0         0       33        67
+                                                                                                                               12          8         1         3
+Bokföring eller revisionstjänst (inte godkänd revisor eller                                                                      5         6
+                                                                                                                                                   30        19
+auktoriserad revisor eller registrerat revisionsbolag)                                                             19            2         2       41        38
+
+Bolagsbildare, förvaltare etc.                                                                                     ..            0         1         5         5
+                                                                                                                                           0         1         3
+Bostadskreditverksamhet                                                                                            ..          13          4         0         1
+                                                                                                                                 0         3         0         0
+Fastighetsmäklare *2                                                                                               23            0         0       41       301
+                                                                                                                                        138          5         8
+Fondverksamhet*3                                                                                                               87        33          0         2
+                                                                                                          ..                   17        17       224       340
+                                                                                                                               12        20        27        51
+Fondverksamhet – alternativa investeringsfonder                                                                                            0       21        23
+                                                                                                                                 8   1 444         28        32
+Försäkringsförmedling                                                                                              ..            4      325          2         0
+                                                                                                                              907          4   3 897     4 995
+Gräsrotsfinansieringstjänst *4                                                                                                270       116    1 275     5 306
+                                                                                                                                 6         7         4       18
+Institut för elektroniska pengar (inklusive ombuds rapportering)                                                   39         122       463       118       154
+                                                                                                                                 8  37 528           2         0
+Jurist, annan oberoende                                                                                            ..         488                 290       366
+                                                                                                                          24 505              45 113    56 136
+Konsthandel*5
+
+Konsumentkreditverksamhet                                                                                          185
+
+Livförsäkringsrörelse                                                                                              42
+
+Pantbanker                                                                                                         6
+
+Revision (godkänd eller auktoriserad revisor eller registrerat revisionsbolag)                                     20
+
+Skatterådgivare                                                                                                    ..
+
+Speltjänstverksamhet                                                                                               614
+
+Valutaväxling och inlåning*6
+
+Värdepappersverksamhet                                                                                             19
+
+Yrkesmässig handel med varor                                                                                       83
+
+Tillsynsmyndighet                                                                                                  19
+
+Annan myndighet*7                                                                                                  239
+
+TOTALT                                                                          21 709
+
+.. Betyder att branschen rapporterat fem eller färre rapporter under året. Fr.o.m. 2020 redovisas faktiskt antal.
+
+*1 I kategorin Betaltjänstverksamhet ingick 2019–2021 både betaltjänstföretag och betalinstitut. Fr.o.m. 2022 har underkategorierna brutits ut och redovisas var för sig.
+*2 I kategorin Fastighetsmäklare ingår fastighetsmäklarföretag då de blev rapporteringspliktiga under 2021.
+*3 I kategorin Fondverksamhet ingick 2019–2021 all fondverksamhet, inklusive alternativa investeringsfonder. Fr.o.m. 2022 har underkategorierna brutits ut och redovisas var för sig.
+*4 Gräsrotsfinansieringstjänster infördes i penningtvättslagen 2021.
+*5 Konsthandel infördes i penningtvättslagen 2020.
+*6 Kategorin Valutaväxling och inlåning ingick tidigare i kategorin Betaltjänstverksamhet. Fr.o.m. 2020 har Valutaväxling och inlåning brutits och redovisas särskilt.
+*7 I kategorin Annan myndighet har fr.o.m. 2022 rapporttypen kontantdeklarationer från Tullverket exkluderats, vilket innebär en minskning i antalet rapporter.
+
+10
+
+=== PDF page 11 ===
+Rapporteringen till finanspolisen
+                                    11
+
+=== PDF page 12 ===
+Finanspolisens årsrapport 2023
+
+Penningtvätt
+
+Den finansiella infrastrukturen är central för                                          Det finns även PML-aktörer som saknar yrkesbe-
+organiserad brottslighet och de kriminella nät-                                         fogenhet men som har en specialistkompetens, till
+verken. Brottsvinster används för att finansiera nya                                    exempel en person som har finansiell kompetens och
+brott och behöver placeras, skiktas och integreras                                      som kan ge råd om upplägg genom företag och olika
+i det finansiella systemet för effektiv användning.                                     konton, även på den internationella arenan. Det kan
+Nätverken är beroende av finansiella flöden både                                        även vara en person som erbjuder kryptoväxling för
+inom Sverige och genom andra jurisdiktioner.                                            kriminella aktörers räkning.
+
+   Finanspolisens operativa och strategiska arbete                                         En professionell penningtvättare,
+bedrivs mot aktörer med regional, nationell eller                                          en så kallad PML-aktör, är en person
+internationell anknytning. Under 2023 har finans-                                          som systematiskt tvättar pengar åt andra,
+polisen bland annat arbetat strategiskt och operativt                                      mot betalning.
+mot professionella penningtvättare, mot penning-
+tvätt via kontanter och kryptovaluta samt kartlagt                                      Utöver PML-aktörer specifikt kopplade till
+företag som brottsverktyg. Dessa fokusområden                                           branscher finns hela PML-organisationer med
+beskrivs närmare nedan.                                                                 uppbyggda penningtvättskoncept med en tydlig
+                                                                                        rollfördelning i organisationen, såsom hawala-
+Professionella penningtvättsaktörer                                                     nätverk. Några PML-aktörer är multidisciplinära
+                                                                                        och har en hel koncern med flera bolag och nyttjar
+En professionell penningtvättare, en så kallad                                          andra PML-aktörer eller insiders i olika branscher.
+PML-aktör7, är en person som systematiskt tvättar
+pengar åt andra, mot betalning. Det finns en stor                                          Åtgärder som riktas mot PML-aktörer kan få
+efterfrågan på denna typ av möjliggörare eftersom                                       större effekt än åtgärder mot enskilda aktörer som
+den specifika kompetensen inte alltid finns inom de                                     tvättar pengar, detta eftersom de ofta servar fler än
+kriminella nätverken. Det förekommer att PML-                                           en person med sina tjänster. PML-aktörer bistår med
+aktörer är knutna till specifika kriminella nätverk,                                    penningtvätt åt tongivande aktörer och kriminella
+men i regel tycks PML-aktörer serva flera olika                                         nätverk som i sin tur står för skjutningar och spräng-
+kriminella aktörer och kriminella nätverk.8                                             ningar i samhället. På så sätt bidrar PML-aktörerna
+                                                                                        till att finansiera den pågående våldsspiralen.
+   Utmärkande för PML-aktörer är att de kan ha
+åtkomst till olika typer av system, eller har specifika
+befogenheter genom sin yrkesroll som kan nyttjas
+för penningtvätt. Här kan exempelvis bankanställda,
+advokater, revisorer eller fastighetsmäklare nämnas.
+
+7 Begreppet PML är en förkortning av Professional Money Launderer. Begreppet och
+      definitionen är framtaget av det mellanstatliga organet FATF.
+
+8 Finanspolisen, Professionella penningtvättare, PML-aktörer. Branscher, modus och
+      kopplingar till kriminella nätverk. Rapporten är publicerad på Polismyndighetens
+      webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+12
+
+=== PDF page 13 ===
+                                                                  Penningtvätt
+
+Vad är penningtvätt?                                        Det är värt att notera att det inte är alla brottsvinster
+                                                            som tvättas. En del konsumeras utan att någon egentlig
+Penningtvätt kan förenklat beskrivas som åtgärder           penningtvätt har skett, och en del återinvesteras i fort-
+för att dölja att pengar kommer från brott eller brottslig  satt kriminell verksamhet.
+verksamhet. Åtgärderna kan variera, till exempel
+genom att förvara eller transportera kontanter för          Så kallad omvänd penningtvätt förekommer också,
+annans räkning eller genom att låta någon annan             vilket syftar till att omvandla vita pengar till svarta, till
+använda ens konto för att föra över pengar från brott.      exempel för att undkomma beskattning.
+
+Möjligheten att tjäna pengar är den huvudsakliga driv-      Vid penningtvättsåtgärder inom en näringsverksamhet
+kraften bakom organiserad brottslighet. För att kriminella  kan man dömas för näringspenningtvätt. Det ska då
+ska kunna använda brottsvinster i den legala ekonomin       handla om ett klandervärt risktagande, till exempel
+behöver pengarna tvättas. Penningtvätten sker vanligen      att näringsidkaren har tagit emot en större summa
+genom en serie transaktioner där brottsutbytet skiftar      kontanter utan att undersöka ursprunget.
+ägare och form och kanske delas upp i mindre delar.
+Tillvägagångssätten varierar men involverar ofta stegen
+som beskrivs schematiskt nedan.
+
+       PLACERING                        SKIKTNING                           INTEGRERING
+
+Placering handlar om att     Skiktning är transaktioner som       I det sista steget ska pengarna
+få in brottsvinsterna i det  görs för att dölja spåren mellan     integreras i den legala ekonomin.
+ﬁnansiella systemet,         pengarnas ursprung och slutmål.      Det kan göras genom allt från
+till exempel via kontant-    Pengarna ﬂyttas ofta i ﬂera steg     löpande konsumtion till investe-
+insättningar eller köp och   för att minska risken för upptäckt.  ring i fastigheter och företag.
+försäljning av varor.
+
+Eftersom PML-aktörer i många fall är verksamhets-           Internationella flöden av kontanter
+utövare som ska skydda det finansiella systemet,
+men i stället begår brott, finns det ytterligare sam-       Då kontanter är ett anonymt betalmedel används
+hällshotande element i brottsligheten.9 Parallella          det i stor omfattning av kriminella aktörer för att
+finansiella system, som går under radarn från de            dölja transaktioner. Sverige är ett av de länder som
+mekanismer som styr det legala finansiella systemet,        ligger i framkant när det gäller digitalisering av
+riskerar att underminera ekonomin, statliga institu-        betalningsmarknaden och vi rör oss mot ett alltmer
+tioner och rättssäkerheten.10                               kontantlöst samhälle. Dock är kontanter fortsatt ett
+                                                            väl använt betalningsmedel inom stora delar av den
+                                                            kriminella ekonomin.
+
+9 Finanspolisen, Professionella penningtvättare, PML-aktörer. Branscher, modus och
+      kopplingar till kriminella nätverk. Rapporten är publicerad på Polismyndighetens
+      webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+10 EU SOCTA 2021 – Serious and Organised Crime Threat Assessment. A corrupting
+      influence: The infiltration and undermining of Europe´s economy and society by
+      organised crime. Europol, 2021.
+
+                                                                                                                                                                      13
+
+=== PDF page 14 ===
+Finanspolisens årsrapport 2023
+
+Enligt finanspolisen finns det starka kopplingar        i penningtvätt eller näringspenningtvätt. Dessa
+mellan kontantanvändandet i samhället och den           aktiviteter ger sedan upphov till ett omfattande
+organiserade brottslighetens ekonomi. Kontanter         återflöde av svensk valuta tillbaka till Sverige, vilket
+används som betalmedel inom bland annat människo-       i stor utsträckning sker genom legitima företag.11
+exploatering, narkotika-, vålds- och vapenbrottslig-
+het, men även inom arbetslivskriminalitet där svart     Hawala – transaktioner utanför de
+arbetskraft ofta betalas kontant.                       reguljära betalningssystemen
+
+   Den organiserade brottsligheten är i allt högre      Under 2023 har finanspolisen analyserat före-
+grad internationell, och transport av kontanter över    komsten av informella betalningssystem, så kallad
+landgränser utgör ett vanligt led i penningtvätts-      hawala, som finns under både legitima och illegala
+upplägg. I ett internationellt kriminellt kretslopp     former i Sverige och bedöms omsätta miljardbelopp
+finns stora behov av att flytta kontanter. Miljard-     årligen. Begränsad dokumentation och spårbarhet
+belopp bedöms årligen transporteras ut ifrån Sverige.   möjliggör en hög grad av anonymitet för användarna
+Penningtvätt, lyxkonsumtion och återinvestering         och gör systemet attraktivt för penningtvätt och
+i ny brottslighet utomlands, exempelvis narkotika-      finansiering av terrorism.
+brottslighet, är vanliga syften med att föra ut pengar
+ur landet. Dessutom flyttas kontanter ut från Sverige      Betalningssystemen är ofta baserade på förtroende
+med syfte att finansiera annan grov brottslighet        och är organiserade kring förmedlare. Förmedlarna
+såsom terrorism och extremism. Kriminella aktörer       ingår vanligtvis i nätverk med omfattande internatio-
+och nätverk har stora behov av att tvätta kontanta      nella förgreningar, framförallt i Mellanöstern, Afrika
+brottsvinster genom att placera dem i den legala        och Asien, och kan därigenom möjliggöra transak-
+ekonomin, vilket delvis sker i länder där risken för    tioner för sina kunders räkning.
+upptäckt bedöms vara lägre. Kontanter sätts in
+på utländska bankkonton, skiktas i olika led eller         Transaktioner inom systemen kan ske med eller
+omsätts till annan egendom såsom exklusiva varor,       utan avancerad teknisk infrastruktur, och det
+kryptovaluta eller fastigheter utomlands.               förekommer utöver kontanter andra betalningssätt
+                                                        såsom banktransaktioner, remitteringar via betal-
+   Den organiserade brottsligheten är i allt            tjänstföretag, digitala applikationer, betalning med
+   högre grad internationell, och transport av          kryptovalutor eller handel med guld inom systemen.
+   kontanter över landgränser utgör ett vanligt
+   led i penningtvättsupplägg.                          Pengar tvättas via kryptovaluta
+
+De illegala kontanttransporterna sköts ofta av          Under 2023 har finanspolisen fortsatt arbetet mot
+penningkurirer och sker i såväl person- och lastbils-   illegala kryptoväxlare som är en typ av PML-aktör.
+flödet som via flyg. Denna logistik organiseras delvis  I takt med att kryptovaluta som både tillgång och
+genom informella betalningsnätverk såsom hawala.        betalningsmedel har vuxit i omfattning under de
+Det finns ofta upparbetade kontakter med växlings-      senaste åren har dess attraktionskraft ökat även
+kontor, resebyråer och liknande verksamheter, både      inom den kriminella ekonomin. Där finns det behov
+i Sverige och utomlands. Enligt finanspolisen har       av att sälja och köpa kryptovalutor i mycket stor
+växlingskontor på olika sätt agerat svarta banker åt    skala, inte minst i syfte att tvätta pengar.
+kriminella aktörer och utgör en kritisk infrastruktur
+inom den kriminella ekonomin.                              Illegal kryptoväxling utgör därigenom ett växande
+                                                        brottsfenomen i Sverige, och medför ett allt större
+   Det pågår en storskalig handel med svensk valuta     samhällshot i och med möjligheten till snabba gräns-
+utomlands, både i och utanför Europa. Sannolikt         överskridande transaktioner. Individer som illegalt
+är dessa flöden delvis en konsekvens av den mycket      erbjuder tjänster inom kryptoväxling för kriminella
+omfattande illegala utförseln av svenska kontanter,     aktörers räkning besitter en efterfrågad kompetens,
+och det är troligt att denna handel delvis utgör led    som inte sällan är teknisk, bred och mångfacetterad.
+
+                                                        11 Finanspolisen, Penningtvätt genom utförsel av kontanter. Rapporten är publicerad på
+                                                              Polismyndighetens webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+14
+
+=== PDF page 15 ===
+                                                       Penningtvätt
+
+Finanspolisens
+bedömning är att den
+grova brottsligheten
+kan bekämpas mer
+effektivt genom att
+motverka illegala
+kryptoväxlare.
+
+Att handla med kryptovalutor genom en etablerad        Penningtvätt via företag
+kryptobörs anses vara både enklare, säkrare och
+mer kostnadseffektivt, men strävan efter anonymitet,   Den storskaliga penningtvätten som företagsmiljön
+undvikande av kontroller och växling med kontanter     möjliggör utnyttjas av den organiserade brottslig-
+väger tyngre hos kriminella aktörer varför de vänder   heten och de kriminella nätverken.12
+sig till illegala kryptoväxlare.
+                                                          Sätten att använda företag som plattform för brott
+   Illegala kryptoväxlare spelar därför en central     är många. Företag kan enskilt, eller i upplägg med
+roll, inte bara inom penningtvätt utan även i bland    andra företag, tvätta pengar genom falska fakturor,
+annat bedrägerier och finansieringen av storskalig     fabricerade låneupplägg mellan företag och trans-
+narkotikaförsäljning. Genom kryptohandelns             aktioner i flera steg för att dölja pengarnas ursprung.
+globala räckvidd möjliggörs kriminella penning-        Penningtvätt sker inte enbart i kontantintensiva
+flöden in till de internationella brottsarenorna, där  branscher som exempelvis byggbolag och restau-
+kryptoplånböcker, sociala plattformar och kryp-        ranger, utan även inom fastighetsbolag eller finan-
+terade kommunikationskanaler utgör potentiella         siella verksamheter som ägnar sig åt kreditgivning
+brottsverktyg. Dessa fenomen måste därför betraktas    till näringsidkare.
+med stor vaksamhet av lagstiftare, myndigheter och
+verksamhetsutövare. Finanspolisens bedömning              Den storskaliga penningtvätt som
+är att den grova brottsligheten kan bekämpas mer          företagsmiljön möjliggör utnyttjas av
+effektivt genom att motverka illegala kryptoväxlare.      den organiserade brottsligheten och
+                                                          de kriminella nätverken.
+
+                                                       12 Finanspolisen informerar: Revision av företag. Skriften är publicerad på Polismyndig-
+                                                             hetens webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+                                                       15
+
+=== PDF page 16 ===
+Finanspolisens årsrapport 2023
+
+Finanspolisen bedömer att mörkertalet fortsätter                                             Exempel på operativa ärenden 2023
+att vara stort när det gäller rapporteringen av                                              För att visa på bredden i finanspolisens operativa
+misstänkta penningtvättstransaktioner kopplade                                               arbete följer här ett urval av underrättelseärenden
+till företag. Underrapporteringen från verksamhets-                                          som var aktuella under året.
+utövare gällande företag är en allvarlig sårbarhet
+i arbetet för att förebygga, förhindra och upptäcka                                          • Finanspolisen bidrog i en insats mot nätverks-
+penningtvätt. Att det förekommer storskalig                                                    kriminalitet i norra Sverige i syfte att förhindra
+penningtvätt genom företagskonton hos banker                                                   att regionen får områden som kategoriseras
+och andra finansiella verksamheter har tidigare upp-                                           som särskilt utsatta. Här kunde finanspolisen
+märksammats av finanspolisen.13 Trots bankernas                                                identifiera att ett av de kriminella nätverken
+och de finansiella institutens regelverk och interna                                           nyttjade andra personers bank-id som en del av
+kontroller kan stora belopp av brottsvinster slussas                                           den brottsliga verksamheten.
+genom företagskonton.
+                                                                                             • Finanspolisen deltog tillsammans med andra
+Finanspolisens operativa arbete                                                                myndigheter i en kartläggning av föreningar som
+                                                                                               bland annat skulle bedriva läxhjälpsstöd men
+Det operativa arbetet under 2023 har, liksom                                                   som misstänktes vara delaktiga i omfattande
+för övriga delar av Polismyndigheten, till stor del                                            bedrägerier. Arbetet ledde till att brottsanmäl-
+präglats av den eskalerande våldssituationen.                                                  ningar upprättades.
+Finanspolisen har under året varit involverad i
+den nationella särskilda händelsen Frigg14, mot                                              • Finanspolisen har arbetat mot ett tongivande
+den våldsdrivna nätverkskriminaliteten.                                                        kriminellt nätverk och identifierat hur aktörerna
+                                                                                               omsätter stora brottsvinster från narkotika-
+   Nätverkens brottslighet genererar storskaliga                                               smuggling genom internationella krypto-
+brottsvinster som hanteras både nationellt och                                                 plattformar och företagsverksamhet i Dubai.
+internationellt. Den internationella arenan är                                                 Hanteringen av de illegala penningströmmarna
+viktig för aktörerna dels för att vissa av dem själva                                          och företagen i Dubai gör att aktörerna kan
+agerar från utlandet, dels för att sprida risker,                                              misstänkas för grova penningtvättsbrott.
+finansiera brott och för att kryptovalutor som
+används har en naturligt internationell dimen-                                               • En kryptoväxlare kring ett av nätverken i den
+sion. Det förutsätter att det finns möjliggörare och                                           pågående våldskonflikten bedöms ha en viktig
+specialister som exempelvis PML-aktörer som har                                                roll. Kryptoväxlaren möjliggör penningtvätt och
+förmågan att administrera och organisera denna                                                 återinvestering av brottsvinster från storskalig
+typ av upplägg. Finanspolisen har i det operativa                                              narkotikabrottslighet genom att hantera krypto-
+arbetet genomgående haft ett stort fokus på denna                                              valutor till stora värden.
+typ av aktörer. Det har också skett ett omfattande
+internationellt samarbete.                                                                   • En redovisningsbyrå som bedöms ha nära
+                                                                                               samarbete med organiserad brottslighet upplåter
+                                                                                               sina konton och upprättar falska handlingar.
+                                                                                               Brottsanmälan upprättades.
+
+13 Finanspolisen informerar: Banker och finansiella institut som brottsverktyg.
+      Skriften är publicerad på Polismyndighetens webbplats:
+      polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+14 En särskild händelse är en plötslig, oförutsedd eller inplanerad händelse som den
+      ordinarie polisverksamheten inte är anpassad för, och som därför ska hanteras utanför
+      denna med en speciell organisation och ledning. Det kan handla om att det behövs
+      extra många poliser eller speciella kompetenser.
+
+16
+
+=== PDF page 17 ===
+                                                                                          Penningtvätt
+
+Lärdomar från arbetet med Frigg                                                           placera och skikta brottsvinster, som ofta blandas
+                                                                                          med legitima pengar. Likaså har omfattande belopp
+Sedan 2022 har det dödliga våldet i Stockholm                                             tvättats med hjälp av kryptoväxlare åt våldsaktörer
+eskalerat i vissa nätverksmiljöer och även med                                            i den aktuella konflikten.
+spridning till andra delar av landet, inte minst till
+region Mitt. Under våren 2023 inledde finanspolisen                                          Verksamhetsutövare har en betydelsefull
+en samverkan15 med ett antal verksamhetsutövare                                              funktion för att upptäcka och förhindra
+rörande misstänkt penningtvätt i de kriminella                                               penningtvätt i nätverksmiljöer.
+nätverk som varit drivande i våldsutvecklingen.
+Syftet med samverkan var att upptäcka, förhindra                                          Verksamhetsutövare har en betydelsefull funktion
+och förebygga allvarlig penningtvätt och finansie-                                        för att upptäcka och förhindra penningtvätt i nät-
+ring av brott genom att dels konfiskera tillgångar,                                       verksmiljöer. En analys av penningtvättsregistret
+dels begränsa centrala nätverksaktörers förmåga att                                       visade dock att många av nätverksaktörerna tidigare,
+genomföra illegala finansiella transaktionsflöden.                                        det vill säga innan samverkan startade våren 2023,
+Under arbetets gång identifierades också brotts-                                          inte hade misstankerapporterats trots tydliga
+modus och finansiella fenomen.                                                            avvikelser som indikerade misstänkt penningtvätt.
+                                                                                          Nätverksaktörernas transaktionsmönster hade inte
+   Bland de nätverksaktörer som har misstanke-                                            alltid fångats i transaktionsövervakningen och
+rapporterats till finanspolisen är transaktions-                                          föranlett en granskning hos verksamhetsutövarna.
+mönster kring överföringar mellan privatpersoner,                                         För att upptäcka och stoppa penningtvätt i nät-
+företrädesvis via Swish, det vanligaste rapporte-                                         verksmiljöer bedömer finanspolisen därför att det
+ringsområdet vid misstänkt penningtvätt. Till-                                            behövs en mer träffsäker monitorering. Fördjupad
+vägagångssätten är typiskt sett enkla upplägg                                             kundkännedom kan också stärka det risk- och
+men där spårbarheten av pengarnas ursprung ofta                                           sårbarhetsreducerande arbetet. Likaså djupare
+försvåras av snabba förflyttningar och skiktning                                          analyser, framförallt av företagskonton där
+till flera motparter och i flera led. Några av de mer                                     penningtvätten ofta är av mer komplex karaktär.
+omfattande ärendena hos finanspolisen har involverat
+företag som brottsverktyg. Företagen nyttjas för att
+
+15 Kapitel 4a lag (2017:630) om åtgärder mot penningtvätt och finansiering av terrorism.
+
+                                                                                          17
+
+=== PDF page 18 ===
+Finanspolisens årsrapport 2023
+
+Finansiering av terrorism
+
+Finansiering av terrorism innebär förenklat att            Vid transaktioner där ändamålet är att
+ekonomiskt stödja terrorism. Det kan ske genom             finansiera terrorism skiktas pengarna för att
+att på olika sätt samla in pengar eller egendom för        dölja syftet med transaktionen, till skillnad
+att finansiera terrorism eller för att användas av en      från vid penningtvätt där pengarna skiktas
+terroristorganisation. Medlen behöver inte vara            för att dölja ursprunget.
+avsedda för ett specifikt attentat utan kan användas
+exempelvis till utbildning, material eller köp av       Vid rapportering till finanspolisen är det av stor
+utrustning. Även mindre transaktioner kan därför        vikt att det framgår vad som ligger till grund för
+vara av intresse i sammanhanget.                        misstankerapporten. En tydlig beskrivning och
+                                                        motivering till varför just dessa transaktioner eller
+   Vid transaktioner där ändamålet är att finansiera    aktiviteter lett till en misstanke om finansiering
+terrorism skiktas pengarna för att dölja syftet med     av terrorism underlättar finanspolisens och andra
+transaktionen, till skillnad från vid penningtvätt      myndigheters fortsatta arbete med att bekämpa
+där pengarna skiktas för att dölja ursprunget.          terrorism.16
+Samma överföringssätt används oavsett syfte.
+Överföringarna kan ske via exempelvis krypto-           Våldsbejakande extremister
+valutor, hawala-förmedlare, betaltjänstföretag
+eller valutaväxlingskontor, vilka alla är mer           Nationellt centrum för terrorhotbedömning (NCT)
+anonymiserade överföringsmetoder som försvårar          bedömer17 att terrorhotet mot Sverige troligen
+upptäckt. Pengar som går till att finansiera terrorism  främst utgörs av ensamutförande aktörer som
+kan i grunden vara lagliga och samlas in av en privat-  motiveras av våldsbejakande högerextremism eller
+person, genom en stiftelse eller förening, ofta under   våldsbejakande islamism. Vad gäller finansiering
+förespegling att insamlingen ska gå till exempel-       av våldsbejakande extremism och terrorism lyfts
+vis krigs- eller krisdrabbade. Pengarna kan också       PKK och aktörer med koppling till våldsbejakande
+komma från organiserad brottslighet, välfärds-          islamism som de mest troliga för olika insamlings-
+brottslighet eller andra brott.                         aktiviteter för terroristverksamhet utomlands, men
+                                                        även för att främja radikalisering och rekrytering
+   Omvärldsbevakning, det vill säga att söka infor-     i Sverige.
+mation i öppna källor och att kontinuerligt hålla sig
+uppdaterad om vilka länder eller områden det råder      16 Finanspolisen informerar: Finansiering av terrorism. Skriften är publicerad på
+oroligheter i, är en grundläggande förutsättning för          Polismyndighetens webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/
+att fånga tecken på finansiering av terrorism. Det
+gäller inte bara transaktioner från Sverige till andra  17 NCT helårsbedömning 2023, finns bl.a. publicerad på Säkerhetspolisens webbplats.
+länder utan även transaktioner till Sverige från
+andra länder där personer kan vilja stötta terrorism
+i Sverige.
+
+18
+
+=== PDF page 19 ===
+                                                                                          Finansiering av terrorism
+
+Operativt arbete                                                                          Dömd för försök till finansiering
+                                                                                          av terrorism
+Under 2023 har finanspolisen bedrivit operativa
+ärenden mot flera våldsbejakande extremistmiljöer.                                        För att döma någon för finansiering av terrorism krävs
+De tillvägagångssätt som framträder i ärendena                                            det att man kan påvisa att personen haft för avsikt eller
+är finansiering genom insamling, självfinansiering                                        vetskap om att egendomen ska användas till exempel
+eller att pengarna kommer från brottslighet såsom                                         av en terroristorganisation, något som ofta kan vara
+narkotika, bedrägerier, bokföringsbrott, eller vålds-                                     svårt. Det i kombination med att andra brott med
+brottslighet. Internationella kopplingar förekom-                                         högre straffvärde kan vara aktuella i sammanhanget,
+mer också. Finanspolisen har i övrigt samverkat                                           skulle kunna vara några av skälen till varför det finns
+med andra myndigheter, utökat samarbetet inom                                             få domar.19
+Polismyndigheten, deltagit i kompetenshöjande
+insatser, gjort en genomlysning av verksamhets-                                           Under 2023 dömdes en person av Svea hovrätt bland
+utövarnas rapportering av finansiering av terrorism18                                     annat för försök till finansiering av terrorism.20 Personen
+och varit på internationella studiebesök i syfte att                                      hade genom hot om våld försökt samla in pengar till
+lära av andra länders metoder i arbetet mot finansie-                                     organisationen PKK.
+ring av terrorism.
+                                                                                          Svea hovrätt fastslog den bedömning som gjordes i
+                                                                                          tingsrätten att PKK bedriver insamlingsverksamhet
+                                                                                          bland annat genom olika frontorganisationer och
+                                                                                          utpressning mot kurdiska näringsidkare. Hovrätten
+                                                                                          fastslog även den bedömning som tingsrätten gjort,
+                                                                                          att PKK – mot bakgrund av att vara en sammanslut-
+                                                                                          ning som under lång tid utfört ett stort antal terrorist-
+                                                                                          brott och att vara klassad som en terroristorganisation
+                                                                                          av EU och USA – ska ses som en terroristorganisation.
+                                                                                          Personen kunde därför dömas för försök till finansiering
+                                                                                          av terrorism, grovt brott. Personen dömdes även för
+                                                                                          försök till grov utpressning och grovt vapenbrott.
+                                                                                          Påföljden blev fängelse i fyra år och sex månader.
+
+18 Finanspolisen informerar: Finansiering av terrorism. Skriften är publicerad på Polis-  19 Brå Rapport 2021:6 Finansiering av terrorism. En studie av motåtgärder.
+      myndighetens webbplats: polisen.se/om-polisen/polisens-arbete/finanspolisen/        20 Svea hovrätt B10051-23, dom meddelades 2023-09-20.
+
+                                                                                                                                                                      19
+
+=== PDF page 20 ===
+Finanspolisens årsrapport 2023
+
+Återkoppling till verksamhetsutövare
+
+Återkoppling till, och dialog med, verksamhets-          I syfte att ständigt höja misstankerapporternas
+utövare spelar en viktig roll för att förbättra arbetet  kvalitet ger finanspolisen också återkoppling till
+med att upptäcka, förhindra och förebygga penning-       verksamhetsutövare på de inskickade misstanke-
+tvätt och finansiering av terrorism. Finanspolisen ger   rapporterna. Dels ges återkopplingen på en över-
+återkoppling dels för att öka kunskapen om modus         gripande nivå, dels ges riktad återkoppling till
+och trender inom området, dels för att verksamhets-      enskilda verksamhetsutövare på innehåll och
+utövare på egen hand ska kunna förhindra att deras       datakvalitet, för att förbättra framtida miss-
+verksamhet används som ett led i penningtvätt eller      tankerapporter. Det är av stor vikt för finans-
+finansiering av terrorism. Återkoppling ges även för     polisens arbete att rapporterna som verksam-
+att säkerställa kvaliteten i de misstankerapporter       hetsutövarna skickar in håller hög kvalitet, både
+som skickas in till finanspolisen så att informatio-     vad gäller datastruktur och innehåll. Små detaljer
+nen ska kunna omhändertas på bästa möjliga sätt.         i misstankerapporten kan vara avgörande i det
+                                                         fortsatta arbetet med den. De uppgifter som
+   Finanspolisen ger återkoppling dels för att           verksamhetsutövare har om sin kund eller aktuell
+   öka kunskapen om modus och trender inom               transaktion kan vara unik. Det är därför angeläget
+   området, dels för att verksamhetsutövare på           att samtlig information som är relevant för miss-
+   egen hand ska kunna förhindra att deras verk-         tanken rapporteras, så att finanspolisen får hela
+   samhet används som ett led i penningtvätt             bilden.
+   eller finansiering av terrorism.
+                                                            Finanspolisen har också lämnat annan typ av
+Den kunskapshöjande återkopplingen ger möjlig-           återkoppling under året, till exempel i form av före-
+het för verksamhetsutövaren att vidta åtgärder för       läsningar för flera branschorganisationer och gett
+att minska risken att utnyttjas för penningtvätt         support i samband med en uppdatering av rapporte-
+eller finansiering av terrorism. Under året har          ringsverktyget goAML.
+finanspolisen publicerat flera informationsblad
+(Fipo informerar) som innehåller information till           I takt med den ökade rapporteringen från verk-
+verksamhetsutövare om ett fenomen, upplägg eller         samhetsutövare, och därmed ett ökat antal rapporter
+liknande inom penningtvätt och finansiering av           för finanspolisen att hantera, blir kvaliteten på
+terrorism. Dessa finns tillgängliga för alla på Polis-   rapporterna allt viktigare. Finanspolisens infor-
+myndighetens webbplats.21                                mation, dialog och återkoppling till verksamhets-
+                                                         utövare kommer därför sannolikt få ökat fokus
+                                                         framöver.
+
+21 polisen.se/om-polisen/polisens-arbete/finanspolisen/
+
+20
+
+=== PDF page 21 ===
+Återkoppling till verksamhetsutövare
+                                         21
+
+=== PDF page 22 ===
+Finanspolisens årsrapport 2023
+
+Strategisk och operativ samverkan
+
+Samhällets samlade förmåga är avgörande för att                                    Finanspolisen har varit en central aktör i flertalet
+angripa den organiserade brottsligheten. Finans-                                   ärenden, rörande bland annat nedanstående exempel.
+polisen har, på samma sätt som Polismyndigheten
+i stort, strävat mot att skapa en integrerad brotts-                               • Finanspolisen har identifierat och kartlagt resor
+bekämpning där olika delar av samhället arbetar                                      där man fysiskt flera gånger i veckan reser med
+tillsammans.                                                                         kontanter i miljonbelopp (i svenska, norska och
+                                                                                     danska kronor), från Sverige via Danmark. Peng-
+   Finanspolisen samverkar med ett flertal aktörer                                   arna kan härröra från brottslig verksamhet och
+och inom olika forum både nationellt och interna-                                    utgör därmed ett led i misstänkt penningtvätt.
+tionellt. Samverkan bedrivs med ett strategiskt eller
+operativt fokus.                                                                   • Systemhotande brottslighet, där brottsvinster
+                                                                                     kommer från grova bedrägerier och skiktas
+Myndighetsgemensamma ärenden                                                         genom koncernföretag. En kommun har löpande
+                                                                                     betalat ut för höga bidrag, efter att ha erhållit
+Finanspolisen är representerad i flera regionala                                     osanna underlag. Utbetalade medel tvättas genom
+underrättelsecentrum (Ruc) och i Nationellt under-                                   att bidragen delas upp och överförs mellan flera
+rättelsecentrum (Nuc). Både Nuc och Ruc arbetar                                      olika konton och går därefter vidare till annan
+utifrån den myndighetsgemensamma lägesbilden                                         verksamhet/privatpersoner.
+(MGL)22 som publiceras vartannat år.
+                                                                                   • Ett multikriminellt släktbaserat nätverk med
+   Finanspolisen har varit drivande i ärenden och                                    internationella förgreningar och hög förmåga att
+bidragit till en kunskapshöjning inom Nuc och Ruc                                    tvätta brottsvinster genom företag och fastigheter.
+gällande Polismyndighetens fokusområde kriminell
+ekonomi. Finanspolisen bidrar genom att identifiera                                Samordningsfunktionen mot penningtvätt
+flöden av pengar som kommer från brottslig verk-                                   och finansiering av terrorism
+samhet och som antingen återinvesteras i den illegala
+verksamheten eller förs in i det legala systemet inom                              Finanspolisen deltar i samordningsfunktionen mot
+eller utanför Sverige.                                                             penningtvätt och finansiering av terrorism (fortsatt
+                                                                                   kallad samordningsfunktionen).23 Samordnings-
+                                                                                   funktionen identifierar, kartlägger och analyserar
+                                                                                   löpande riskerna och metoderna för penningtvätt
+
+22 Rapporten är publicerad på polismyndighetens webbplats: polisen.se/om-polisen/  23 Samordningsfunktionen utgörs i grunden av 16 myndigheter samt
+      polisens-arbete/organiserad-brottslighet/myndighetsgemensam-satsning-mot-          Sveriges Advokatsamfund.
+      organiserad-brottslighet/
+
+22
+
+=== PDF page 23 ===
+                                                      Strategisk och operativ samverkan
+
+och finansiering av terrorism i Sverige. Den natio-   Samverkan med tillsynsmyndigheter
+nella riskbedömningen för 2022 rörde hawala och       och kreditinstitut
+publicerades i början av 2023.24 Syftet med risk-
+bedömningen var dels att identifiera, förstå och      Samverkan enligt 4 a kap. penningtvättslagen
+bedöma riskerna för penningtvätt och finansiering     trädde i kraft 1 januari 2023 och innehåller bestäm-
+av terrorism genom hawala, dels beskriva hur          melser om bland annat ändamål, deltagare och
+detta kan påverka samhället.                          förutsättningar för samverkan mellan brottsbekäm-
+                                                      pande myndigheter, Finansinspektionen och kredit-
+   Finanspolisen har under året bidragit i arbetet    institut eller samverkan mellan brottsbekämpande
+med den nationella riskbedömningen för 2023 som       myndigheter och tillsynsmyndigheter. En samver-
+beskriver hot, sårbarheter och risker för att neo-    kan får ske endast för att förebygga, förhindra eller
+banker utnyttjas för penningtvätt eller finansiering  upptäcka sådan penningtvätt och finansiering av
+av terrorism.25                                       terrorism som till sin karaktär, komplexitet eller
+                                                      omfattning är allvarlig. I en samverkan enligt pen-
+   Ytterligare ett av samordningsfunktionens          ningtvättslagen ska en deltagare som utgångspunkt
+uppdrag är att ge information till verksamhets-       trots sekretess eller tystnadsplikt lämna en uppgift
+utövare, i syfte att bidra till verksamhetsutövarnas  till en annan deltagare om det behövs för mottaga-
+allmänna riskbedömning, till riskklassificering       rens deltagande i samverkan.
+av kunder samt till övervakning och rapportering
+av misstänkta aktiviteter och transaktioner. Infor-      Den nya lagstiftningen har skapat ​
+mationen delas genom exempelvis branschspecifika         goda förutsättningar för att effektivisera
+vägledningar eller genom föreläsningar. Under            arbetet mellan myndigheter och kredit-
+2023 har samordningsfunktionen anordnat flera            institut, både strategiskt och operativt.
+webbinarier, kallade Spot on!, där finanspolisen
+har medverkat. Dessa webbinarier arrangeras           Den nya lagstiftningen har skapat goda förutsätt-
+främst för verksamma inom området och experter        ningar för att effektivisera arbetet mellan myndighe-
+bjuds in för att samtala och informera om aktuella    ter och kreditinstitut, både strategiskt och operativt.
+frågor inom penningtvätt och finansiering av          Finanspolisen har under 2023 fattat ett antal beslut
+terrorism.                                            om att samverka enligt den nya lagstiftningen, något
+
+24 Arbetet med den nationella riskbedömningen avseende hawala skedde främst
+      i en mindre projektgrupp bestående av Säkerhetspolisen, Polismyndigheten genom
+      Finanspolisen, Finansinspektionen, Ekobrottsmyndigheten, Skatteverket, Brotts-
+      förebyggande rådet och Tullverket.
+
+25 En neobank är enkelt beskrivet en helt digital bank där tjänster erbjuds via appar eller
+      webbgränssnitt men som saknar besökskontor. Neobanker behöver inte alltid ha
+      banktillstånd utan kan erbjuda olika typer av betaltjänster beroende på tillstånd, eller
+      i större skala i samarbete med en traditionell bank. Den nationella riskbedömningen
+      2023 planeras att publiceras under 2024.
+
+                                                                                                                                                                      23
+
+=== PDF page 24 ===
+Finanspolisens årsrapport 2023
+
+som sammantaget bidragit till att stärka den gemen-                                       Under 2023 har finanspolisen beslutat att delta
+samma motståndskraften. Ändamålet för samverkan                                           i EFIPPP vilket innebär deltagande i ett forum till-
+är allvarlig penningtvätt i de kriminella nätverk som                                     sammans med europeiska privata finansiella aktörer
+var drivande i våldsvågen som eskalerade under                                            såväl som brottsbekämpande myndigheter med
+början av 2023. Genom gemensam analys med kredit­                                         ansvar för att motverka ekonomisk brottslighet.
+instituten kunde flera former av illegala penning­
+flöden upptäckas och förhindras. Utöver de operativa                                         Finanspolisen medverkar även i forum med andra
+framgångarna bidrog analyserna också till en ökad                                         FIU:er och har ett särskilt samarbete med de övriga
+kunskap om finansiella mönster, modus och möjlig-                                         nordiska länderna. Inom EU-kretsen av FIU:er har
+görare som användes av nätverken. Lärdomarna av                                           frågor om den nya penningtvättslagstiftningen varit
+samverkan har finanspolisen beskrivit i flera strate­                                     i fokus under året.
+giska rapporter i syfte att höja kunskapen hos de
+verksamhetsutövare som inte har ingått i samverkan                                           Finanspolisen deltar i utvalda arbetsgrupper inom
+men som kan upptäcka liknande mönster som kan                                             FATF och bevakar plenarmöten, bland annat i syfte
+vara ett led i penningtvätt. Den nya möjligheten att                                      att följa arbetet med att uppdatera rekommendatio-
+samverka har därmed utgjort ett effektivt och pro-                                        ner för hur länder bör motverka penningtvätt och
+aktivt verktyg i bekämpningen av penningtvätt med                                         finansiering av terrorism. Under 2023 skärptes två
+samhällshotande inslag.                                                                   rekommendationer. Den ena rör förmågan att spåra
+                                                                                          virtuella valutor och den andra gäller möjligheten att
+   De nya möjligheter som lagändringen innebar                                            frysa tillgångar utan fällande brottmålsdomar.
+gjorde att den operativa samverkansgruppen inom
+Samlit26 upphörde. Den strategiska samverkan inom                                           Exempel på internationella forum
+Samlit har däremot fortsatt under 2023. Ett exempel                                         som finanspolisen deltar i
+på det arbetet är en analys av riskerna för penning-
+tvätt genom så kallade klientmedelskonton som                                                FATF
+tillhör fastighetsmäklare och advokater.27                                                   Financial Action Task Force. Arbetar globalt mot
+                                                                                             penningtvätt och finansiering av terrorism. Sverige är
+Internationell samverkan                                                                     medlem i FATF. FATF lämnar rekommendationer för
+                                                                                             att skapa internationella normer för bekämpningen av
+Finanspolisen har under året haft ett särskilt                                               penningtvätt och finansiering av terrorism. De utvärderar
+fokus på Europol och Empact. Här har finans-                                                 även ländernas sätt att arbeta inom detta område samt
+polisen ansvarat för att sammanhålla en operativ                                             bedömer hur länderna når upp till normerna.
+åtgärdsplan om kriminell ekonomi, penningtvätt
+och återtagande av brottsvinster. I den åtgärds-                                             Empact
+planen deltar Skatteverket och Ekobrottsmyndig-                                              The European Multidisciplinary Platform Against
+heten (även Tullverket för framtida insatser)                                                Criminal Threats. Europeiskt samarbete mot grov och
+såväl som den enhet inom Polismyndigheten                                                    organiserad brottslighet.
+som arbetar med återtagande av brottsvinster.
+                                                                                             EFECC
+   Inom ramen för Empact bidrog finanspolisen                                                European Financial and Economic Crime Centre.
+även detta år till en internationell insats mot                                              Finns vid Europol och motverkar ekonomisk och
+bedrägerier och penningmålvakter, där Nationellt                                             finansiell brottslighet.
+bedrägericentrum var den ansvariga svenska sam-
+manhållande enheten. Målvakterna anses utgöra ett                                            EFIPPP
+viktigt led i organiserad brottslighet internationellt.                                      Europol Financial Intelligence Public Private Partnership.
+                                                                                             Leds av Europol och samlar finansiella utredningsenheter
+26 Samlit är ett forum där finanspolisen samverkar med de fem största bankerna i Sverige     och underrättelseenheter såväl som privata institutioner
+      för att stärka arbetet med att bekämpa penningtvätt och finansiering av terrorism.     såsom banker.
+      Samlit är en förkortning av Swedish Anti-Money Laundering Intelligence Taskforce.
+                                                                                             Egmont Group
+27 Finanspolisen informerar Klientmedelskonton nyttjas för penningtvätt.                     Plattform för utbyte av information och erfarenheter
+      Skriften är publicerad på Polismyndighetens webbplats: polisen.se/om-polisen/          mellan FIU:er världen över.
+      polisens-arbete/finanspolisen/
+
+24
+
+=== PDF page 25 ===
+Strategisk och operativ samverkan
+                                      25
+
+=== PDF page 26 ===
+Finanspolisens årsrapport 2023
+
+Ny lagstiftning
+
+Fortsatt förhandling om AML-paketet                                                    Under 2023 har även andra utredningar pågått som
+                                                                                       är av vikt för finanspolisens verksamhet. En av dessa
+Under året har det nya lagstiftningspaket, det så                                      är slutbetänkande av Utredningen om preventiva
+kallade AML-paketet, fortsatt förhandlats inom EU.                                     tvångsmedel30 som presenterades i slutet av året.
+Finanspolisen har bidragit i förhandlingarna med sin                                   I betänkandet konstateras bland annat att den
+kunskap. AML-paketet består av fyra rättsakter:                                        organiserade brottsligheten har ökat i omfattning
+                                                                                       och komplexitet och att det mot denna bakgrund
+• en EU-förordning som ersätter större delen av                                        finns ett behov av att i större utsträckning kunna
+  fjärde penningtvättsdirektivet                                                       inhämta uppgifter enligt inhämtningslagen31.
+                                                                                       I betänkandet föreslås att inhämtningslagens
+• ett EU-direktiv som ersätter de delar av det                                         tillämpningsområde utvidgas till att omfatta
+  fjärde penningtvättsdirektivet som inte överförs                                     bland annat grovt penningtvättsbrott eller närings-
+  till förordningen                                                                    penningtvätt, grovt brott32. Inhämtningen ska dock
+                                                                                       få ske endast i de fall brottsligheten kan antas utövas
+• en EU-förordning som avser en ny myndighet                                           i organiserad form eller systematiskt. Finanspolisen
+  på EU-nivå, Anti-Money Laundering Authority                                          ställer sig positiv till förslaget som skulle vara ett
+  (AMLA)                                                                               viktigt bidrag i det operativa arbetet.
+
+• en EU-förordning om uppgifter som ska åtfölja                                        Behov av ny lagstiftning
+  överföring av medel och vissa kryptotillgångar.28
+                                                                                       Finanspolisen identifierar löpande behov av ny
+Pågående utredningar                                                                   eller justerad lagstiftning. Sådana behov kan
+                                                                                       identifieras såväl i det operativa arbetet, där det
+Parallellt med förhandlingen av AML-paketet                                            till exempel kan bli tydligt att finanspolisen saknar
+pågår en utredning29 som bland annat ska lämna                                         rätt verktyg för att driva ett ärende framåt, som i
+förslag till de författningsändringar som behövs för                                   det strategiska arbetet för att reducera en sårbarhet.
+att anpassa svensk rätt till de ändringar i regelverket                                De behov som identifieras kommuniceras på olika
+som AML-paketet innebär. Utredningen berör flera                                       sätt, till exempel i de rapporter som finanspolisen
+för finanspolisen viktiga frågor. Utredaren ska till                                   publicerar, i den nationella riskbedömningen, genom
+exempel särskilt ta ställning till vilka verksamhets-                                  remissvar eller i dialog med relevanta departement.
+utövare som bör omfattas av det nya regelverket och
+om tillgången till uppgifter i penningtvättsregistret
+för brottsbekämpande myndigheter bör utökas.
+Finanspolisen bidrar, genom en expert i utredningen,
+med viktig kunskap. Uppdraget ska redovisas i
+augusti 2024.
+
+28 Europaparlamentets och rådets förordning (EU) 2023/1113 av den 31 maj 2023 om       30 Utökade möjligheter att använda preventiva tvångsmedel 2, SOU 2023:60.
+      uppgifter som ska åtfölja överföringar av medel och vissa kryptotillgångar.      31 Lag (2012:278) om inhämtning av uppgifter om elektronisk kommunikation i de
+
+29 Kommittédirektiv Dir. 2022:76 EU:s lagstiftningspaket om åtgärder mot penningtvätt        brottsbekämpande myndigheternas underrättelseverksamhet.
+      och finansiering av terrorism.                                                   32 5 och 7 § andra stycket lag (2014:307) om straff för penningtvättsbrott.
+
+26
+
+=== PDF page 27 ===
+                                                                      Ny lagstiftning
+
+Under året har finanspolisen bland annat belyst                       Som framgick i föregående avsnitt bedömer finans-
+följande behov av lagstiftning:                                       polisen att samverkan enligt penningtvättslagen
+                                                                      redan under det gångna året medfört en stor
+• översyn av valutaväxlingslagen33 i syfte att höja                   operativ och strategisk nytta. En möjlighet att
+  tröskeln för att etablera valutaväxlingsverksamhet                  kunna samverka även med andra verksamhets-
+                                                                      utövare, till exempel betalningsinstitut och spel-
+• se över möjligheterna att införa ett krav som                       bolag, skulle ge finanspolisen ytterligare verktyg
+  innebär att kontanter motsvarande ett visst                         att förebygga, förhindra och upptäcka allvarlig
+  belopp ska anmälas till Tullverket för resande                      penningtvätt och finansiering av terrorism. Vilka
+  även inom EU, på samma vis som vid resande                          verksamhetsutövare som ska delta i en enskild
+  över EU:s yttre gräns                                               samverkan bör vara upp till den brottsbekämpande
+                                                                      myndigheten. Om en sådan ordning inte är lämplig
+• utöka deltagarkretsen för samverkan enligt                          efterfrågar finanspolisen en utredning som har att
+  penningtvättslagen till att omfatta även andra                      bedöma vilka möjligheter och förutsättningar de
+  verksamhetsutövare än kreditinstitut                                olika typerna av verksamhetsutövarna har att sam-
+                                                                      verka enligt penningtvättslagen.
+• utöka uppgiftsskyldigheten i penningtvättslagen
+  till att omfatta leverantörer av e-legitimations-
+  tjänster.
+
+33 Lag (1996:1006) om valutaväxling och annan finansiell verksamhet.
+
+                                                                                                                          27
+
+=== PDF page 28 ===
+Vanliga frågor till finanspolisen
+
+ ? Vad händer med misstankerapporten                         Efter sådana åtgärder kan misstankar ibland avskrivas,
+       när den skickas till finanspolisen?                   och ska då inte rapporteras. Om misstanken kvarstår,
+                                                             eller stärks, ska verksamhetsutövaren rapportera.
+När en misstankerapport kommer in till finanspolisen
+görs en bedömning och ett urval av rapporter bear-            ? Om vår kund har blivit utsatt för ett
+betas tillsammans med annan information som är                      brott, exempelvis bedrägeri, ska
+tillgänglig för finanspolisen. Detta kan sedan delges               vi både göra en polisanmälan och
+till aktörer utanför finanspolisen för att bli en pusselbit         skicka in en misstankerapport till
+i deras arbete.                                                     finanspolisen?
+
+Misstankerapporten kan också gå vidare till fortsatt         En polisanmälan och en misstankerapport är två olika
+handläggning inom finanspolisen. Då görs ytterligare         saker. En polisanmälan ska alltid göras av den som
+inhämtning från olika källor, vilket kan leda till att       blivit utsatt för ett brott. Verksamhetsutövaren ska
+information delas med en samarbetspartner eller              upprätta en misstankerapport om det finns skälig
+att en brottsanmälan upprättas. Många misstanke-             grund att misstänka att penningtvätt eller finansie-
+rapporter medför ingen åtgärd initialt, men kan bli          ring av terrorism föreligger eller att egendom annars
+föremål för vidare handläggning/åtgärd om ny infor-          härrör från brottslig handling.
+mation av vikt kommer in.
+                                                             Bedrägeri, i detta fall, regleras i brottsbalken och kan
+ ? Ska vi rapportera allt som är                             vara ett förbrott till ett penningtvättsbrott. En polis-
+       avvikande eller som vi inte förstår?                  anmälan kan leda till att en förundersökning inleds.
+                                                             Till skillnad från en polisanmälan är en misstanke-
+Utgångspunkten är att verksamhetsutövaren ska                rapport inte en brottsanmälan.
+ha sådan kundkännedom att man kan övervaka och
+bedöma kundens transaktioner och aktiviteter. Vid            Om en kund har blivit utsatt för ett brott kan kunden
+transaktioner eller aktiviteter som man inte förstår,        upprätta en polisanmälan direkt på polisens webbplats
+som till exempel avviker, ska man därför utföra skärpta      (polisen.se/utsatt-for-brott/polisanmalan) alternativt
+kundkännedomsåtgärder och andra nödvändiga                   ringa till polisens telefonnummer 114 14. Verksam-
+åtgärder. Verksamhetsutövaren ska genom åtgärderna           hetsutövaren ska, oavsett om en brottsanmälan görs,
+bedöma om det finns skälig grund att misstänka att           skicka en misstankerapport. Misstankerapporten bör
+penningtvätt eller finansiering av terrorism föreligger      innehålla en hänvisning till polisanmälans K-nr.
+eller att egendom annars härrör från brottslig hand-
+ling. Begreppet skälig grund för misstanke innebär            ? Ska vi rapportera när vi valt att
+att det inte krävs att verksamhetsutövaren gör någon                inte genomföra en transaktion?
+mera ingående bedömning av transaktioner och
+aktiviteter. En bedömning bör dock göras i syfte att         Ja, enligt 4 kap. 3 § andra stycket penningtvätts-
+undvika slentrianmässig rapportering av transaktioner        lagen ska en misstankerapport göras även om trans-
+eller aktiviteter som vid första anblick verkar miss-        aktionen inte genomförts. Transaktionen ska också
+tänkta eller avvikande. Åtgärderna syftar till att i den     märkas upp på ett visst sätt i rapporteringen när den
+mån det är möjligt klargöra om den misstänkta eller          inte är genomförd, se instruktioner i manualen för
+avvikande transaktionen eller aktiviteten har en             rapportering i goAML.
+naturlig och legitim förklaring.
+
+=== PDF page 29 ===
+ ? Varför blir våra misstankerapporter                       ? Måste jag rapportera via goAML,
+       avvisade flera gånger med olika fel                         eller finns det ett annat sätt?
+       varje gång?
+                                                            Rapportering till finanspolisen ska ske via goAML.
+När en misstankerapport skickas in till finanspolisen       Detta eftersom data måste kunna hanteras struktu-
+granskas rapporten i olika steg. I ett första steg          rerat. Informationen i en rapport används inte bara
+kontrolleras de obligatoriska fält som krävs för vissa      för sig utan det stora värdet uppstår när finanspo-
+typer av misstankerapporter eller omständigheter.           lisen kan koppla ihop information från flera olika
+De obligatoriska fälten kallas systemregler och             rapporter i ett specifikt transaktionsflöde eller en
+finns uppräknade i XML-specifikationen som finns            större analys av modus och trender. Varje verksam-
+tillgänglig på goAML:s webbportal. Misstanke-               hetsutövares bidrag är viktigt och ju bättre och mer
+rapporten går alltså att skicka in även om fältet           strukturerad data som rapporteras, desto bättre
+lämnas tomt, men kommer att avvisas automatiskt.            förutsättningar för finanspolisen att lyckas i sitt
+                                                            uppdrag. Finanspolisen fortsätter kontinuerligt att
+I nästa steg, när en misstankerapport innehåller de         förenkla rapportering i goAML med olika hjälptexter
+obligatoriska fälten enligt systemreglerna, granskas        och manualer utifrån de behov som verksamhets-
+den vanligtvis manuellt vilket leder till att den god-      utövare har.
+känns eller avvisas. I granskningen görs en bedömning
+av hela innehållet i rapporten. Utöver de i systemet         ? Måste jag avsluta en kundrelation
+obligatoriska fälten kan ytterligare fält behöva fyllas i,         för att jag rapporterat kunden till
+givet den specifika transaktionen/händelsen som                    finanspolisen?
+rapporteras. Det är alltså omständigheterna kring
+misstanken som styr, och allt som har betydelse för         Av 3 kap. 1 § penningtvättslagen framgår att verk-
+misstanken ska rapporteras in. Det är därför viktigt att    samhetsutövaren inte får upprätthålla en affärsför-
+verksamhetsutövaren fyller i all tillgänglig information,   bindelse om verksamhetsutövaren inte har tillräcklig
+även om fälten inte är obligatoriska.                       kännedom om kunden för att kunna hantera risken
+                                                            för penningtvätt eller finansiering av terrorism som
+Denna granskningsprocess medför att en misstanke-           kan förknippas med kundrelationen, och övervaka
+rapport kan bli avvisad på nytt eftersom den senare         och bedöma kundens aktiviteter och transaktioner.
+manuella granskningen tar hänsyn till det övriga
+innehållet i rapporten.                                     Det innebär att det inte finns en skyldighet att alltid
+                                                            avsluta en affärsförbindelse när en misstänkt trans-
+                                                            aktion rapporteras till finanspolisen. En sådan rapport
+                                                            bör dock i regel medföra att verksamhetsutövaren
+                                                            gör en ny bedömning av risken som kan förknippas
+                                                            med kundrelationen. Vid en förhöjd risknivå kan
+                                                            affärsförbindelsen upprätthållas om verksamhets-
+                                                            utövaren, efter skärpta åtgärder för kundkännedom
+                                                            och en förstärkt övervakning, bedömer sig ha tillräck-
+                                                            liga möjligheter att upptäcka och förhindra eventuella
+                                                            framtida misstänkta transaktioner.
+
+=== PDF page 30 ===
+Finanspolisens årsrapport 2023
+30
+
+=== PDF page 31 ===
+Utgivare                    Beställning                  Upplaga                        Grafisk form
+Polismyndigheten            Polismyndigheten             100 ex.                        Blomquist Communication
+Produktion                  Kundcentrum, telefon 114 14  Tryck                          Foto
+Kommunikationsavdelningen,  Diarienr.                    Polisens Tryckeri, Stockholm,  Minna Ridderstolpe, Polismyndigheten,
+Nationell kommunikation     Diarienummer: A.556.628-23   Mars 2024                      Exigus, Pexels, Unsplash
+
+=== PDF page 32 ===
+polisen.se

@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NOTICE decoding="eng" type="object">
+   <EXPRESSION>
+      <URI>
+         <VALUE>http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006</VALUE>
+         <IDENTIFIER>868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006</IDENTIFIER>
+         <TYPE>cellar</TYPE>
+      </URI>
+      <SAMEAS>
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/oj/L_202401624.ENG</VALUE>
+            <IDENTIFIER>L_202401624.ENG</IDENTIFIER>
+            <TYPE>oj</TYPE>
+         </URI>
+      </SAMEAS>
+      <TITLE type="data">
+         <VALUE>PE/36/2024/REV/1</VALUE>
+      </TITLE>
+      <TITLE type="data">
+         <VALUE>Regulation (EU) 2024/1624 of the European Parliament and of the Council of 31 May 2024 on the prevention of the use of the financial system for the purposes of money laundering or terrorist financing (Text with EEA relevance)</VALUE>
+         <LANG>en</LANG>
+      </TITLE>
+      <CREATIONDATE type="date">
+         <VALUE>2024-06-19T02:40:18.354+02:00</VALUE>
+         <YEAR>2024</YEAR>
+         <MONTH>06</MONTH>
+         <DAY>19</DAY>
+      </CREATIONDATE>
+      <LASTMODIFICATIONDATE type="date">
+         <VALUE>2026-04-13T15:19:13.103+02:00</VALUE>
+         <YEAR>2026</YEAR>
+         <MONTH>04</MONTH>
+         <DAY>13</DAY>
+      </LASTMODIFICATIONDATE>
+      <EXPRESSION_MANIFESTED_BY_MANIFESTATION type="link">
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.02</VALUE>
+            <IDENTIFIER>868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.02</IDENTIFIER>
+            <TYPE>cellar</TYPE>
+         </URI>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/oj/L_202401624.ENG.fmx4</VALUE>
+               <IDENTIFIER>L_202401624.ENG.fmx4</IDENTIFIER>
+               <TYPE>oj</TYPE>
+            </URI>
+         </SAMEAS>
+      </EXPRESSION_MANIFESTED_BY_MANIFESTATION>
+      <LANG type="data">
+         <VALUE>eng</VALUE>
+      </LANG>
+      <EXPRESSION_BELONGS_TO_WORK type="link">
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1</VALUE>
+            <IDENTIFIER>868bf3cf-2dd4-11ef-a61b-01aa75ed71a1</IDENTIFIER>
+            <TYPE>cellar</TYPE>
+         </URI>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/oj/L_202401624</VALUE>
+               <IDENTIFIER>L_202401624</IDENTIFIER>
+               <TYPE>oj</TYPE>
+            </URI>
+         </SAMEAS>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/eli/reg/2024/1624/oj</VALUE>
+               <IDENTIFIER>reg:2024:1624:oj</IDENTIFIER>
+               <TYPE>eli</TYPE>
+            </URI>
+         </SAMEAS>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/celex/32024R1624</VALUE>
+               <IDENTIFIER>32024R1624</IDENTIFIER>
+               <TYPE>celex</TYPE>
+            </URI>
+         </SAMEAS>
+      </EXPRESSION_BELONGS_TO_WORK>
+      <EXPRESSION_MANIFESTED_BY_MANIFESTATION type="link">
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.01</VALUE>
+            <IDENTIFIER>868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.01</IDENTIFIER>
+            <TYPE>cellar</TYPE>
+         </URI>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/oj/L_202401624.ENG.pdfa2a</VALUE>
+               <IDENTIFIER>L_202401624.ENG.pdfa2a</IDENTIFIER>
+               <TYPE>oj</TYPE>
+            </URI>
+         </SAMEAS>
+      </EXPRESSION_MANIFESTED_BY_MANIFESTATION>
+      <EXPRESSION_MANIFESTED_BY_MANIFESTATION type="link">
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.03</VALUE>
+            <IDENTIFIER>868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.03</IDENTIFIER>
+            <TYPE>cellar</TYPE>
+         </URI>
+         <SAMEAS>
+            <URI>
+               <VALUE>http://publications.europa.eu/resource/oj/L_202401624.ENG.xhtml</VALUE>
+               <IDENTIFIER>L_202401624.ENG.xhtml</IDENTIFIER>
+               <TYPE>oj</TYPE>
+            </URI>
+         </SAMEAS>
+      </EXPRESSION_MANIFESTED_BY_MANIFESTATION>
+      <TITLE type="data">
+         <VALUE>AMLR, Anit Money Laundering Regulation</VALUE>
+      </TITLE>
+      <EXPRESSION_TITLE type="data">
+         <VALUE>Regulation (EU) 2024/1624 of the European Parliament and of the Council of 31 May 2024 on the prevention of the use of the financial system for the purposes of money laundering or terrorist financing (Text with EEA relevance)</VALUE>
+         <LANG>en</LANG>
+      </EXPRESSION_TITLE>
+      <LANG type="data">
+         <VALUE>en</VALUE>
+      </LANG>
+      <EXPRESSION_SUBTITLE type="data">
+         <VALUE>PE/36/2024/REV/1</VALUE>
+      </EXPRESSION_SUBTITLE>
+      <EXPRESSION_TITLE_SHORT type="data">
+         <VALUE>AMLR, Anit Money Laundering Regulation</VALUE>
+      </EXPRESSION_TITLE_SHORT>
+      <EXPRESSION_USES_LANGUAGE type="concept">
+         <URI>
+            <VALUE>http://publications.europa.eu/resource/authority/language/ENG</VALUE>
+            <IDENTIFIER>ENG</IDENTIFIER>
+            <TYPE>language</TYPE>
+         </URI>
+         <OP-CODE>ENG</OP-CODE>
+         <IDENTIFIER>ENG</IDENTIFIER>
+         <PREFLABEL>English</PREFLABEL>
+         <ALTLABEL>English</ALTLABEL>
+      </EXPRESSION_USES_LANGUAGE>
+   </EXPRESSION>
+</NOTICE>

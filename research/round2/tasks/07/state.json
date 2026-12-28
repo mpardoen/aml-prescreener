@@ -1,0 +1,19 @@
+{
+ "task_id": "07",
+ "status": "done",
+ "updated": "2026-10-13T19:30:00",
+ "calls_used": 14,
+ "done": [
+  "SOU 2024:58 landing",
+  "prop 2025/26:129 FAR page",
+  "promemoria landing",
+  "remiss page",
+  "FI remissvar pdf",
+  "promemoria pdf",
+  "SOU 2024:58 vol 2 pdf",
+  "fi.se regler page",
+  "fi.se fraga-fi news"
+ ],
+ "queue": [],
+ "resume_notes": "Done; summary.md written."
+}

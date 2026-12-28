@@ -1,0 +1,114 @@
+{
+  "updated": "2026-10-14T03:26:47+02:00",
+  "max_concurrent": 3,
+  "usage_file": "~/.claude/state/usage-limits.json",
+  "avg_percent_per_agent": 5,
+  "notes": "Scope confirmed by the user 2026-10-14: S2 and S8 excluded (task 02 replaced by graph+embeddings, task 12 by local models), S6 is base data, self-hosted, up to 3 agents. Launch after the 5h reset at 2026-10-14T03:00+02:00: 01, 02, 03 first.",
+  "tasks": {
+    "01": {
+      "wave": 1,
+      "status": "done",
+      "started": "2026-10-14T03:03",
+      "usage_at_launch": 0,
+      "finished": "2026-10-14T03:05",
+      "findings": 18
+    },
+    "02": {
+      "wave": 1,
+      "status": "done",
+      "started": "2026-10-14T03:03",
+      "usage_at_launch": 0,
+      "finished": "2026-10-14T03:07",
+      "findings": 20
+    },
+    "03": {
+      "wave": 1,
+      "status": "done",
+      "started": "2026-10-14T03:03",
+      "usage_at_launch": 0,
+      "finished": "2026-10-14T03:06",
+      "findings": 21
+    },
+    "04": {
+      "wave": 1,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:05",
+      "finished": "2026-10-14T03:09",
+      "findings": 11
+    },
+    "05": {
+      "wave": 1,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:06",
+      "finished": "2026-10-14T03:11",
+      "findings": 20,
+      "summary_by": "orchestrator"
+    },
+    "06": {
+      "wave": 2,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:07",
+      "finished": "2026-10-14T03:10",
+      "findings": 20
+    },
+    "07": {
+      "wave": 2,
+      "status": "done",
+      "started": "2026-10-14T03:09",
+      "finished": "2026-10-14T03:15",
+      "findings": 74
+    },
+    "08": {
+      "wave": 2,
+      "status": "done",
+      "started": "2026-10-14T03:10",
+      "finished": "2026-10-14T03:15",
+      "findings": 10
+    },
+    "09": {
+      "wave": 2,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:11",
+      "finished": "2026-10-14T03:14",
+      "findings": 13,
+      "note": "files_completed_after_resume"
+    },
+    "10": {
+      "wave": 2,
+      "status": "done",
+      "started": "2026-10-14T03:13",
+      "finished": "2026-10-14T03:17",
+      "findings": 13
+    },
+    "11": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:15",
+      "finished": "2026-10-14T03:20",
+      "findings": 19,
+      "note": "relaunched_once",
+      "relaunched": "2026-10-14T03:17"
+    },
+    "12": {
+      "wave": 3,
+      "status": "done",
+      "started": "2026-10-14T03:15",
+      "finished": "2026-10-14T03:19",
+      "findings": 7
+    },
+    "13": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "started": "2026-10-14T03:17",
+      "finished": "2026-10-14T03:19",
+      "findings": 9
+    },
+    "14": {
+      "wave": 4,
+      "status": "done",
+      "started": "2026-10-14T03:20",
+      "finished": "2026-10-14T03:25",
+      "checked": 28
+    }
+  }
+}

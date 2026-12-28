@@ -1,0 +1,14 @@
+{
+ "task_id": "06",
+ "status": "done",
+ "updated": "2026-10-13T18:50:00",
+ "calls_used": 18,
+ "done": [
+  "https://www.amla.europa.eu/policy/regulatory-instruments_en",
+  "26(5) consultation paper PDF",
+  "ITS 69(3) consultation paper",
+  "CDD RTS 28(1) final report"
+ ],
+ "queue": [],
+ "resume_notes": "Complete."
+}

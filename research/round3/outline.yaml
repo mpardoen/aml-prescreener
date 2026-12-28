@@ -1,0 +1,285 @@
+# Research round 3. Same method as round 2: each task is run by one Sonnet subagent that is told
+# to read brief.md and is given its `question` and nothing else. Questions contain no expected
+# answers. `budget` = maximum web searches + fetches. `corpus` = local text files prepared by the
+# orchestrator. `gap` points to the row in README.md that the task addresses.
+
+execution:
+  model: sonnet
+  max_concurrent: 1   # user instruction 2026-10-13 20:45 (was 3)
+  state_file: state.json
+
+tasks:
+  # ---- Wave 1: what the texts require of alert handling (corpus first) ----
+  - id: "01"
+    wave: 1
+    gap: G1
+    title: AMLR obligations, article by article
+    budget: 5
+    corpus: [corpus/amlr-2024-1624.txt]
+    question: >
+      What does Regulation (EU) 2024/1624 require of a credit institution regarding: ongoing
+      monitoring of business relationships and transactions; examining unusual transactions or
+      activity; recording the outcome of that examination; reporting to the financial intelligence
+      unit; refraining from transactions; confidentiality; record retention; the use of automated
+      processes or artificial intelligence in decisions; and outsourcing of these tasks? Give
+      article and paragraph for each requirement, the date from which it applies, and which
+      requirements are left to technical standards or guidelines.
+
+  - id: "02"
+    wave: 1
+    gap: G1
+    title: AMLA draft guidelines on ongoing monitoring, full read
+    budget: 8
+    corpus: [corpus/amla-gl-26-5-draft.txt]
+    question: >
+      What does this draft AMLA guideline say about: the design and calibration of monitoring
+      scenarios and thresholds; generation of alerts; prioritisation of alerts; backlogs and
+      timeliness; closing alerts, including by automated means; documentation of how an alert was
+      handled and of its outcome; the decision to report to the financial intelligence unit;
+      testing and measuring effectiveness; use of models, machine learning, or artificial
+      intelligence; and use of test or synthetic data? Quote each relevant paragraph with its
+      number. Record for each whether it is worded as an obligation ("should") or as an example.
+      Separately, check whether a final version of the guideline has been published since the draft.
+
+  - id: "03"
+    wave: 1
+    gap: G2
+    title: Documenting the assessment of a deviation (Sweden)
+    budget: 25
+    corpus: [corpus/prop-2016-17-173-del1.txt, corpus/prop-2016-17-173-del2.txt]
+    question: >
+      What do the Swedish preparatory works (the corpus files are government bill 2016/17:173),
+      Finansinspektionen's published guidance and supervisory reports, and guidance from the
+      Swedish banking sector's anti-money-laundering institute (SIMPT) say about how an obliged
+      entity must document its examination of a deviating activity or transaction under 4 kap. 2 §
+      of lagen (2017:630), including when the examination ends without suspicion? Cover what must
+      be recorded, in what form, for how long, and who may inspect it.
+
+  - id: "04"
+    wave: 1
+    gap: G3
+    title: Supervisors on machine scoring and closing of alerts
+    budget: 30
+    question: >
+      What have financial supervisors and standard setters published on using machine learning or
+      artificial intelligence to score, prioritise, suppress, or automatically close
+      transaction-monitoring alerts, and on the human involvement they expect? Cover the EBA,
+      Finansinspektionen, other EU national supervisors, FATF, the Wolfsberg Group, and for
+      comparison the UK FCA and MAS Singapore. Report conditions, expectations, objections, and any
+      enforcement action that turned on automated alert handling.
+
+  # ---- Wave 1b: enforcement that actually concerns alert handling ----
+  - id: "05"
+    wave: 1
+    gap: G4
+    title: FI anti-money-laundering sanctions, full inventory
+    budget: 30
+    question: >
+      List every sanction decision Finansinspektionen has issued from 2015 to today that concerns
+      anti-money-laundering rules, against any type of firm. Go through FI's sanction listings year
+      by year. For each: decision date, firm, FI case number (dnr), sanction and amount, a
+      one-sentence statement of the subject matter, and the direct URL of the full decision
+      document.
+
+  # Tasks 06-08 are filled after task 05: the orchestrator downloads every decision PDF listed by
+  # task 05, counts occurrences of "larm", "transaktionsövervak", "granskning av transaktion" and
+  # "rapporter" per page, and assigns the three decisions with the highest density (excluding the
+  # three read in round 2). Selection is mechanical so that no expectation enters the question.
+  # Outcome 2026-10-13: "rapporter" proved noisy (it matches control-function reports: Intergiro
+  # 250 hits, 0 for "larm"), so it was dropped. On the other three terms the densest are the SEB
+  # order of 2020-06-25 (FI ref. 18-19413), Länsförsäkringar Bank 2022, and Trustly 2022. Counts
+  # for all 28 documents are in state.json under "decision_term_counts".
+  - id: "06"
+    wave: 1
+    gap: G4
+    depends_on: ["05"]
+    title: FI decision, full text (slot A)
+    budget: 5
+    corpus: [corpus/fi-seb-order-2020.txt]
+    question: >
+      In this FI decision, what does FI find regarding (a) transaction monitoring and its
+      calibration, (b) handling and documentation of alerts, (c) customer risk classification,
+      (d) resources and competence, (e) quality of investigations and reporting to the financial
+      intelligence unit? For each finding give the legal provision FI relies on and what FI says
+      the firm was required to do. Also record the periods and entities examined.
+
+  - id: "07"
+    wave: 1
+    gap: G4
+    depends_on: ["05"]
+    title: FI decision, full text (slot B)
+    budget: 5
+    corpus: [corpus/fi-lansforsakringar-2022.txt]
+    question: Same question as task 06, for this FI decision.
+
+  - id: "08"
+    wave: 1
+    gap: G4
+    depends_on: ["05"]
+    title: FI decision, full text (slot C)
+    budget: 5
+    corpus: [corpus/fi-trustly-2022.txt]
+    question: Same question as task 06, for this FI decision.
+
+  - id: "09"
+    wave: 1
+    gap: G4
+    title: Nordic and EU enforcement on alert handling
+    budget: 30
+    question: >
+      Which published enforcement decisions or inspection reports since 2018 by the Danish,
+      Norwegian, and Finnish financial supervisors, and by other EU supervisors where the full text
+      is public, contain findings about how a bank handled transaction-monitoring alerts: backlogs,
+      alerts closed without sufficient examination, missing or thin documentation, automated
+      closing, or late reporting to the financial intelligence unit? For each, give the supervisor,
+      firm, date, sanction, the finding in the supervisor's words, and the legal provision relied
+      on.
+
+  # ---- Wave 2: the analyst's world, from measured sources ----
+  - id: "10"
+    wave: 2
+    gap: G5
+    title: Alert volumes, outcomes, and handling time
+    budget: 30
+    question: >
+      What published data exists on transaction-monitoring alerts in banks: number of alerts, share
+      closed without a report, share leading to a report to the financial intelligence unit, time
+      spent per alert, and staffing? Separate figures with a stated method and data source
+      (supervisors, financial intelligence units, academic studies using bank data, banks' own
+      reports) from figures asserted without a method (vendors, consultancies, press). Include
+      Swedish and Nordic figures where they exist.
+
+  - id: "11"
+    wave: 2
+    gap: G6
+    title: Laundering methods observed in Sweden
+    budget: 30
+    question: >
+      What do Swedish authorities (Finanspolisen, Polismyndigheten, Finansinspektionen, Brå,
+      Ekobrottsmyndigheten, the national risk assessment, and the coordination function against
+      money laundering) publish about money-laundering and terrorist-financing methods observed in
+      Sweden that pass through bank accounts and payment services? For each method, report the
+      described pattern, the indicators given, and any quantitative details (amounts, number and
+      timing of transactions, account age, payment channel such as Swish, cash, cards, or
+      cross-border transfers).
+
+  - id: "12"
+    wave: 2
+    gap: G7
+    title: Monitoring scenarios documented in implementable detail
+    budget: 30
+    question: >
+      Which transaction-monitoring scenarios or rules are publicly documented in enough detail to
+      implement (conditions, thresholds, look-back windows, customer segmentation)? Look in
+      supervisory decisions and guidance, FATF and Egmont indicator lists, Wolfsberg publications,
+      open-source transaction-monitoring engines (name each, with licence and last release), and
+      academic papers. Also report what is documented about how thresholds are set and tested.
+
+  - id: "13"
+    wave: 2
+    gap: G8
+    title: Content of an alert case record and of a report to the FIU
+    budget: 25
+    corpus: [corpus/amla-its-69-3-draft.txt]
+    question: >
+      What do Finanspolisen (including its goAML instructions and feedback to reporting entities),
+      the AMLA draft implementing standard in the corpus file, FATF, the Egmont Group, the EBA, and
+      for comparison FinCEN specify or recommend as the content of (a) a report of suspicion to the
+      financial intelligence unit and (b) a bank's internal record of an alert investigation? List
+      required fields and narrative elements, stated quality criteria, and the deficiencies these
+      bodies say they see in reports.
+
+  # ---- Wave 3: inputs for building and evaluating ----
+  - id: "14"
+    wave: 3
+    gap: G9
+    title: Synthetic and open transaction data for money-laundering detection
+    budget: 30
+    question: >
+      Which openly available synthetic or anonymised datasets and data generators exist for bank
+      transaction data with money-laundering labels? For each: who made it, licence, last update,
+      entities and fields, which laundering patterns are included and how they are injected, how
+      labels are defined, whether customer attributes or alerts are included, scale, and documented
+      limitations or criticisms. Report which published studies used each and what they concluded
+      about its realism.
+
+  - id: "15"
+    wave: 3
+    gap: G10
+    title: Evaluating models that score or rank alerts
+    budget: 30
+    question: >
+      How do published studies of models that score, rank, or prioritise transaction-monitoring
+      alerts define ground truth, choose metrics and baselines, and report results? Report what
+      they say about using investigator decisions as labels, unreported or undetected cases,
+      selection effects from rule-generated alerts, and class imbalance. Separate studies on real
+      bank data from studies on synthetic data.
+
+  - id: "16"
+    wave: 3
+    gap: G11
+    title: Language models in alert investigation, measured evidence
+    budget: 30
+    question: >
+      What published evidence exists on using large language models to triage alerts, summarise
+      evidence, or draft investigation narratives in anti-money-laundering or financial-crime
+      work? Report study design, data, measured results, and documented failures. Separate
+      peer-reviewed studies, preprints, supervisor or central-bank publications, and vendor claims.
+
+  - id: "17"
+    wave: 3
+    gap: G11
+    title: Measuring faithfulness of text generated from structured records
+    budget: 25
+    question: >
+      How is the factual consistency of machine-generated text measured against the structured
+      data it was generated from (tables, transaction records, database rows)? Report metrics,
+      benchmarks, published error rates, deterministic checks versus model-based judges and their
+      measured agreement with human raters, and methods suited to a small hand-built evaluation
+      set.
+
+  # ---- Wave 3b: left open by round 2 ----
+  - id: "18"
+    wave: 3
+    gap: G12
+    title: Swedish legal texts as they stood on a past date
+    budget: 30
+    question: >
+      How can one obtain the text of a Swedish statute (SFS) and of a Finansinspektionen regulation
+      (FFFS) as it stood on a given past date? Examine Riksdagen's open data, Regeringskansliet's
+      legal databases (SFSR and full text), svenskforfattningssamling.se, lagen.nu, FI's FFFS
+      register, and commercial services. For each: which versions it holds, format, machine access,
+      and reuse terms. Test each with 4 kap. 9 § of lagen (2017:630) as it stood on 2022-06-01 and
+      on 2023-06-01, and report exactly what you could retrieve.
+
+  - id: "19"
+    wave: 3
+    gap: G12
+    title: Reuse terms for the remaining source bodies
+    budget: 15
+    question: >
+      Under what terms may publications of FATF, the Egmont Group, the Wolfsberg Group,
+      Polismyndigheten (Finanspolisen), Regeringskansliet, and lagen.nu be copied, stored, and
+      quoted in a privately run research knowledge base, and what does the EUR-Lex legal notice say
+      about reuse of Official Journal texts? Quote the operative wording of each notice or licence.
+
+  # ---- Wave 4: checks ----
+  - id: "20"
+    wave: 4
+    gap: G13
+    title: Blind claim verification
+    budget: 40
+    question: >
+      For each claim in `claims-to-verify.md` in your task directory, find the primary source and
+      report whether it supports the claim exactly, supports it with differences (state them),
+      contradicts it, or cannot be found. You are not told where the claims came from.
+
+  - id: "21"
+    wave: 4
+    depends_on: ["01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19"]
+    title: Sample re-check
+    budget: 30
+    question: >
+      `sample.jsonl` in your task directory contains findings, each with a claim, a quote, and a
+      source. For each, open the source and report whether the quote appears there as given and
+      whether it supports the claim. You are checking someone else's work; assume nothing.

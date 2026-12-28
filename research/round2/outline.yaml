@@ -1,0 +1,187 @@
+# Research round 2. Each task is run by one Sonnet subagent that receives brief.md plus its
+# `question` and nothing else. Questions deliberately contain no expected answers.
+# `budget` = maximum web searches + fetches. `corpus` = local text files prepared by the orchestrator.
+
+execution:
+  model: sonnet
+  max_concurrent: 3
+  state_file: state.json
+
+tasks:
+  # ---- Wave 1: enforcement decisions, from the decisions themselves ----
+  - id: "01"
+    wave: 1
+    title: FI sanction decision inventory
+    budget: 20
+    question: >
+      List every sanction decision Finansinspektionen has issued against Swedbank, SEB, and Klarna
+      Bank. For each: decision date, FI case number (dnr), the law it was decided under, the
+      sanction and amount, a one-sentence statement of the subject matter, and direct URLs to the
+      full decision document (Swedish, and English if one exists). Say whether each concerns
+      anti-money-laundering rules or something else.
+
+  - id: "02"
+    wave: 1
+    depends_on: ["01"]
+    title: Swedbank AML decision, full text
+    budget: 5
+    corpus: [corpus/fi-swedbank-aml.txt]
+    question: >
+      In this FI decision against Swedbank, what does FI find regarding (a) transaction monitoring
+      and its calibration, (b) handling and documentation of alerts, (c) customer risk
+      classification, (d) resources and competence, (e) quality of investigations and reporting to
+      the financial intelligence unit? For each finding give the legal provision FI relies on and
+      what FI says the bank was required to do. Also record the periods and entities examined.
+
+  - id: "03"
+    wave: 1
+    depends_on: ["01"]
+    title: SEB AML decision, full text
+    budget: 5
+    corpus: [corpus/fi-seb-aml.txt]
+    question: >
+      Same question as task 02, for this FI decision against SEB.
+
+  - id: "04"
+    wave: 1
+    depends_on: ["01"]
+    title: Klarna AML decision, full text
+    budget: 5
+    corpus: [corpus/fi-klarna-aml.txt]
+    question: >
+      Same question as task 02, for this FI decision against Klarna Bank. In addition, quote every
+      passage where the decision discusses models, model validation, or risk-assessment methodology.
+
+  # ---- Wave 2: verification and updates ----
+  - id: "05"
+    wave: 2
+    title: Blind claim verification
+    budget: 40
+    question: >
+      For each claim in `claims-to-verify.md` in your task directory, find the primary source and
+      report whether it supports the claim exactly, supports it with differences (state them),
+      contradicts it, or cannot be found. You are not told where the claims came from.
+
+  - id: "06"
+    wave: 2
+    title: AMLA output to date
+    budget: 25
+    question: >
+      What has the EU Anti-Money Laundering Authority (AMLA) published as of today: final and draft
+      regulatory technical standards, implementing standards, guidelines, and consultations? For
+      each, give title, status, date, and URL. Which of them address ongoing monitoring of business
+      relationships, transaction monitoring, or suspicious-transaction reporting, and what do they
+      say?
+
+  - id: "07"
+    wave: 2
+    title: Swedish adaptation to the 2027 EU AML regime
+    budget: 25
+    question: >
+      How is Sweden adapting its national anti-money-laundering legislation and Finansinspektionen's
+      regulations to Regulation (EU) 2024/1624 and Directive (EU) 2024/1640? Identify government
+      inquiries, proposals, bills, consultation responses, and FI statements, with dates and current
+      status. What is proposed to happen to the current act and to FFFS 2017:11?
+
+  - id: "08"
+    wave: 2
+    title: AI Act and AML systems
+    budget: 25
+    question: >
+      Under Regulation (EU) 2024/1689 and any Commission guidelines on high-risk classification,
+      how are AI systems used for anti-money-laundering transaction monitoring or alert
+      prioritisation classified? Quote the relevant annex points, recitals, and guideline passages.
+      What are the current application dates for high-risk obligations, including any amendments?
+
+  - id: "09"
+    wave: 2
+    title: Swedish obligations, article by article
+    budget: 20
+    question: >
+      What do the Swedish anti-money-laundering act (2017:630) and FFFS 2017:11, in their current
+      consolidated versions, require of a bank regarding: ongoing monitoring of transactions;
+      examining and assessing deviating activity; documenting the outcome when no suspicion remains;
+      reporting to the financial intelligence unit; refraining from transactions; confidentiality;
+      and record retention? Give chapter and section for each requirement and note the date of the
+      latest amendment to each provision cited.
+
+  # ---- Wave 3: knowledge base options ----
+  # Common constraint appended to each wave-3 question:
+  #   "Context: one developer; a corpus of a few hundred legal and regulatory documents in English
+  #    and Swedish; self-hosted on a Linux machine; answers must cite a specific article and be
+  #    correct for a stated date, including past dates."
+  - id: "10"
+    wave: 3
+    title: Machine-readable source access
+    budget: 30
+    question: >
+      What machine-readable access exists to EU legislation (EUR-Lex), Swedish statutes and
+      preparatory works, Finansinspektionen regulations and decisions, AMLA, EBA, and FATF
+      publications? For each: formats, APIs or bulk access, availability of consolidated and
+      historical versions, how changes are announced, and reuse terms.
+
+  - id: "11"
+    wave: 3
+    title: Representing law over time
+    budget: 25
+    question: >
+      How do legal information systems represent the state of a legal text at a given date:
+      amendments, repeals, entry into force versus application dates, and transition periods? Which
+      standards, data models, and open tools exist, and what is documented about using them in
+      question-answering or retrieval systems?
+
+  - id: "12"
+    wave: 3
+    title: Retrieval over legal text, measured evidence
+    budget: 30
+    question: >
+      What published evidence compares retrieval approaches for question answering over statutes
+      and regulations: embedding similarity, keyword search, hybrids, retrieval that follows
+      explicit cross-references or a citation graph, and LLM-extracted knowledge graphs? Report
+      datasets, measured results, and documented failure modes. Separate peer-reviewed results from
+      vendor claims.
+
+  - id: "13"
+    wave: 3
+    title: Obsidian vault as a retrieval substrate
+    budget: 30
+    question: >
+      What is documented about using an Obsidian-style Markdown vault (notes with frontmatter and
+      wiki-links) as the store for a machine-queried knowledge base that combines link-graph
+      traversal with embedding search? Cover: tools and plugins that provide embeddings or graph
+      retrieval over a vault; which of them work without the desktop app running; behaviour with
+      machine-generated notes at the scale of tens of thousands of notes; handling of multiple
+      dated versions of the same text; and reported problems or abandonments. Report limitations
+      and negative experiences as carefully as positive ones.
+
+  - id: "14"
+    wave: 3
+    title: Alternatives and the case for doing less
+    budget: 30
+    question: >
+      For a corpus of this size and these requirements, what alternatives to a vault-plus-embeddings
+      design are documented, and when do they perform better or cost less to maintain? Cover: an
+      agent searching a structured file tree with no index; long-context loading of whole
+      documents; a dedicated vector or graph database; and existing commercial or open regulatory
+      knowledge products. Give evidence, costs, and maintenance burden where available.
+
+  - id: "15"
+    wave: 3
+    title: Evaluating legal question answering
+    budget: 25
+    question: >
+      How is the correctness of answers and citations measured for question answering over legal
+      and regulatory text? Report benchmarks, metrics, published error rates of existing legal
+      research tools, and methods for building a small evaluation set for a new corpus, including
+      questions whose answer depends on the date asked about.
+
+  # ---- Final check ----
+  - id: "16"
+    wave: 4
+    depends_on: ["02", "03", "04", "05", "06", "07", "08", "09"]
+    title: Sample re-check
+    budget: 30
+    question: >
+      `sample.jsonl` in your task directory contains findings, each with a claim, a quote, and a
+      source. For each, open the source and report whether the quote appears there as given and
+      whether it supports the claim. You are checking someone else's work; assume nothing.

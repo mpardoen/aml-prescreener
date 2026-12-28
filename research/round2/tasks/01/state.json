@@ -1,0 +1,23 @@
+{
+ "task_id": "01",
+ "status": "budget_exhausted",
+ "updated": "2026-10-13T19:00:00",
+ "calls_used": 20,
+ "done": [
+  "https://www.fi.se/contentassets/fd722f1e092b42c98910914969812a26/swedbank_200319.pdf",
+  "https://www.fi.se/contentassets/01b17736b6d44d729350cdc6a5d0fa81/beslut-seb-2020-06-25.pdf",
+  "https://www.fi.se/contentassets/ee66531f570f4e738f897d4c15a4b257/beslut-anm-sanktion-swb-230314.pdf",
+  "https://www.fi.se/contentassets/9dc40cb5565c478f9bd5775a02449682/klarna-bank-ab-beslut.pdf",
+  "https://www.fi.se/contentassets/29f9e848f3574ac9b6c5dcf80abb01e7/beslut-swedbank-24-5729.pdf",
+  "https://www.fi.se/contentassets/34946613d4bc4b07b490517b8f170bf0/swedbank-24-8984.pdf",
+  "https://www.fi.se/sv/publicerat/sanktioner/finansiella-foretag/2017/seb-far-anmarkning-och-sanktionsavgift/",
+  "https://www.fi.se/sv/publicerat/sanktioner/finansiella-foretag/2010/anmarkning-och-straffavgift-for-seb/"
+ ],
+ "queue": [
+  "SEB 2011 custody decision https://www.fi.se/contentassets/8afa0c791f80493a871e0404a5f53964/seb_fondforvaring_11-5466.pdf (verify)",
+  "open 2017 and 2010 SEB PDFs",
+  "sweep FI sanction lists 2021-2026 for other SEB/Klarna/Swedbank decisions",
+  "check English PDF for SEB 2020"
+ ],
+ "resume_notes": "Main AML decisions verified from PDFs. Per-year sweep of FI sanction lists for SEB/Klarna 2021-2026 not done."
+}

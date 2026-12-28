@@ -1,0 +1,1203 @@
+
+=== PDF page 1 ===
+The Financial
+Intelligence Unit
+Annual Report 2024
+
+The Swedish Police Authority
+
+March 2025
+
+=== PDF page 2 ===
+Contents
+
+Foreword                                      3
+
+The tasks of the FIU                          4
+
+The work of the FIU                           4
+
+The goals of the FIU                          6
+
+The organisation in figures                   8
+
+Reporting and information sharing             10
+
+Reporting to the FIU                          10
+
+Information sharing                           11
+
+Feedback on reporting                         12
+
+Key activities for combating money laundering and terrorist financing 14
+
+Recovering the proceeds of crime              14
+
+The focus on key threats and vulnerabilities  16
+
+Crime prevention                              19
+
+Collaboration                                 20
+
+New legislation                               24
+
+Legislation that came into force in 2024      24
+
+Ongoing legislative proposals                 24
+
+Statistics annex                              26
+
+=== PDF page 3 ===
+                                                                                                                                                 Foreword
+
+The Swedish Financial Intelligence Unit is constantly increasing its efforts to combat
+money laundering and terrorist financing, which are key components of the criminal economy.
+Over the past year, the unit has focused on its preventive role. By sharing information with
+other organisations, increasing its cooperation with public bodies and businesses and
+explaining the role of the entire financial system in combating crime, the Financial Intelligence
+Unit has begun combating money laundering and terrorist financing to reduce these crimes.
+These efforts involve plugging the loopholes in the system and preventing crimes before they
+take place. However, the effects of this work are difficult to measure in the short term.
+
+   The Sixth Anti-Money Laundering Directive, which comes into force in the summer of 2027,
+will bring changes for both businesses and public authorities which will help prevent money
+laundering and terrorist financing. The Financial Intelligence Unit took part in the negotiations
+that led to the new directive, where it was able to contribute its expertise, and it is now working
+on modifying its activities to meet these requirements. The Financial Intelligence Unit Annual
+Report has a different structure this year, primarily in order to ensure that it already complies
+with the requirements of the forthcoming sixth Anti-Money Laundering Directive. The report
+therefore includes some new figures and facts about the unit's activities in 2024.
+
+   The Swedish anti-money laundering and counter-terrorist financing system is due to
+be reviewed by the Financial Action Task Force (FATF), which draws up guidelines and
+evaluates Member States' compliance with regulations on combating money laundering and
+terrorist financing. Sweden will be evaluated in a number of areas and the result will be an
+overview of how effectively our anti-money laundering and counter-terrorist financing system
+function. The Swedish Financial Intelligence Unit and the Swedish Police Authority are
+important components of the Swedish system and have therefore been working on behalf of
+the government to produce a report on the two organisations in the run-up to the review. The
+FATF review will take place in 2027 and preparations will continue with greater intensity over
+the next two years.
+
+   At the end of the year, the Police Authority began setting up a new financial intelligence
+centre where the Financial Intelligence Unit will play a central role. The experience acquired
+by the unit during its work with the banks and its expertise in combating money laundering and
+terrorist financing have made a major contribution to the structure of the centre. It will begin
+operating in April and aims to develop effective measures for preventing criminal transactions
+in the financial system. This will be achieved by means of close cooperation with the Swedish
+Tax Agency, the Swedish Economic Crime Authority and representatives of the banks.
+
+   A large amount of work is underway in the field of anti-money laundering and counter-
+terrorist financing. The Financial Intelligence Unit is looking forward to opening up new
+opportunities for a number of organisations to work together to combat the criminal economy
+hence the greater focus on the money laundering area.
+
+Johan Olsson
+Head of the National Operations Department
+
+                                                                                                                                                           3
+
+=== PDF page 4 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+The tasks of the FIU
+
+The Swedish Financial Intelligence Unit (FIU) is a part                                       crimes. The level of suspicion required for a report to
+of the Intelligence Division at the National Operations                                       be submitted to the money laundering database is low.
+Department (NOA) of the Swedish Police Authority.
+Many countries around the world have an FIU.                                                  The work of the FIU
+
+   The FIU                                                                                    The FIU obtains and processes information about
+                                                                                              money laundering and terrorist financing from many
+    In order to comply with EU legislation, all Member                                        different sources. In addition to receiving reports
+    States are required to establish an FIU to prevent,                                       about suspicious transactions or activities from
+    detect and effectively combat money laundering and                                        obliged entities and supervisory authorities, the FIU
+    terrorist financing1. All FIUs must be operationally                                      also obtains information from other international
+    independent and autonomous, which means that                                              FIUs. The FIU shares information with a range of
+    the FIU must have the authority and the capacity                                          recipients, including other public authorities, which
+    to perform its tasks freely. This includes the ability                                    can take measures to combat and prevent crime.
+    to take autonomous decisions in order to analyse,
+    request and share specific information2. The work                                            It is rarely possible for an individual report to be
+    of Sweden’s FIU is monitored and evaluated by the                                         linked to a specific measure. Often information from
+    Financial Action Task Force (FATF)3. The FATF draws up                                    a number of sources is combined and analysed to
+    a number of proposals which prioritise the measures                                       support suspicions or conclusions. The FIU does
+    to be taken and influence the focus and priorities of                                     not automatically receive information about the
+    the FIU’s activities.                                                                     measures taken by the recipients, for example the
+                                                                                              arrest of a criminal suspected of money laundering.
+A large part of the information that forms the basis of
+the FIU’s work comes from suspicious activity reports
+or suspicious transaction reports (referred to in the
+following as "reports") which are submitted by obliged
+entities. These organisations includes banks, gaming
+companies and payment service providers which are
+obliged to report under the provisions of the Swedish
+Money Laundering Act4. However, it is important to
+note that suspicious activity reports and suspicious
+transaction reports are not the same as reports of
+
+1 Article 32(1) of Directive (EU) 2015/849 of the European Parliament and of the Council
+      of 20 May 2015 on the prevention of the use of the financial system for the purposes
+      of money laundering or terrorist financing (Fourth Anti-Money Laundering Directive).
+
+2 Article 32(3) of the Fourth Anti-Money Laundering Directive.
+3 The FATF is an intergovernmental organisation that combats money laundering and
+
+      terrorist financing on a global scale. See the section on International collaboration.
+4 The Act (2017:630) on Measures against Money Laundering and Terrorist Financing,
+
+      known as the Money Laundering Act.
+
+4
+
+=== PDF page 5 ===
+                                                                       The tasks of the FIU
+
+Diagram showing the FIU’s process
+
+INFORMATION       QUALITY          PRIORITISATION   ADMINISTRATION     INFORMATION SHARING
+                  ASSURANCE                         AND ANALYSIS       FOR FURTHER ACTION
+The FIU                             A selection                        The results of the analysis
+obtains and       Incorrect         of the          Information        lead to different forms of
+processes         information is    information     is processed,      information sharing, for
+information       rejected and      that is key to  enriched and       example data concerning
+from obliged      further details   the activities  analysed so that   decisions on operational
+entities, public  are added         of the FIU and  it can form the    measures, reports of crimes,
+authorities,      to the            its recipients  basis for further  intelligence information and
+FIUs in other     information       is processed    action. The        feedback to obliged entities.
+countries and     that is           further.        purpose of the
+other sources.    provided.                         enrichment is to   DIRECT ACTION
+                                                    support or reject
+                                                    a hypothesis.      The FIU can make decisions itself
+                                                    The processing     about restraint orders, which
+                                                    involves the       involve temporarily freezing the
+                                                    analysis of        funds in an account while awaiting
+                                                    phenomena          a decision from the prosecutor.
+                                                    or networks.
+
+                  • The FIU gives feedback to obliged entities concerning the reports, methods and trends etc.
+                  throughout the entire process.
+
+                  • Strategic work is carried out alongside the operational activities. This involves cooperation
+                  in a range of forums and analyses of trends and procedures.
+
+                                                                                                                   5
+
+=== PDF page 6 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+The goals of the FIU
+
+The FIU is responsible for the intelligence activities      operational and strategic activities. This joint focus
+of the police in relation to money laundering and           on current challenges ensures that all the FIU's activities
+terrorist financing. Its overarching goal is to combat      have a greater overall impact.
+crimes of this kind and to stop criminal flows of
+money. The organisation focuses on strategic goals             Vision: "The Swedish FIU is well-known and
+which are summarised in the FIU's vision.                      internationally recognised for its work on
+                                                               combating money laundering and terrorist
+   The FIU has identified four focus areas which               financing. With the help of technical
+enable the organisation to target key threats and              developments, innovative methods and
+vulnerabilities in the field of money laundering.              close collaborations, we stop criminal
+The work within these focus areas consists of both             flows of money."
+
+                     The FIU’s focus areas for 2024–2025
+
+       PROFESSIONAL  MONEY LAUNDERING                         RECOVERING THE   VULNERABILITIES
+   MONEY LAUNDERERS   WITHIN COMPANIES                      PROCEEDS OF CRIME  IN THE FINANCIAL
+
+                                                                                      SYSTEM
+
+6
+
+=== PDF page 7 ===
+The goals of the FIU
+                      7
+
+=== PDF page 8 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+ The organisation in figures
+
+   52,831                                 231
+      SUSPICIOUS TRANSACTION
+              REPORTS (STRs)            INCOMING INTERNATIONAL ENQUIRIES
+     +4% compared to the previous year
+                                           TOP 5: 1. FIU Denmark. 2. FIU Malta. 3. FIU
+   8,509                                 Germany. 4. FIU Norway. 5. FIU Luxembourg.
+          SUSPICIOUS ACTIVITY
+              REPORTS (SARs)              196
+
+    +54% compared to the previous year  OUTGOING INTERNATIONAL ENQUIRIES
+
+                                           TOP 5: 1. FIU Lithuania 2. FIU Ireland 3. FIU
+                                                 Malta 4. Europol 5. FIU Denmark
+
+   496
+
+   OBLIGED ENTITIES THAT
+   REPORTED
+
+   +37% compared to the previous year
+
+   2,133
+
+   REGISTERED OBLIGED ENTITIES
+
+   +39% compared to the previous year
+
+8
+
+=== PDF page 9 ===
+                                             The organisation in figures
+
+   78                                         28
+
+           RESTRAINT ORDERS                     STRATEGIC REPORTS
+              SEK 76,949,755
+                                              60
+-33% compared to the previous year's figure
+         -77% compared to the previous       NUMBER OF EMPLOYEES
+                  year's total in SEK
+
+ 5,050
+
+    INSTANCES OF INFORMATION
+                  SHARING
+
+     +22% compared to the previous year
+
+ 373                                         83
+
+ ENQUIRIES FROM SWEDISH                      PRESENTATIONS
+           AUTHORITIES                       AND LECTURES
+
++66% compared to the previous year                                                              9
+
+=== PDF page 10 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+Reporting and information sharing
+
+Reporting to the FIU                                                       The distribution of reports across the different sectors
+                                                                           remained relatively unchanged in 2024.
+Information about suspected money laundering
+or terrorist financing is submitted to the FIU.                            Diagram 1. Number of reports received broken down
+Organisations such as banks and financial institutions,
+gaming firms, insurance companies, accountants,                            by sector
+legal professionals and art dealers may, in the course
+of their work, identify risk behaviour and suspicious                                       Other non-financial sectors 1%
+transaction patterns. Government agencies can also
+report to the FIU.                                                         Gaming service   Authorities 1%
+                                                                           providers 6%
+
+                                                                           Other financial                          Banking and
+                                                                           sectors 18%                              financial
+                                                                                                                    institutions 74%
+
+    Reporting in figures*                                                  The spread across the different sectors6 indicates
+                                                                           that, after banks, the majority of reports come from
+    52,831 (+4.3%)                                                         currency exchange7, payment services and gaming
+                                                                           companies. They submit far more reports than the
+    Number of reports about suspicious transactions (STRs)                 remaining sectors.
+
+    8,509 (+54%)
+
+    Number of reports about suspicious activities (SARs)
+
+    2,133 (+39%)
+
+    Number of registered obliged entities
+
+    496 (+37%)
+
+    Number of obliged entities that reported
+
+*The percentage change compared to the previous year is given in brackets  Sectors with the most reports
+
+In 2024, the FIU received 61,340 reports, which                            Number of reports received in 2024
+represents an increase of just over 9 percent compared
+with the previous year. This increase reflects a long-                     Banking and financial institutions       45,477
+term trend involving a rise in the number of reports                       including credit market companies
+over time, but in 2024 this levelled out slightly5. As
+before, the banking and financial sector is responsible                    Currency exchange and deposit businesses  4,729
+for the largest number of reports. Around seven out of
+ten reports come from this segment, which is also the                      Payment services – payment institutions  4,428
+main contributor to the increase in SARs and STRs.
+                                                                           Gaming service providers                 3,715
+
+5 See diagram 1 in the annex.
+
+                                                                           6 See table 1 in the annex.
+                                                                           7 The currency exchange sector also includes deposit businesses and cryptocurrency
+
+                                                                                 trading companies.
+
+10
+
+=== PDF page 11 ===
+                                                                       Reporting and information sharing
+
+Increasing numbers of obliged entities are registering
+
+for the reporting system, which is a requirement for
+
+submitting reports and making contact with the FIU.
+
+The number of registered obliged entities increased
+
+by 39 percent from 1,540 to 2,133 in 2024. Only a small
+
+proportion of the newly registered obliged entities sent
+
+in reports during the year, which indicates that it is not
+
+this group of organisations that is driving the trend for
+
+the steady rise in reports to the FIU.
+
+The rise in the number of reports received does
+
+not necessarily indicate that the amount of money
+
+laundering crimes has increased to the same extent.
+
+                                     The view of the FIU is that       information is shared is generally based on a number
+                                                                       of reports. This explains why the number of instances
+2,933                                the rise is due, to factors such  of information sharing is significantly smaller than the
+                                     as greater awareness and an       number of reports sent to the FIU.
+                                     increased ability on the part
+                                                                          Information sharing in figures
+The reports to the                   of obliged entities to identify
+FIU indicate that 2933               suspicious transactions or           5,050
+transactions were                    activities and to report them.
+blocked during the year.             Obliged entities also have            Total number of instances of information sharing
+
+the possibility of blocking suspicious transactions.                      4,426
+
+The reports to the FIU indicate that 2,933 transactions                    Of which the number of instances for
+                                                                           intelligence purposes
+were blocked during the year. This represents a
+                                                                          240
+small proportion of the total number of reported
+                                                                           Of which the number of instances leading
+transactions.                                                              to preliminary investigations
+
+Information sharing                                                       373
+
+The FIU shares information with other parts of the                         Of which the number of enquiries from
+Swedish Police Authority, other law enforcement                            Swedish authorities9
+agencies, international partners and partners in other
+government agency cooperation8. During the year, the                      11
+FIU shared information on 5,050 occasions on the basis
+of reports and other information. Each occasion when                       Of which the number of instances for
+                                                                           independent forfeiture
+
+8 See the section on Collaboration.
+
+                                                                       9 Competent authorities that prevent, impede, identify, investigate or prosecute serious
+                                                                             crimes can ask the FIU to share financial information and analyses, in accordance with
+                                                                             Section 3 of the Act (2022:613) on Financial Information in the Combating of Crime.
+
+                                                                                                                                 11
+
+=== PDF page 12 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+The largest proportion of information sharing was with      behalf of other competent authorities increased by just
+other law enforcement agencies. This category also          over 66 percent compared with the previous year.
+includes sharing information about suspected terrorist      During the year, the FIU reported 78 crimes, which
+financing with the Swedish Security Service.                is fewer than the previous year. This is largely due to
+                                                            changes in the priorities of the FIU, which now focuses
+Diagram 2. Recipients of information shared in 2024         more on crime prevention and reducing vulnerability
+                                                            to crime.
+            International partners 4%  Other law
+                                       enforcement          Feedback on reporting
+ Other government                      agencies 60%
+agency cooperation                                          The FIU gives feedback10 to obliged entities, partly
+                                                                  Internationella
+                      6%
+                                                            with the aim of making knowledge available and
+    The Swedish                                             incÖrveraigsing awareness of money laundering and
+Police Authority                                            terrorism financing. However, feedback is also
+
+              30%                                                 Polismynd
+
+The number of requests for financial information from       provided to ensure the quality of the suspicious
+the money laundering database handled by the FIU on         actAivndirtaybrroettspboekrämtspaannded suspicious transaction reports
+                                                            submitted to the FIU so that the information can
+                                                            be processed in the best possible way.
+
+                                                            10 In accordance with Chapter 4 Section 3 of the Act (2017:630) on Measures against
+                                                                  Money Laundering and Terrorist Financing.
+
+12
+
+=== PDF page 13 ===
+                                                                           Reporting and information sharing
+
+Feedback in figures                                        to emphasise the importance of a clear description
+                                                           of the hypothesis concerning the suspicion. This is
+490                                                        a recurring component of the feedback given by the
+                                                           FIU to obliged entities.
+Rejected reports
+
+9
+
+In-person meetings/webinars for feedback purposes
+
+During the year, the FIU has organised or taken                            TRANSFER
+part in nine major information events and webinars
+with the aim of increasing understanding of money          BANK ACCOUNT A            BANK ACCOUNT B
+laundering and reporting. In addition, ongoing
+feedback has been given to individual obliged entities     PERSON A                  Unknown
+concerning the quality of the reports.
+                                                           Incomplete information, for example a lack of details
+   It is of great importance for the FIU that the          of counterparty information, gives a poorer
+reports sent by the obliged entities are of high quality,  intelligence picture.
+regarding both the structure of the data and the
+content. In order to increase the quality of the reports
+received, part of the review and feedback process
+has been automated and feedback is given as soon
+as the report is submitted if incorrect or incomplete
+information is provided. This means that the obliged
+entities receive information about the quality of the
+report immediately after it is sent. This has led to the
+number of reports being rejected in the manual process
+falling from 2823 in the previous year to 490 in 2024.
+
+   In addition, other feedback has been given on the
+suspicious activity and suspicious transaction reports
+that are submitted. Some of the most significant areas
+for improvement highlighted by the FIU are:
+• Several obliged entities that are required to
+
+  include information about the other party lack
+  fundamental information about the counterparty
+  in a reported transaction.
+• The account balance and the market value of
+  the account are reported to differing extents.
+  Information about the account balance is
+  particularly important in the context of the new
+  asset forfeiture legislation and, in the summer of
+  2025, this information will become mandatory
+  in all reports to the FIU.
+• After the introduction of direct feedback, the
+  lack of a hypothesis about the suspicion or a risk
+  indicator leads to reports being rejected and
+  obliged entities being required to provide the
+  missing information. Therefore, the FIU would like
+
+                                                                                                                  13
+
+=== PDF page 14 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+Key activities for combating
+money laundering and
+terrorist financing
+
+During the year, the FIU has focused on a number of                                  Restraint orders
+different key activities, which are seen as essential in                             In 2024, the FIU imposed 78 restraint orders with a
+combating money laundering and terrorist financing.                                  total value of just over SEK 77 million.
+These activities concern the following areas:
+• Recovering the proceeds of crime                                                      Restraint orders
+• Key threats and vulnerabilities
+• Crime prevention                                                                       A restraint order is a temporary ban on moving or
+• Collaboration                                                                          otherwise disposing of property suspected of being
+                                                                                         the subject of money laundering or intended for
+By coordinating its operational and strategic activities,                                financing terrorism. A prosecutor must always assess
+the FIU has improved the situation in relation to                                        whether the FIU's restraint order is to remain in place,
+complex money laundering and terrorism financing.                                        which means that not every restraint order leads to
+The efforts of the FIU are focused, largely in the                                       money being seized and a crime being reported to
+same way as those of the Swedish Police Authority,                                       the police. Both the FIU and obliged entities are in a
+on establishing an integrated approach to combating                                      position to identify circumstances which could result
+crime, with different areas of society working together.                                 in a restraint order being imposed. Obliged entities
+                                                                                         must always specify a special risk indicator in their
+Recovering the proceeds of crime                                                         reports or contact the FIU directly if they believe
+                                                                                         there are reasons for imposing a restraint order.
+By seizing and confiscating the proceeds of crime, it                                    Restraint orders often apply to assets in the form
+is possible to limit the driving force behind organised                                  of funds in an account, but can also be imposed on
+crime, which often presents a threat to the system,                                      cash, cryptocurrency, securities and other assets.
+and to reduce the size of the criminal economy, which                                    Restraint orders are a unique tool available to the FIU.
+is used to fund crime. The FIU is able to impose                                         In addition, other police departments and prosecutors
+restraint orders under the Money Laundering Act11                                        can also make a decision to seize money.
+and, since 8 November 2024, when the new new asset
+forfeiture legislation came into force, it has new tools                             The total amount of the restraint orders imposed
+available for confiscating criminals' assets. Under the                              in 2024 was lower than the year before, when a
+regulations on independent forfeiture12, an asset can be                             few particularly large cases were responsible for
+seized and confiscated without it having to be linked to                             an increase in the amount. Overall, the figures for
+a specific crime.                                                                    2024 represent a return to 2022 levels. The number
+                                                                                     of restraint orders also fell, which is partly due to
+11 Chapter 4 Section 11 of the Act (2017:630) on Measures against Money Laundering   the fact that the FIU gave greater priority during
+        and Terrorist Financing.                                                     the year to other crime prevention activities and
+                                                                                     to resource-intensive work on combating complex
+12 Chapter 36 of the Swedish Criminal Code. See riksdagen.se/sv/dokument-och-lagar/  money laundering. In addition, development work was
+        dokument/svensk-forfattningssamling/brottsbalk-1962700_sfs-1962-700/#K36     carried out prior to the introduction of the new asset
+                                                                                     forfeiture legislation.
+
+14
+
+=== PDF page 15 ===
+                                                                Key activities for combating money laundering and terrorist financing
+
+Diagram 3. The FIU's restraint orders 2019–2024
+
+350                                      336                    of what is known as independent forfeiture. This
+                                                                enables the police to seize criminals' assets which can
+300                                                             then be confiscated without a specific crime being
+                        246                                     suspected. Instead, what determines whether the
+                                                                property can be confiscated is if it is clearly more likely
+250                                                             than not to be the result of criminal activity. In these
+                                                                cases, the police can launch an investigation to assess
+                             216                                whether the assets are in proportion to the owner's
+                                                                other economic circumstances.
+200 179  189
+                                                                   Most types of assets can be confiscated, including
+150 168                                                         accounts, cash, securities, crypto currency, luxury
+                                                                goods, gold, vehicles, properties etc. All confiscations
+100                                       117                   are decided by a court. The burden of proof lies with
+                                                          78    the prosecutor and the burden of explanation with
+50                            68    67                          the owner of the property. One of the purposes of the
+                             2021                      77       legislation is gain access to criminals higher up in the
+0 2019 2020                          27                         hierarchy where it can be difficult to prove that crimes
+                                   2022  2023 2024              have been committed. In future, it will not be possible
+                                                                to transfer assets to immediate family members or
+     Number of decisions           Amount (in millions of SEK)  other relatives in order to avoid confiscation.
+
+As well as using restraint orders, the FIU also provides           The FIU has been preparing for this legislation
+                                                                since before its introduction, in collaboration with
+information about the confiscation of assets directly to        other police departments. A special team at the FIU
+                                                                is responsible for this area, which is still ongoing.
+ongoing police investigations and to other authorities          Independent forfeiture can be seen as a complement to
+                                                                the restraint order options that are available. Between
+which are able to recover the proceeds of crime,                the introduction of the legislation and the end of the
+                                                                year, the FIU submitted 11 cases for a decision on
+such as the Swedish Enforcement Agency. In 2024,                independent forfeiture. One example of an operational
+                                                                case concerns a person who always had a low income
+information was made available on 143 occasions.                in the past. He also had a long criminal history and
+                                                                a balance of SEK 200,000 in his own account, plus
+                                   The total value of the       another SEK 200,000 in the account of an under
+                                                                age member of his family. A total of SEK 400,000
+143                                assets in these instances    was seized under the provisions of the independent
+                                   amounted to almost SEK
+                                   39 million. This represents
+
+In 2024, information was           a significant increase over
+made available on 143              the previous year. In these
+occasions. The total value         cases, the FIU did not
+of the assets in these             impose restraint orders.
+instances amounted to
+almost SEK 39 million.             Independent forfeiture
+
+New asset forfeiture legislation was introduced
+
+in the autumn of 2024 with the aim of restricting
+
+the activities of organised crime by recovering the
+
+proceeds of crime. The legislation enables the option
+
+                                                                15
+
+=== PDF page 16 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+forfeiture legislation.                                                              Modus operandi in figures from
+   The new legislation imposes no additional                                         reports to the money laundering
+                                                                                     database:
+requirements on obliged entities and has no impact on
+the reporting of suspicious activities and transactions                              <5%
+by obliged entities to the FIU, but it opens up
+opportunities for further cooperation between the                                     of the transactions are business-to-business (B2B)
+FIU and obliged entities concerning the recovery of                                   transactions
+the proceeds of crime.
+                                                                                     50%
+The focus on key threats and vulnerabilities
+                                                                                      of the transactions take place via Swish
+The work of the FIU in 2024 focused to a large extent
+on new approaches to combating organised crime.                                      40%
+Several networks with a growing capacity for crime lie
+behind the obvious gun violence. This is also reflected                               of criminals14 are
+in economic crime.                                                                    reported
+
+   A number of the FIU's cases involving large-scale                                 12%
+money laundering schemes highlight the fact that
+companies and business accounts are being exploited                                   of the transactions are cross-border in nature
+by criminals. In addition, various types of enablers
+and professional money launderers have clearly been                               Money laundering using companies as criminal tools
+involved in many of the criminal schemes. The goal of                             Companies are often used as criminal tools in schemes
+both the operational and strategic activities has been                            consisting entirely or partly of money laundering.
+to identify and evaluate the key players in the criminal                          Large-scale money laundering schemes essentially
+networks in order to restrict and ultimately prevent                              always involve companies. A wide range of methods are
+their criminal activities.                                                        employed, including the misuse of business accounts in
+                                                                                  an established company where legal and illegal funds
+   The FIU has already identified and highlighted                                 are combined, the systematic sale of companies as
+four key threats and vulnerabilities within the field of                          consumer goods and the use of international groups of
+money laundering that have helped the organisation                                companies in complex criminal schemes. For example,
+to prioritise and plan its work. During 2024, the FIU                             in one operation the FIU investigated investment fraud
+took both a strategic and an operational approach to                              on a multi-million kronor scale. One criminal was
+combating these four threats and vulnerabilities:                                 responsible for this large-scale fraud within a group of
+• Money laundering using companies as criminal                                    companies and the money was used for gaming services
+                                                                                  and purchasing cryptocurrency.
+  tools
+• Professional money launderers                                                      The reporting of suspicious business-to-business
+• The financial capacity of criminals                                             (B2B) transactions in the money laundering database
+• Cross-border money laundering                                                   remains relatively consistent over time and makes up less
+                                                                                  than five percent of the total number of transactions in
+In addition, some of the FIU's activities have focused                            the database. Suspicious activity and transaction reports
+on combating terrorist financing. The methods and                                 relating to transactions between private individuals and
+trends in selected areas have been described in 28                                businesses often concern the private individuals. The
+strategic reports, the majority of which are available                            FIU's view is that there is significant underreporting of
+on the FIU website13.                                                             the use of businesses as tools for money laundering.
+
+                                                                                     During the year, the FIU published a number
+                                                                                  of open reports on the subject including
+                                                                                  Finansiella flöden och penningtvätt genom bolag
+
+13 The FIU website: https://polisen.se/om-polisen/polisens-arbete/finanspolisen/  14 Criminals identified in the report Lägesbild över aktiva gängkriminella i Sverige
+                                                                                         (Situation concerning active criminal gang members in Sweden) https://polisen.se/
+                                                                                         aktuellt/nyheter/nationell/2024/februari/totalt-62-000-bedoms-aktiva-eller-ha-
+                                                                                         koppling-till-kriminella-natverk/
+
+16
+
+=== PDF page 17 ===
+                                                         Key activities for combating money laundering and terrorist financing
+
+i nätverksmiljöer (Financial flows and money
+laundering via companies in network environments),
+Kriminella nätverk tvättar pengar genom företag
+(Criminal networks laundering money through
+companies) and Penningtvätt inom partihandel (Money
+laundering in wholesale distribution).
+
+Professional money launderers                            enablers of the scheme were identified, including
+There is growing demand for money laundering             accounting firms. The FIU collaborated with the
+services, as criminal networks become more organised     County Administrative Board in order to take both
+and increasingly need to manage large sums of            legislative and administrative measures.
+money in a structured way. A professional money
+launderer, or PML, is a person or organisation that         The developments in the technology used by the
+systematically launders money for others in return for   financial markets have made it possible for even more
+payment. PMLs are of great importance to criminal        services to be offered, including fast, fully digital
+networks and represent a growing threat because they     payment and transaction solutions. The fintech market
+supply criminals with money laundering services. One     (technological innovation within the financial sector)
+of the cases handled by the FIU concerned a visiting     has increased in size and transactions handled by the
+researcher who exchanged cryptocurrency worth            Swish payment service make up 50 percent of the total
+more than SEK 70 million within a Hawala network.        number of suspicious transactions reported to the
+The customers were located throughout the world,         FIU.
+but primarily in Sweden. The crypto exchanger is
+believed to have provided a service to a large number       During the year, the FIU published a report entitled
+of criminal networks. He was sentenced to five years in  Falska individuppgifter (Fake personal data) which
+prison and deportation.                                  explains how criminals use the financial system. It
+                                                         also contributed to the report Nationell riskbedömning
+   PMLs are seldom reported to the money laundering      2023/2024 – Neobanker15 (National risk assessment
+database and their role in money laundering schemes      2023/2024 – Neobanks).
+can be difficult to identify. During the year, the
+FIU published a report entitled Professionella           15 In simple terms, a neobank is a bank that provides its services exclusively via apps and
+penningtvättare – Branscher, modus och kopplingar till          web interfaces and has no physical branches.
+kriminella nätverk (Professional money launderers
+– Sectors, methods and links to criminal networks),
+which describes the phenomenon in detail.
+
+The financial capacity of criminals
+Many criminals have a high level of financial expertise
+and are able to circumvent the checks carried out by
+government authorities and obliged entities. They
+exploit products and channels in the financial system
+on a large scale for the purposes of money laundering
+and other criminal activities. Obliged entities have
+identified and reported over 40 percent of the almost
+14,000 active criminals highlighted in previous
+situation reports. One example of the operational
+work of the FIU concerns a network of hundreds
+of companies used as a criminal tool where many
+
+                                                         17
+
+=== PDF page 18 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+Cross-border money laundering                               amount of cash is handled by criminals in Sweden. In
+
+Criminals both inside and outside organised crime           many cases, the subsequent money laundering process
+networks have the ability to launder money on a global
+scale. They do this with the help of financial services     involves cross-border cashflows.
+and operations in jurisdictions other than Sweden.
+The FIU and many of its partners have targeted an           Declarations to Swedish Customs concerning
+influential criminal network. They discovered that the
+criminals were laundering the substantial proceeds          cash brought into and out of Sweden from countries
+of credit fraud through a large number of companies.
+The network was also able to use the car market             outside the EU show that the total amount of money
+to launder large amounts of cash originating from
+criminal activities. The proceeds of these crimes were      that left Sweden was EUR 23.7 million, while the total
+also invested in properties abroad.
+                                                            amount brought in was EUR 3.6 million. However,
+   One in ten of the suspicious transactions reported
+to the money laundering database concern cross-             the information indicates that there is a large number
+border activities, but cross-border money laundering
+is far more common than the reports from Swedish            of unreported instances
+obliged entities might indicate. This risk is expected
+to increase over time as the extent of the financial        where the real cashflows
+services that are available globally grows. Many
+of the methods reported by obliged entities involve         23.7 are not declared. Currency
+companies and other complex schemes. The FIU
+has also identified both foreign neobanks and crypto        exchange firms, money
+companies that are being used to circumvent the             couriers and informal
+checks in the Swedish system. In addition, a large          payment systems such as million euros
+
+                                                            Hawala networks play an Declarations to Swedish
+
+                                                            important role in the illegal Customs concerning cash
+
+                                                            management of cash.      brought into and out of
+
+                                                            During the year, the FIU Sweden from countries
+
+                                                            published a report entitled outside the EU show
+
+                                                            Systematisk penningtvätt that the total amount of
+
+                                                            inom den rysktalande     money that left Sweden
+
+                                                            organiserade brottsligheten was EUR 23.7 million.
+
+                                                            (Systematic money
+
+                                                            laundering within Russian-speaking organised crime),
+
+                                                            which highlights the large-scale nature of global
+
+18
+
+=== PDF page 19 ===
+                                                            Key activities for combating money laundering and terrorist financing
+
+money laundering. This subject is also covered in the       Crime prevention
+report Nationell riskbedömning 2023/2024 – Neobanker
+(National risk assessment 2023/2024 – Neobanks).            Against the background of the growing threat from
+                                                            organised crime, it is important for crime prevention
+Terrorist financing                                         activities to be focused on money laundering and
+During the year, the FIU published a report entitled        terrorist financing. Measures taken against individual
+Indikatorer på finansiering av terrorism (Indicators        criminals can have an impact on a specific criminal
+of terrorist financing). The report took as its starting    environment, but the goal of crime prevention is to
+point a project which was run by the Egmont Group16         prevent the same method being used or the same
+with the aim of evaluating how crypto assets can be         vulnerability being exploited repeatedly by different
+used to finance terrorism. The report concerns terrorist    individuals. During the year, the FIU has focused in
+financing using crypto assets and highlights indicators     particular on strengthening the preventive aspects of
+relating to transactions, the anonymisation made            its operational and strategic activities, both internally
+possible by crypto assets, the origins of assets and        and in cooperation with other organisations.
+wealth, together with geographical risks. Although the
+report focuses on crypto assets, several of the indicators     The aim is to take a more systematic approach
+it identifies may be relevant for other payment methods     to learning lessons from the projects that are
+or channels in relation to terrorist financing.             implemented. In all the high-priority projects, factors
+                                                            such as the methods, infrastructures, logistics,
+   In the case of transactions that are intended            criminals and vulnerabilities are documented. The aim
+   to finance terrorism, the money is layered               is to identify risks where broader measures are needed
+   to conceal the purpose of the transaction,               to prevent other criminal networks from using the same
+   as opposed to money laundering, where                    system to launder money. If comprehensive measures
+   the money is layered to conceal its origins.             are not taken, these problems are unlikely to go away.
+
+Economic associations, non-profit organisations and            Another aspect of the FIU's work has involved
+foundations are also used for terrorist financing and       improving the flow of information to and from the
+they are exposed to the same risks as other forms of        organisation. This includes fine-tuning the selection
+organisation, such as limited companies. At the same        criteria to allow relevant suspicious activity and
+time, these organisations are also linked to certain        suspicious transaction reports to be found and
+specific risks relating to money laundering and terrorist   holding a continuing dialogue with recipients, if the
+financing. For example, the FIU has identified a person     information is passed on to other bodies. Among
+who has power of attorney over accounts that belong to      other things, this work has resulted in an increased
+a foundation which is partly financed by government         ability to identify and counteract money laundering
+funds. The holder of the power of attorney has links        in companies. The FIU has investigated suspected
+to a violent extremist organisation. Therefore, the         money laundering carried out by some of the most
+foundation may have contributed to terrorist financing      prominent criminal networks in Sweden with the aim
+via the holder of the power of attorney. Its funds consist  of targeting measures at the right areas.
+primarily of donations from private individuals who
+were probably unaware that the organisation may have           One of the most important means of reducing the
+been exploited by people who represented a threat.          capacity of key criminal organisations is to block
+                                                            transactions at an early stage, for example before
+   During the year, the FIU published a report entitled     the money leaves a victim's account and before
+Risker för penningtvätt och finansiering av terrorism       it is transferred abroad, where it is more difficult
+förknippat med ekonomiska och ideella föreningar            to recover. In this context, the FIU is relying on
+samt stiftelser (The risks of money laundering and          increased communication. Examples of risks where
+terrorist financing relating to economic associations,      the FIU has emphasised the importance of preventive
+non-profit organisations and foundations) which             measures include fake personal data, companies used
+identifies the risks involved primarily in collection       as consumer goods and vehicle finance.
+services for foundations and non-profit organisations
+and in remittances for economic associations. A lack           The analyses carried out have in some cases
+of information about customers and customer details         revealed a failure on the part of one or more obliged
+that are not up to date restrict the opportunities for      entities to report suspicious activities or to take the
+uncovering money laundering or terrorist financing.         necessary measures. In other cases, transfer effects
+                                                            between obliged entities have been discovered. Work
+                                                            on cooperation with the relevant obliged entities is
+                                                            underway and dialogues with them are taking place in
+                                                            order to prevent their continued misuse of services.
+
+16 The Egmont Group is a global organisation whose members are FIUs. Among other
+       things, Egmont provides a system where FIUs can share information about money
+       laundering and terrorist financing.
+
+                                                                                                                                                                      19
+
+=== PDF page 20 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+Collaboration                                                                       year, the coordination function produces a major
+                                                                                    cross-agency report, the national risk assessment. The
+Some of the key activities during the course of the                                 2023/2024 report covered the risks of neobanks being
+year have involved cooperation with a number of                                     used for money laundering and terrorist financing. The
+organisations in a variety of national and international                            purpose of the risk assessment was to identify possible
+forums. The FIU has extended its cooperation with                                   threats, vulnerabilities and risks that digital financial
+different bodies and countries that are relevant in                                 services such as neobanks may pose. The goal of the
+the fight against crime. This cooperation has both a                                risk assessment was to draw up recommendations
+strategic and an operational focus and includes both                                to reduce the risks on the basis of the threats,
+public authorities and private obliged entities. The FIU                            vulnerabilities and risks that had been identified.
+has taken a proactive approach by targeting activities at
+the key criminal organisations which represent a major                                 Another task of the coordination function is to
+risk with the aim of reducing vulnerabilities.                                      provide information to obliged entities in order to help
+                                                                                    them in their general risk assessment work, their risk
+Cross-agency initiatives against organised crime                                    classification of customers and their monitoring and
+The FIU is represented at several regional intelligence                             reporting of suspicious activities and transactions.
+centres and the National Intelligence Centre and also                               This information is shared in sector-specific guidelines
+forms part of other cross-agency initiatives. During                                and lectures, for example, which go under the name
+2024, the FIU has made available more information                                   Spot on! In 2024, the FIU contributed to a number of
+about the criminal economy, which has involved                                      these lectures.
+cooperation with the National Operations Centre
+(NDC) of the Swedish police.                                                        Collaboration with supervisory authorities and
+                                                                                    credit institutions
+   Examples of collaboration projects where the FIU                                 During the year, the FIU headed a number of different
+has played a key role:                                                              collaboration projects under the provisions of Chapter
+• Work with the national police operation Frigg/                                    4a19 of the Money Laundering Act. Some of the
+                                                                                    projects involved supervisory authorities and other
+  Freja17 to restrict the financial capability of criminal                          involved credit institutions.
+  networks. By identifying how influential violent
+  criminals channelled and laundered the proceeds of                                   This legislation has laid the foundations for
+  crime using crypto transactions and national and                                  enabling the FIU, supervisory authorities and credit
+  international bank transactions, the FIU helped to                                institutions to work more effectively together in
+  report the money laundering and business money                                    the fight against money laundering and terrorist
+  laundering crimes that these people had committed.                                financing from both a strategic and an operational
+• Identifying criminals who have a significant                                      perspective. During 2024, the FIU took part in a series
+  ability to launder the proceeds of crime through                                  of cooperation groups relating to this legislation and
+  companies and properties. One example of this                                     involving both supervisory authorities and credit
+  was the initiative taken against a strategic criminal                             institutions. The focus of the initiative was on key
+  who has the potential to be extremely violent                                     players and methods for strengthening supervisory
+  and also the financial ability to run a number of                                 activities concerning major criminal networks with the
+  companies. With the help of his businesses, he has                                aim of identifying and preventing ongoing expansion
+  provided other criminals with fake personal data,                                 that represents a threat to society.
+  among other things. In addition, he has funded the
+  purchase of properties using the proceeds of crime.                                  The strategic cooperation with banks in Samlit20
+                                                                                    Financial Crime Prevention, which aims to restrict
+Coordination function to combat money laundering                                    and prevent money laundering and terrorist financing
+and terrorist financing                                                             in the banking sector and other areas, continued with
+The FIU participates in the coordination function                                   two thematic analyses and three thematic reviews.
+to combat money laundering and terrorist financing                                  An example of a project carried out during the year
+(referred to below as the coordination function).18 Every
+
+17 A major national incident                                                        19 Chapter 4a Cooperation against money laundering and terrorist financing in the Act
+18 The coordination function consists of 16 public authorities and the Swedish Bar        (2017:630) on Measures against Money Laundering and Terrorist Financing
+
+        Association.                                                                20 Swedish Anti-Money Laundering Intelligence Task Force
+
+20
+
+=== PDF page 21 ===
+Key activities for combating money laundering and terrorist financing
+                                                                                21
+
+=== PDF page 22 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+22
+
+=== PDF page 23 ===
+                                                                                         Key activities for combating money laundering and terrorist financing
+
+was a survey of money laundering risks in wholesale                                      transactions associated with the purchase of child
+companies, which highlighted the indicators that                                         abuse materials. It also produced an external
+obliged entities should be aware of. Another theme                                       report on indicators for the identification of suspicious
+of the analyses was the risk of terrorist financing                                      transactions.26
+associated with non-profit organisations and
+foundations. A new feature for 2024 was that the                                            The FIU holds regular meetings with other FIUs
+participating banks were invited to attend webinars                                      within the EU, including via the FIU Platform
+so that other obliged entities had the opportunity to                                    forum. Subjects covered during the year include the
+learn the lessons and find out about the measures for                                    EU package of legislation on measures to combat
+reducing vulnerabilities which were identified in the                                    money laundering and terrorist financing27, the AML
+cooperation projects.                                                                    package, and preparations for the establishment of the
+                                                                                         new AMLA28 body. The FIU section head will
+International collaboration                                                              be joining the management team. The FIU also
+During 2024, the FIU continued its strategic                                             holds regular meetings with other FIUs concerning
+international commitments in the field of money                                          collaboration on the goAML reporting system. Here
+laundering and terrorist financing. By contributing                                      the organisations share their experiences and their
+to a range of international cooperation forums                                           development needs, so that they can learn from one
+and taking part in initiatives, the FIU increased its                                    another and cooperate on specific development
+cooperation with important bodies, for example                                           requirements. In addition, the FIU attended a Nordic
+by playing a greater role in the Swedish FATF21                                          conference for FIUs and security services on the
+delegation. The FIU was also involved in police                                          subject of terrorist financing.
+initiatives in Denmark and Türkiye.
+                                                                                            During 2024, a national expert from the FIU
+   In the context of Empact22, the FIU took                                              worked within the European Financial and Economic
+responsibility for organising an action plan                                             Crime Centre (EFECC), which made it possible for the
+concerning the criminal economy, money laundering                                        FIU to strengthen its cooperation with Europol. This
+and the recovery of the proceeds of crime. The                                           has enabled important knowledge about organised
+measures that were implemented involved the Swedish                                      money laundering networks to be shared effectively
+Tax Agency, Swedish Customs and the Swedish                                              between the parties. Since 2024, the FIU has also
+Economic Crime Authority, together with the division                                     been working with the Europol underground banking
+of the Swedish Police Authority that is responsible for                                  working group.
+recovering the proceeds of crime.
+
+   As part of private-public partnerships, the FIU
+attended several plenary sessions of the EFIPPP23
+together with European private financial organisations
+and law enforcement authorities. Some of the themes
+discussed included terrorism, financial transactions
+linked to human trafficking and professional
+money launderers.
+
+   Together with the Swedish Financial Coalition24 and
+Ecpat25, the FIU helped to set up scenarios and
+indicators relating to the reporting of suspicious
+
+21 Financial Action Task Force                                                           26 Projekt Indikatorer: En möjlighet att detektera betalningar för livestreamade övergrepp
+22 European Multidisciplinary Platform against Criminal Threats                                 mot barn, 2024 (Project Indicators: An opportunity to detect payments for live-streamed
+23 Europol Financial Intelligence Public Private Partnership                                   child abuse, 2024)
+24 Representatives from Ecpat, the police, the banks and other organisations from the
+                                                                                         27 Directive 2022/76
+      world of finance.                                                                  28 Anti-Money Laundering Authority
+25 End Child Prostitution and Trafficking. Children's rights organisation that works to
+
+       prevent the sexual abuse of children.
+
+                                                                                         23
+
+=== PDF page 24 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+New legislation
+
+Sweden needs to develop and strengthen its legislation                     regulations will help to make it more difficult for
+in areas relating to the fight against crime and crime                     illegal activities of this kind to be carried out or even
+prevention measures. As new threats and vulnerabilities                    prevent them from taking place altogether.
+are identified, the relevant authorities must be equipped                • The scope of the Data Collection Act30 has been
+with the tools needed to prevent crime and improve                         extended to allow the FIU to collect information
+the options for effective prosecutions. The need for                       about electronic communications in the case of
+this is constantly being identified and highlighted in                     serious money laundering or business money
+the area of money laundering and terrorist financing.                      laundering, if the measures are particularly
+Together with other authorities, the FIU makes an                          important for preventing, restricting or revealing
+important contribution to this work. The FIU can                           criminal activities which are assumed to be taking
+communicate the need for improvements in existing                          place in an organised form or systematically.
+legislation and for completely new regulations in the                    • A new chapter has been added to the Criminal
+area of operations, for example, in the reports published                  Code31. This includes, among other things, the
+by the FIU, the national risk assessment, through                          new form of confiscation known as independent
+comments on legislative proposals and in dialogue with                     forfeiture, which has been described earlier.
+the relevant ministries.
+                                                                         Ongoing legislative proposals
+Legislation that came into force in 2024
+                                                                         New legislation is still being introduced at a rapid
+During the year, several pieces of legislation relating                  pace and a number of enquiries have been set up with
+to the fight against money laundering and terrorist                      the intention of reducing vulnerabilities to money
+financing came into force. Some examples include:                        laundering and terrorist financing and improving the
+• An amendment to the Currency Exchange Act29                            tools available to law enforcement authorities. Some
+                                                                         examples of enquiries include:
+  has resulted in the requirement to register with                       • The work on amending national legislation to comply
+  the Swedish Financial Supervisory Authority for
+  currency exchange and other financial services, even if                  with the EU package of legislation on money
+  these services are not provided to a significant extent                  laundering and terrorism financing (known as the
+  or if they constitute the main business of the obliged                   AML package) is still underway. The enquiry32 has
+  entity. In addition, the Financial Supervisory                           produced proposals on the legislative amendments
+  Authority can now impose sanction charges on any                         needed to bring Swedish law into line with the
+  organisation that does not provide the requested                         changes in the regulations in the AML package.
+  information or that does business without applying                       Many issues that are important to the FIU are being
+  for registration. Businesses offering currency                           considered and an FIU expert has been appointed to
+  exchange services have long been regarded as being at                    the enquiry team.
+  serious risk of exploitation for the purposes of money
+  laundering and terrorist financing. The new                            30 Act (2012:278) on the Collection of Data on Electric Communication in the Intelligence
+                                                                                Operations of Law Enforcement Agencies.
+29 Act (1996:1006) on Currency Exchange and Other Financial Activities.
+                                                                         31 Criminal Code (1962:700).
+                                                                         32 New regulations to combat money laundering and terrorist financing, SOU 2024:58.
+
+24
+
+=== PDF page 25 ===
+                                                                                          New legislation
+
+• With the aim of making it more difficult for specific                                     money laundering or terrorist financing, the proposal
+  services to be used for money laundering and terrorist                                    is that the clearing company must provide information
+  financing, a proposal33 has been made that currency                                       about its suspicions to the two clearing participants.
+  exchange, payment services and electronic money                                           It has also been proposed that if there are reasonable
+  services should be required to apply for a licence rather                                 grounds for suspecting money laundering or terrorist
+  than to register. This tightening of the law                                              financing, all the circumstances which indicate that
+  is expected to raise the barriers to entry for shady                                      this is the case must be reported to the Swedish Policy
+  businesses into a sector where money laundering and                                       Authority (FIU).
+  terrorist financing have long been widespread.                                          • New legislation, which comes into force on
+                                                                                            1 April 2025, will impose a requirement on banks
+• A new law has been proposed34 with the aim of                                             and some other financial institutions to provide
+  criminalising financial businesses that do not have a                                     information concerning individual customers'
+  licence from the Financial Supervisory Authority or                                       financial circumstances as well as information
+  are not registered with it. The proposal is a move in                                     needed to prevent, impede or reveal criminal activities
+  the right direction to prevent criminal activities from                                   relating to crimes with a sentence of one year or more
+  being carried out behind closed doors.                                                    in prison.
+
+• It has been proposed that Swedish Customs35 should
+  have the authority to monitor the application and
+  reporting obligations for cash that is moved across
+  Swedish borders from countries in the EU. Cash
+  which has not been reported may be seized. This also
+  applies when the money's possible links to crime are
+  being investigated. In the amendment, the
+  introduction of criminal liability is proposed, which
+  means that anyone who is in breach of the application
+  and reporting obligations will be fined. Increasing
+  controls on cashflows across Sweden's borders is an
+  important step towards combating money laundering
+  and terrorist financing.
+
+• It has been proposed that clearing companies36 should
+  be responsible for monitoring transactions between
+  clearing participants which are also obliged entities.
+  After the monitoring has been carried out, if it can be
+  assumed that a transaction is a link in a chain of
+
+33 The proposal by the Legislative Council: Åtgärder mot missbruk av alternativa
+        betalningssystem (Measures to counter the abuse of alternative payment systems).
+
+34 Memorandum on Criminal liability for anyone who conducts financial activities
+        without a licence or registration etc., Fi 2024/02076.
+
+35 Memorandum on Criminal liability for anyone who conducts financial activities
+        without a licence or registration etc., Fi 2024/02076.
+
+36 Memorandum on Monitoring and reporting obligations for clearing companies,
+        Fi 2024/01527.
+
+                                                                                          25
+
+=== PDF page 26 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+
+Statistics annex
+
+Table 1. Number of suspicious activity and transaction reports received in each sector, 2020–2024
+
+Sector                                                                2020 2021 2022               2023      2024
+
+Lawyers or associates at a law firm                                   1       1       1            1         2
+
+Financial businesses with an obligation to report                     163     383     454          434       660
+
+Banking and financial institutions including credit market companies  18,342  27,801  33,665       39,246    45,477
+Payment services – payment Service providers *1                        4,032   6,743         5            0         9
+Payment services – payment institutions
+                                                                                       4,943        4,723     4,428
+
+Accounting or auditing services (excluding approved accountants or    6       9       33           67        140
+authorised public accountants and registered accounting firms)
+
+Company founders, trustees etc.                                       0       0       1            3         13
+
+Mortgage credit businesses                                            12      8       30           19        8
+Real estate agents*2
+Investment funds*3                                                    5       6       41           38        92
+Alternative investment funds
+                                                                      2       2       5            5         2
+
+                                                                                      1            3         7
+
+Insurance intermediaries                                              0       1       0            1         1
+Crowd funding services*4
+                                                                              0       0            0         1
+
+Electronic money institutions (including reports from agents)         13      4       41           301       560
+
+Other independent lawyers                                             0       3       5            8         6
+Art dealers*5
+                                                                      0       0       0            2         12
+
+Consumer credit businesses                                            87      138     224          340       389
+
+Life insurance businesses                                             17      33      27           51        68
+
+Pawn shops                                                            12      17      21           23        37
+
+Auditors (approved or authorised public accountant or registered      8       20      28           32        84
+accounting firm)
+
+Tax advisors                                                          4       0       2            0         4
+
+Gambling service providers                                            907 1,444 3,897 4,995                  3,715
+Currency exchange and deposit businesses*6                                                                   4,729
+                                                                      270     325 1,275 5,306
+
+Securities businesses                                                 6       4       4            18        22
+
+Professional trade in goods                                           122     116     118          154       69
+
+Supervisory authorities                                               8       7       2            0         9
+Other authorities*7
+                                                                      488     463     290          366       796
+
+TOTAL                                                                 24,505 37,528 45,113 56,136 61,340
+
+*1 In 2020–2021, the category "Payment services" included both payment service providers and payment institutions. From 2022 onwards, the subcategories have been divided and reported separately.
+*2 The category "Real estate agents" includes "Estate agencies" as they have been under an obligation to report since 2021.
+*3 In 2020–2021, the category "Investment funds" covered all investment funds, including alternative investment funds. From 2022 onwards, the subcategories have been divided and reported separately.
+*4 Crowd funding services were introduced in the Money Laundering Act in 2021.
+*5 Art dealers were introduced in the Money Laundering Act in 2020.
+*6 Previously, the category "Currency exchange and deposit businesses" formed part of the "Payment services" category. Since 2020, "Currency exchange and deposits" have been reported separately.
+
+       Currency exchange also includes companies in the cryptocurrency sector.
+
+*7 In the category "Other authorities", the report type "cash declarations" from Swedish Customs has been excluded from the list since 2022.
+
+26
+
+=== PDF page 27 ===
+                                                                                                  Statistics annex
+
+Diagram 1. The number of reports received broken     Diagram 2a. Declared cash exports from Sweden per
+down into suspicious transaction reports (STRs) and  receiving country. Total amount 23.7 million euros.
+suspicious activity reports (SARs)
+                                                     United Arab Emirates 1%
+
+                                                           Iran 1%            Other countries 7%
+                                                     Türkiye 2%
+80,000
+70,000                                               Iraq 3%
+60,000
+50,000                                                                        Norway 86%
+40,000
+30,000    2020     2021    2022    2023    2024
+20,000    18,702  35,035  40,992  50,628  52,831
+10,000    1,096   2,072   4,010   5,513   8,509
+
+       0
+
+   STRs
+   SARs
+
+                  SARs            STRs               Diagram 2b. Declared cash imports into Sweden per
+                                                     originating country. Total amount 3.6 million euros.
+
+                                                                                                                 Norway 17%
+
+                                                               Other
+                                                     countries 46%
+
+                                                                                                  Türkiye 12%
+
+                                                              Switzerland 7%          Iran 9%
+
+                                                                              Bosnia and
+                                                                              Herzegovina 9%
+
+                                                                                                                             27
+
+=== PDF page 28 ===
+The Swedish Financial Intelligence Unit Annual Report 2024
+28
+
+=== PDF page 29 ===
+Published by                  Commissioned by                    Version              Graphic design
+The Swedish Police Authority  The Swedish Police Authority       Digital publication  Spoon Agency
+Production                    Customer centre, telephone 114 14                       Photo
+Communications Department,    Reference number                                        Police Authority, Midjourney AI
+National Communication        Reference number: A647.741/2024
+
+=== PDF page 30 ===
+polisen.se

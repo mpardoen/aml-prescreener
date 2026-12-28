@@ -1,0 +1,11 @@
+{
+ "task_id": "06",
+ "status": "done",
+ "updated": "2026-10-13T19:00:00",
+ "calls_used": 0,
+ "done": [
+  "research/round3/corpus/fi-seb-order-2020.txt"
+ ],
+ "queue": [],
+ "resume_notes": "Corpus file fully processed; no web calls needed."
+}

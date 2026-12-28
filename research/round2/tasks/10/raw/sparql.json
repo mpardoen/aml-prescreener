@@ -1,0 +1,4 @@
+
+{ "head": { "link": [], "vars": ["w"] },
+  "results": { "distinct": false, "ordered": true, "bindings": [
+    { "w": { "type": "uri", "value": "http://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1" }} ] } }

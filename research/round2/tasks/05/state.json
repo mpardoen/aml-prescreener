@@ -1,0 +1,23 @@
+{
+ "task_id": "05",
+ "status": "done",
+ "updated": "2026-10-13T19:05:00",
+ "calls_used": 38,
+ "done": [
+  "fp 2024 report",
+  "fp 2023 report",
+  "corpus SEB",
+  "corpus Klarna",
+  "IMY Danske decision",
+  "IMY sandbox news+report",
+  "AMLA press release",
+  "FI Swedbank news",
+  "Swedbank DOJ release",
+  "LexisNexis EMEA PR",
+  "PwC (blocked 403)",
+  "Deloitte blog",
+  "SEB forelaggande"
+ ],
+ "queue": [],
+ "resume_notes": "Finished; summary.md written."
+}

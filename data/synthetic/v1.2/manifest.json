@@ -1,0 +1,277 @@
+{
+  "dataset": "Fiktivbanken synthetic AML dataset v1.2",
+  "version": "v1.2",
+  "seed": 20261019,
+  "licence": "CC BY 4.0",
+  "credit_line": "Fiktivbanken synthetic AML dataset, by Maxime Pardoen, AML Prescreener project, CC BY 4.0",
+  "fictional": "Fiktivbanken AB, its customers, counterparties, banks and PEP list are invented.",
+  "eur_sek": 11.0,
+  "time_zone": "Europe/Stockholm",
+  "windows": [
+    [
+      "2025-04-01T00:00:00+02:00",
+      "2026-04-10T06:00:00+02:00"
+    ],
+    [
+      "2027-04-01T00:00:00+02:00",
+      "2028-04-10T06:00:00+02:00"
+    ]
+  ],
+  "queue_times": [
+    "2026-04-10T06:00:00+02:00",
+    "2028-04-10T06:00:00+02:00"
+  ],
+  "amlr_applies_from": "2027-07-10",
+  "parameters": {
+    "customers": 500,
+    "segments": {
+      "salaried": 0.4,
+      "student": 0.12,
+      "pensioner": 0.15,
+      "low_activity": 0.13,
+      "sole_trader": 0.08,
+      "small_company": 0.12
+    },
+    "new_customer_share": 0.06,
+    "declared_pep_share": 0.02,
+    "pep_list_mix": {
+      "PEP": 150,
+      "family member": 100,
+      "close associate": 50
+    },
+    "atm_daily_limit_sek": 10000,
+    "swish_daily_limit_sek": 150000,
+    "screening_threshold": 0.85,
+    "screening_record_floor": 0.75,
+    "birth_year_mismatch_factor": 0.87,
+    "history_days": 365,
+    "queue_targets": {
+      "1": {
+        "crime": 6,
+        "review needed": 2,
+        "legitimate": 27,
+        "total": 35
+      },
+      "2": {
+        "crime": 3,
+        "review needed": 1,
+        "legitimate": 11,
+        "total": 15
+      }
+    },
+    "history_reported_share": 0.04,
+    "t3_text_company_share": 0.15,
+    "rules": {
+      "R1": {
+        "min_count": 3,
+        "amount_min": 8000,
+        "amount_max": 9999.99,
+        "window_days": 7,
+        "cooldown_days": 7
+      },
+      "R2": {
+        "min_count": 10,
+        "min_senders": 8,
+        "window_days": 3,
+        "suppression_days": 182
+      },
+      "R3": {
+        "window_days": 7,
+        "forward_hours": 24,
+        "min_share": 0.8,
+        "min_inflow": 50000,
+        "cooldown_days": 7
+      },
+      "R4": {
+        "dormant_days": 180,
+        "turnover_days": 30,
+        "min_turnover": 100000
+      },
+      "R5": {
+        "min_amount": 30000,
+        "new_days": 30
+      },
+      "R6": {
+        "threshold": 0.85
+      }
+    }
+  },
+  "calibration": {
+    "source": "SynthAML, figshare collection 6504421 (CC0); synthetic_alerts.csv and synthetic_transactions.csv",
+    "alerted_customers_here": {
+      "median_transactions_365d": 389,
+      "channel_mix_pooled": {
+        "Card": 0.441,
+        "Cash": 0.0638,
+        "International": 0.004,
+        "Wire": 0.4911
+      }
+    }
+  },
+  "row_counts": {
+    "customers.csv": 1016,
+    "accounts.csv": 758,
+    "counterparties.csv": 4402,
+    "transactions.parquet": 327004,
+    "pep_list.csv": 305,
+    "screening_hits.csv": 123,
+    "rules.csv": 6,
+    "alert_history.csv": 122,
+    "alerts.csv": 50,
+    "ground_truth.csv": 56,
+    "showcase.csv": 12,
+    "facts.csv": 4607,
+    "segments.csv": 500
+  },
+  "sha256": {
+    "customers.csv": "30760f95fee00b21dd7a4690c99cd8f166259c72f0deec67836dce7345461763",
+    "accounts.csv": "a8c2529b999b62d626c2f43d4208ad122a0f9c52b9cfe5a54b2d08e4a9d59827",
+    "counterparties.csv": "d14ff6dd30221e02abf4b2fe474f7e521f588d520e387fd13f7850873896395a",
+    "transactions.parquet": "d15be64fadd70e4b963964f0edaaf593444e68086f62fbc0268301fc60845639",
+    "pep_list.csv": "2f89f3cfba65f3b6c12d1dbeaaf20178be147305d43207d933070a6b18e78071",
+    "screening_hits.csv": "4ead08dea1dd9a7f39781280fa4f2fb0fa2f7d820acec96300ff86465ae9e65d",
+    "rules.csv": "ef0f9541ce20a2883e2f5320900f93630bf1c3fe6e91b5d1bdb33c04132a6970",
+    "alert_history.csv": "c077b9511e812b0ff2adebd1ae8208ca2ac77a3a654a9ed146b564208a5dc861",
+    "alerts.csv": "f62d4011b949b084061be827b9098818893926adcca51fce843bc7d73861eadb",
+    "ground_truth.csv": "714d4aa72afa775905b301f3dbe775f3dc9b09c2a364bec4e7d59a5827baeeaa",
+    "showcase.csv": "e5ab6e84dda4f3af0a1b49e5cd72ea2be889534b2ab09305ccd82fe906a81754",
+    "facts.csv": "3060a54b892ef33979f61c02e7185bbe8696e9e6fb74ac66a4d32a74f5de4280",
+    "segments.csv": "88f2d68f8bde228deab040b08d51d46bddbac8b9de36659a4bbc458bb1b7b2cb"
+  },
+  "baselines": {
+    "B0 rules only": {
+      "queue 1": {
+        "alerts": 35,
+        "crimes": 6,
+        "auc": 0.713,
+        "average_precision": 0.452,
+        "crimes_in_top_decile": 2,
+        "top_decile_size": 4,
+        "share_reviewed_to_find_all_crimes": 0.771,
+        "share_reviewed_to_find_80pct": 0.571,
+        "crime_ranks": [
+          1,
+          4,
+          8,
+          11,
+          20,
+          27
+        ]
+      },
+      "queue 2": {
+        "alerts": 15,
+        "crimes": 3,
+        "auc": 0.972,
+        "average_precision": 0.917,
+        "crimes_in_top_decile": 2,
+        "top_decile_size": 2,
+        "share_reviewed_to_find_all_crimes": 0.267,
+        "share_reviewed_to_find_80pct": 0.267,
+        "crime_ranks": [
+          1,
+          2,
+          4
+        ]
+      },
+      "pooled (within-queue rank)": {
+        "alerts": 50,
+        "crimes": 9,
+        "auc": 0.794,
+        "average_precision": 0.574,
+        "crimes_in_top_decile": 3,
+        "top_decile_size": 5,
+        "share_reviewed_to_find_all_crimes": 0.78,
+        "share_reviewed_to_find_80pct": 0.58,
+        "crime_ranks": [
+          1,
+          2,
+          5,
+          6,
+          11,
+          12,
+          16,
+          29,
+          39
+        ]
+      }
+    },
+    "B1 declared-field heuristic": {
+      "queue 1": {
+        "alerts": 35,
+        "crimes": 6,
+        "auc": 0.661,
+        "average_precision": 0.507,
+        "crimes_in_top_decile": 2,
+        "top_decile_size": 4,
+        "share_reviewed_to_find_all_crimes": 1.0,
+        "share_reviewed_to_find_80pct": 0.543,
+        "crime_ranks": [
+          1,
+          2,
+          11,
+          12,
+          19,
+          35
+        ]
+      },
+      "queue 2": {
+        "alerts": 15,
+        "crimes": 3,
+        "auc": 0.778,
+        "average_precision": 0.587,
+        "crimes_in_top_decile": 1,
+        "top_decile_size": 2,
+        "share_reviewed_to_find_all_crimes": 0.467,
+        "share_reviewed_to_find_80pct": 0.467,
+        "crime_ranks": [
+          1,
+          6,
+          7
+        ]
+      },
+      "pooled (within-queue rank)": {
+        "alerts": 50,
+        "crimes": 9,
+        "auc": 0.701,
+        "average_precision": 0.521,
+        "crimes_in_top_decile": 3,
+        "top_decile_size": 5,
+        "share_reviewed_to_find_all_crimes": 1.0,
+        "share_reviewed_to_find_80pct": 0.54,
+        "crime_ranks": [
+          1,
+          2,
+          3,
+          16,
+          17,
+          18,
+          21,
+          27,
+          50
+        ]
+      }
+    }
+  },
+  "leakage": {
+    "transactions": 327004,
+    "injected": 481,
+    "matched_background": 3217,
+    "single_feature_auc": {
+      "id_value": 0.516,
+      "row_in_group": 0.517,
+      "hour": 0.545,
+      "minute": 0.513,
+      "second": 0.486
+    },
+    "classifier_auc": 0.534,
+    "injected_texts_absent_from_background": 0.0,
+    "reference_text_frequency_auc_transactions": 0.335,
+    "background_uses_of_koncernlån": 38,
+    "background_uses_of_aktieägartillskott": 12,
+    "counterparties": 4402,
+    "counterparties_used_by_cases": 271,
+    "counterparty_first_seen_auc": 0.493,
+    "counterparty_reference_text_auc": 0.52,
+    "counterparty_first_seen_auc_same_kind_and_country": 0.493
+  }
+}

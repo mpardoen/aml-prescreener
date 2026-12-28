@@ -1,0 +1,1 @@
+{"task_id":"06","status":"budget_exhausted","updated":"2026-10-14T01:20:00","calls_used":30,"done":["github releases/API all","pgvector README","lancedb hybrid+fts docs"],"queue":["tantivy/tantivy-py/paradedb/pg_textsearch","reported problems (issues)","postgres swedish config"],"resume_notes":"Continue with Qdrant docs then SQLite/DuckDB."}

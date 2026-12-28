@@ -1,0 +1,119 @@
+{
+  "updated": "2026-10-13T20:12:00",
+  "max_concurrent": 3,
+  "usage_file": "~/.claude/state/usage-limits.json",
+  "avg_percent_per_agent": 3.5,
+  "notes": "All 16 tasks finished 2026-10-13 ~20:10; synthesis next.",
+  "tasks": {
+    "01": {
+      "wave": 1,
+      "status": "budget_exhausted",
+      "usage_at_launch": 13,
+      "tokens": 83132,
+      "usage_at_finish": 21,
+      "note": "6 decisions opened; older SEB 2010/2011/2017 not opened; no per-year sweep 2021-2026"
+    },
+    "02": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 21,
+      "usage_at_finish": 30,
+      "note": "summary written by orchestrator; corpus reconverted UTF-8 after run (quotes manually restored by agent)"
+    },
+    "03": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 25,
+      "usage_at_finish": 33,
+      "note": "summary written by orchestrator"
+    },
+    "04": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 26,
+      "usage_at_finish": 34,
+      "note": "no TM/alert findings; covers risk assessment, CDD, MRM only"
+    },
+    "05": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 30,
+      "usage_at_finish": 44,
+      "note": "claim 7 split, claim 4 date wrong, claim 12 unverified (403)"
+    },
+    "06": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 13,
+      "usage_at_finish": 25
+    },
+    "07": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 13,
+      "usage_at_finish": 26,
+      "note": "summary.md written by orchestrator; agent Write refused"
+    },
+    "08": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 33,
+      "usage_at_finish": 41,
+      "note": "Annex III wording from secondary mirror (EUR-Lex unreachable)"
+    },
+    "09": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 34,
+      "usage_at_finish": 43,
+      "note": "no express no-suspicion documentation rule found; FFFS amendment decision dates not retrieved"
+    },
+    "10": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 41,
+      "usage_at_finish": 50,
+      "note": "not found: dated Swedish history, FI feed, FATF terms (403)"
+    },
+    "11": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 43,
+      "usage_at_finish": 51,
+      "note": "overshot budget by ~2; fetch returned summarized text; EUR-Lex/ELI definitions not fetched"
+    },
+    "12": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 44,
+      "usage_at_finish": 60,
+      "note": "no Swedish benchmark; mostly preprints; Graphwise figure unsourced vendor claim"
+    },
+    "13": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 50,
+      "usage_at_finish": 58,
+      "note": "all secondary sources; no evidence at 10k+ notes or dated versions in a vault"
+    },
+    "14": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 51,
+      "usage_at_finish": 59,
+      "note": "indirect evidence only; Karnov/Notisum pricing not found"
+    },
+    "15": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 58
+    },
+    "16": {
+      "wave": 4,
+      "status": "done",
+      "usage_at_launch": 59,
+      "usage_at_finish": 64,
+      "note": "17/17 quotes present; locator/date issues listed in summary.md"
+    }
+  }
+}

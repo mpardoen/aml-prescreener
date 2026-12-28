@@ -1,0 +1,3 @@
+# Demo
+
+In a synthetic bank, 50 ML/TF alerts are raised in the previous 24 hours. The system evaluates the risk and ranks them and make a preliminary analysis that narrates the reasons supporting the evaluation, alongside the relevant data points and regulatory ground. The analysis is compared against the ground truth injected into the synthetic data (which alerts hide a crime) and, once task F2 of `docs/implementation-plan.md` has collected them, against decisions by human reviewers. There is no data on real inspector decisions. The audience is an AML manager at a bank, possibly with a technical colleague.

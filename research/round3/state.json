@@ -1,0 +1,205 @@
+{
+  "updated": "2026-10-13T23:37:58+02:00",
+  "max_concurrent": 1,
+  "usage_file": "~/.claude/state/usage-limits.json",
+  "avg_percent_per_agent": 3.3,
+  "notes": "2026-10-13 23:55: all 21 tasks finished (04 and 20 relaunched once with extra budget). Synthesis written: alert-handling-requirements.md, analyst-world.md, build-inputs.md, open-items-closed.md. Remaining open items are listed in open-items-closed.md section 6.",
+  "tasks": {
+    "01": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 82,
+      "usage_at_finish": 85,
+      "tokens": 82152
+    },
+    "02": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 85,
+      "usage_at_finish": 87,
+      "tokens": 74622
+    },
+    "03": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 0,
+      "usage_at_finish": 7
+    },
+    "04": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 7,
+      "usage_at_finish": 71,
+      "note": "two passes, 47 calls, 37 findings; BaFin, DNB, ACPR, FINTRAC not retrieved; MAS guidelines PDF blocked",
+      "usage_at_relaunch": 68
+    },
+    "05": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 69,
+      "usage_at_finish": 75,
+      "tokens": 135075,
+      "note": "26 AML decisions 2015-2026; only the Finansiella foretag listing swept; Safello PDF image-only"
+    },
+    "06": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 77,
+      "usage_at_finish": 79,
+      "tokens": 68975
+    },
+    "07": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 75,
+      "usage_at_finish": 77,
+      "tokens": 78923,
+      "note": "summary written by orchestrator; agent Write refused"
+    },
+    "08": {
+      "wave": 1,
+      "status": "done",
+      "usage_at_launch": 79,
+      "tokens": 90397,
+      "usage_at_finish": 82
+    },
+    "09": {
+      "wave": 1,
+      "status": "budget_exhausted",
+      "usage_at_launch": 10,
+      "usage_at_finish": 16,
+      "note": "DK and NO cases found (Spar Nord ML auto-closing 2023, Arbejdernes Landsbank, DNB 2021); no Finnish case; Irish, Lithuanian, German N26 not opened"
+    },
+    "10": {
+      "wave": 2,
+      "status": "budget_exhausted",
+      "usage_at_launch": 16,
+      "usage_at_finish": 18,
+      "note": "weak: 8 findings, 5 from snippets or fetch summaries; no documented alert-to-report chain for any Nordic bank; Finanspolisen reports not downloadable by agent"
+    },
+    "11": {
+      "wave": 2,
+      "status": "done",
+      "usage_at_launch": 19,
+      "usage_at_finish": 31,
+      "note": "71 findings; FI typology publication not found; Bra 2021:6, EBM 2024, NRA 2024/25 not opened"
+    },
+    "12": {
+      "wave": 2,
+      "status": "budget_exhausted",
+      "usage_at_launch": 31,
+      "usage_at_finish": 35,
+      "note": "no public source with full scenario parameters; Wolfsberg 2024 via mirror only; engines Marble, Tazama, Jube; FATF/Egmont TBML blocked"
+    },
+    "13": {
+      "wave": 2,
+      "status": "budget_exhausted",
+      "usage_at_launch": 35,
+      "usage_at_finish": 41,
+      "note": "53 findings; overran budget by about 5; AMLA Annex I field list not in corpus; goAML manual login-gated; EBA not searched"
+    },
+    "14": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 41,
+      "usage_at_finish": 45,
+      "note": "27 findings; realism claims are authors' own; no independent audits found"
+    },
+    "15": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 45,
+      "usage_at_finish": 49,
+      "note": "partial coverage (6 papers); summary written by orchestrator, agent Write refused; Halford quotes from fetch summaries"
+    },
+    "16": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 49,
+      "usage_at_finish": 52,
+      "note": "19 findings; evidence thin, mostly synthetic or vendor; vendor items from fetch summaries"
+    },
+    "17": {
+      "wave": 3,
+      "status": "done",
+      "usage_at_launch": 52,
+      "usage_at_finish": 55,
+      "note": "20 findings; nothing on financial data; no peer-reviewed guidance for small hand-built sets"
+    },
+    "18": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 55,
+      "usage_at_finish": 59,
+      "note": "no official as-of-date source; lagen.nu has per-amendment versions (secondary); commercial services untested; summary written by orchestrator"
+    },
+    "19": {
+      "wave": 3,
+      "status": "budget_exhausted",
+      "usage_at_launch": 59,
+      "usage_at_finish": 61,
+      "note": "FATF CC BY 4.0, EUR-Lex reuse allowed; Egmont, Wolfsberg, Regeringskansliet terms not found; summary written by orchestrator"
+    },
+    "20": {
+      "wave": 4,
+      "status": "budget_exhausted",
+      "usage_at_launch": 61,
+      "usage_at_first_finish": 66,
+      "note": "two passes, 70 calls; 12 of 22 claims with a verdict; unchecked: 8, 16, 17, 18, 20, 22; unconfirmed: 4, 7, 19; not relaunched a third time",
+      "usage_at_finish": 68
+    },
+    "21": {
+      "wave": 4,
+      "status": "done",
+      "usage_at_launch": 71,
+      "usage_at_finish": 78,
+      "note": "46 of 46 quotes present; 11 findings flagged for locator or claim-scope issues"
+    }
+  },
+  "decision_term_counts": {
+    "terms": [
+      "larm",
+      "transaktionsövervak",
+      "granskning av transaktion",
+      "rapporter (dropped: noisy)"
+    ],
+    "note": "hits per document; pages in name order from corpus/raw/fi",
+    "top_by_first_three_terms": {
+      "forelaggande-seb-2020-06-25 (13p)": [
+        41,
+        1,
+        1,
+        1
+      ],
+      "beslut-lf-2022-12-13 (21p)": [
+        19,
+        29,
+        0,
+        10
+      ],
+      "beslut-trustly-group-20-20967 (57p)": [
+        25,
+        1,
+        1,
+        36
+      ],
+      "nordea_13-1784 (27p)": [
+        4,
+        0,
+        7,
+        38
+      ],
+      "beslut-goobit-21-27089 (21p)": [
+        1,
+        7,
+        0,
+        2
+      ]
+    },
+    "with_rapporter_top3_would_have_been": [
+      "forelaggande-seb-2020-06-25",
+      "beslut-intergiro-aterkallelse-tillstand-250617 (0,0,0,250)",
+      "beslut-lf-2022-12-13"
+    ]
+  }
+}

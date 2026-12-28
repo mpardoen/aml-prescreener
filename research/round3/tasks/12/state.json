@@ -1,0 +1,9 @@
+{
+  "task_id": "12",
+  "status": "budget_exhausted",
+  "updated": "2026-10-13T22:45:00",
+  "calls_used": 30,
+  "done": ["fi-seb-order-2020", "fi-lansforsakringar-2022", "fi-trustly-2022", "wolfsberg 2024 mirror pdf", "nvb etp pdf", "oracle supported scenarios", "FATF TF 2008 local", "marble github", "tazama rule-901", "jube github", "arxiv 2306.16424"],
+  "queue": ["Tazama rule configs (rule-902 etc.)", "Marble docs rule examples", "Wolfsberg Part II 2025", "FATF-Egmont TBML 2021 via alternate host", "AMLA GL 26/5 draft calibration text", "FFIEC/FCA/HKMA TM guidance on tuning", "Padua thesis / academic rule catalogues"],
+  "resume_notes": "Budget approximately spent; remaining queue is optional breadth."
+}

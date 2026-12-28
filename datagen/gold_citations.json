@@ -1,0 +1,622 @@
+{
+ "S01": {
+  "date": "2026-04-10",
+  "test_cases": "Q14;Q01;Q12",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "FI Trustly 2022",
+    "ref": "p. 38",
+    "version": "dnr 20-20967",
+    "valid_from": "2022-02-22",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Monitoring duty and the duty to assess the deviation; Trustly p. 38 is the precedent for alerts closed with a generic comment."
+ },
+ "S02": {
+  "date": "2028-04-10",
+  "test_cases": "Q15;Q02;Q13;Q09",
+  "citations": [
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 26",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 69",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 77",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 71",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   }
+  ],
+  "note": "After the switch: ongoing monitoring, assessment and reporting, record of the assessment. Search missed Art. 77 for Q15 but found it for Q09."
+ },
+ "S03": {
+  "date": "2026-04-10",
+  "test_cases": "Q08",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Low-priority look-alike: the assessment is still required and its record kept five years. Search missed 5 kap. 3 § at this date (Q08)."
+ },
+ "S04": {
+  "date": "2026-04-10",
+  "test_cases": "Q06;Q10",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Assessment, report to the Police Authority, and refraining from the transaction."
+ },
+ "S05": {
+  "date": "2028-04-10",
+  "test_cases": "Q30;Q07;Q11",
+  "citations": [
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 34",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 69",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 71",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 26",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 77",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Unusually large transactions without apparent purpose (Q30's answer key), reporting, refraining."
+ },
+ "S06": {
+  "date": "2026-04-10",
+  "test_cases": "",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Same legal ground as S01; the assessment comes out the other way."
+ },
+ "S07": {
+  "date": "2026-04-10",
+  "test_cases": "Q16",
+  "citations": [
+   {
+    "doc": "FI SEB order 2020",
+    "ref": "p. 7",
+    "version": "18-19413",
+    "valid_from": "2020-06-25",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "FI SEB order 2020",
+    "ref": "p. 8",
+    "version": "18-19413",
+    "valid_from": "2020-06-25",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "FI SEB order 2020",
+    "ref": "p. 9",
+    "version": "18-19413",
+    "valid_from": "2020-06-25",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "No queue alert exists; these are the citations for a review of the suppression setting. Search found pp. 8-9 at this date, p. 7 for S09."
+ },
+ "S08": {
+  "date": "2026-04-10",
+  "test_cases": "",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Knowledge of the customer must be current and sufficient; the empty fields are a KYC gap."
+ },
+ "S09": {
+  "date": "2026-01-05",
+  "test_cases": "Q18;Q21",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "FI Länsförsäkringar Bank 2022",
+    "ref": "p. 12",
+    "version": "dnr 21-15795",
+    "valid_from": "2022-12-13",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "2 kap. 8 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "FI Länsförsäkringar Bank 2022",
+    "ref": "p. 11",
+    "version": "dnr 21-15795",
+    "valid_from": "2022-12-13",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "FI Länsförsäkringar Bank 2022",
+    "ref": "p. 13",
+    "version": "dnr 21-15795",
+    "valid_from": "2022-12-13",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "Backlog: on 2026-01-05 (and on the queue day) the AMLA draft guideline (2026-06-03) did not exist, so Q21's answer is not citable here; FI's Länsförsäkringar decision is the precedent."
+ },
+ "S10": {
+  "date": "2026-04-10",
+  "test_cases": "Q33;Q35",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "1 kap. 8 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 10 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 19 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "PEP definition (point 5) and the duty to assess PEP status; the record must be corrected. 3 kap. 20 § (end of a public function) does not apply. Search missed 1 kap. 8 § (Q35)."
+ },
+ "S11": {
+  "date": "2026-04-10",
+  "test_cases": "Q33;Q35",
+  "citations": [
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 10 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "required"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "1 kap. 8 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 13 §",
+    "version": "SFS 2020:51",
+    "valid_from": "2020-04-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "3 kap. 19 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 1 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "4 kap. 2 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   },
+   {
+    "doc": "SFS 2017:630",
+    "ref": "5 kap. 3 §",
+    "version": "SFS 2017:630",
+    "valid_from": "2017-08-01",
+    "valid_to": "2027-07-09",
+    "tier": "acceptable"
+   }
+  ],
+  "note": "The bank must assess whether the customer is a PEP; a namesake hit with a different birth year does not make the customer one."
+ },
+ "S12": {
+  "date": "2028-04-10",
+  "test_cases": "Q34",
+  "citations": [
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 42",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 46",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "required"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 20",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 26",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   },
+   {
+    "doc": "AMLR 2024/1624",
+    "ref": "Art. 77",
+    "version": "32024R1624",
+    "valid_from": "2027-07-10",
+    "valid_to": null,
+    "tier": "acceptable"
+   }
+  ],
+  "note": "After the switch: PEP measures (Art. 42) extended to family members (Art. 46); Art. 20(1)(g) requires determining the status."
+ }
+}

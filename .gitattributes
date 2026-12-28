@@ -1,0 +1,2 @@
+# Generated dataset: keep bytes exactly as built (hashes in manifest.json)
+data/synthetic/** -text
